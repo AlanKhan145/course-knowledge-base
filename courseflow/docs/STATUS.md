@@ -30,6 +30,7 @@
 - Đánh dấu Chưa xem / Đã đọc qua / Cần sửa / Đã sửa xong, kèm ghi chú cần sửa gì.
 - Trang `/review` và bảng biên tập theo khóa: lọc, đánh dấu hàng loạt, điểm khớp template, lỗi tự phát hiện, báo "file đổi sau khi đánh dấu".
 - **Soạn và lưu Markdown trên web**: CodeMirror, xem trước trực tiếp (cùng renderer, quiz tương tác), chèn nhanh khối mẫu, panel khớp template, xem diff trước khi lưu, sao lưu mỗi lần lưu, lịch sử và khôi phục, chặn ghi đè khi file đổi ở nơi khác, giữ nguyên kiểu xuống dòng, cập nhật chỉ mục ngay.
+- **Xóa bài và đổi thứ tự ngay trên web** (trang khóa học → “Sắp xếp & xóa bài”, chỉ Local Mode): kéo thả / gõ số vị trí / mũi tên, xem trước danh sách file sẽ đổi tên rồi mới áp dụng; tên file tự đánh số lại (02 → 05, xóa 03 thì bài sau dồn lên), `order:` và liên kết giữa các bài tự cập nhật, bài bị xóa vào thùng rác. Xem `docs/MANAGE_LESSONS.md`.
 - Template: `templates/lesson.md` (thứ tự mục dựa trên bằng chứng), `quiz.json` (8 dạng), `course.yaml`, `module.yaml`, `README.md`; trang `/templates` xem trước + chép/tải.
 
 **Chế độ cho người lười** (xem `docs/LAZY_MODES.md`)
@@ -42,7 +43,8 @@
 - Trang Khám phá (lọc, tìm mờ, sắp xếp), tìm kiếm toàn văn có đoạn trích tô sáng và tô sáng ngay trong bài.
 - Xuất/nhập JSON tiến độ, quét lại từ trang Cài đặt.
 - Bảo mật: chặn path traversal, sanitize HTML, CSP cho asset, Public Mode tắt chức năng ghi.
-- Test: 223 unit test (Vitest), E2E Playwright (desktop + mobile) chạy trên Edge.
+- Phần đầu file (frontmatter) YAML hỏng một dòng, ví dụ `- Bài trước: [x](y.md)` chưa đặt trong dấu nháy, không còn làm mất cả `order`, `id`, `title`: bộ đọc tự sửa trong bộ nhớ và ghi cảnh báo `frontmatter-repaired` (file không bị đụng).
+- Test: 263 unit test (Vitest), E2E Playwright (desktop + mobile) chạy trên Edge.
 
 ## Chưa hoàn thành / giới hạn
 
@@ -53,4 +55,5 @@
 - Chưa có: câu hỏi trước bài (F6), khung "giải thích bằng lời của bạn" có cấu trúc (F7), biểu đồ hiệu chỉnh (F8), tóm tắt tuần (F9), tối ưu tham số FSRS (F13). Xem `docs/LEARNING_DESIGN.md`.
 - Nhiều tài khoản và đồng bộ giữa các máy: chưa có, hiện dùng Xuất/Nhập JSON. Kiến trúc store đã tách theo profile.
 - Sinh câu hỏi nháp bằng AI: chưa làm (cần cấu hình AI và quy trình duyệt).
-- Thư mục `courseflow/` chưa được thêm vào Git (`.gitignore` gốc chỉ cho `Khóa học/`).
+- Sửa YAML tự động chỉ áp dụng khi file được đọc lại: các khóa khác trong kho có thể còn thứ tự bài sai vì frontmatter hỏng, chạy `npm run scan:force` một lần (khoảng 40 phút) để đọc lại toàn bộ.
+- Đổi thứ tự / xóa bài chỉ làm trong một module và chưa có nút Hoàn tác trên web: lấy lại file từ `.data/trash/` và `.data/backups/` (nhật ký ở `.data/ops/`). Module có bài nằm trong thư mục con chỉ xóa được, chưa đổi thứ tự.

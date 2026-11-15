@@ -26,7 +26,7 @@ import type {
 
 // ------------------------------------------------------------- connection
 
-let cached: { db: DatabaseSync; mtime: number } | null = null;
+let cached: { db: DatabaseSync; mtime: number; file: string } | null = null;
 
 export function getDb(): DatabaseSync | null {
   const file = getDbPath();
@@ -36,15 +36,34 @@ export function getDb(): DatabaseSync | null {
   } catch {
     return null;
   }
-  if (cached) return cached.db;
+  if (cached && cached.file === file) return cached.db;
+  if (cached) {
+    // The data folder changed (tests, or COURSEFLOW_DATA_DIR switched): drop the handle to the old file.
+    try {
+      cached.db.close();
+    } catch {
+      /* already closed */
+    }
+    cached = null;
+  }
   try {
     const db = openDatabase(file, { readOnly: true });
     db.prepare("SELECT 1 FROM courses LIMIT 1").get();
-    cached = { db, mtime };
+    cached = { db, mtime, file };
     return db;
   } catch {
     return null;
   }
+}
+
+/** Close the shared read connection (tests need this before deleting the data folder on Windows). */
+export function closeCatalog(): void {
+  try {
+    cached?.db.close();
+  } catch {
+    /* already closed */
+  }
+  cached = null;
 }
 
 export function catalogVersion(): string {

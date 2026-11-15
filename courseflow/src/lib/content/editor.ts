@@ -46,6 +46,15 @@ function backupDir(rootId: string, rel: string): string {
   return path.join(getDataDir(), "backups", rootId, ...rel.split("/"));
 }
 
+/** Copy `content` into the backup folder of `rel` (used before a lesson is renamed, rewritten or deleted from the course page). */
+export async function backupContent(rootId: string, rel: string, content: string): Promise<string> {
+  const dir = backupDir(rootId, rel);
+  await fsp.mkdir(dir, { recursive: true });
+  const id = `${new Date().toISOString().replace(/[:.]/g, "-")}.md`;
+  await fsp.writeFile(path.join(dir, id), content, "utf8");
+  return id;
+}
+
 export async function readForEdit(rootId: string, rel: string): Promise<EditableFile> {
   const abs = absFor(rootId, rel);
   const content = await fsp.readFile(abs, "utf8");

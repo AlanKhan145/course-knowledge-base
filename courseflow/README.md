@@ -89,6 +89,7 @@ B. …
 - [docs/CONTENT_SCHEMA.md](docs/CONTENT_SCHEMA.md): quy tắc nhận diện khóa/module/bài, câu hỏi, chấm điểm.
 - [docs/LEARNING_DESIGN.md](docs/LEARNING_DESIGN.md): cơ sở khoa học (FSRS, truy hồi, mức tự tin).
 - [docs/LAZY_MODES.md](docs/LAZY_MODES.md): nghe bài học, bốc khóa ngẫu nhiên, lộ trình theo lĩnh vực.
+- [docs/MANAGE_LESSONS.md](docs/MANAGE_LESSONS.md): xóa bài, đổi thứ tự bài ngay trên web (tên file tự đánh số lại).
 - [docs/TESTING.md](docs/TESTING.md): kiểm thử.
 - [docs/STATUS.md](docs/STATUS.md): tính năng đã xong / chưa xong.
 - `reports/SURVEY.md`: báo cáo khảo sát kho; `reports/QUALITY.md`: báo cáo chất lượng.

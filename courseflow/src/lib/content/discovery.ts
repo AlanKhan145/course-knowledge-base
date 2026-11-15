@@ -21,7 +21,7 @@ import {
 } from "./classify.ts";
 import { humanizeName, leadingNumber, naturalCompare, normRel, readingMinutes, slugify } from "./text.ts";
 import { shortHash } from "./hash.ts";
-import type { Frontmatter, HeadingInfo } from "./lesson-meta.ts";
+import { FM_REPAIRED, type Frontmatter, type HeadingInfo } from "./lesson-meta.ts";
 
 // ---------------------------------------------------------------- tree walk
 
@@ -331,6 +331,8 @@ function compareSegments(a: string[], b: string[]): number {
 }
 
 function lessonIdFor(courseId: string, relInCourse: string, name: string, fm: Frontmatter): string {
+  // Written by the web when a file without an `id` is renamed, so the learner's progress follows the lesson.
+  if (typeof fm.courseflow_id === "string" && fm.courseflow_id.trim()) return fm.courseflow_id.trim();
   if (fm.id) return slugify(String(fm.id), 120) || `${courseId}-${shortHash(relInCourse)}`;
   const ud = name.match(/^([A-Z]{1,4}\d+-S\d+-L\d+)/i);
   if (ud) return `${courseId}--${ud[1].toLowerCase()}`;
@@ -652,6 +654,7 @@ function collectIssues(
     if (doc?.hash) hashes.set(doc.hash, [...(hashes.get(doc.hash) ?? []), l]);
     if (!doc?.h1 && !doc?.fm.title) add("info", "lesson-no-title", "Bài học không có tiêu đề H1/frontmatter, dùng tên file", l.id, l.path);
     if (l.words < 80) add("warning", "lesson-too-short", `Bài học rất ngắn (${l.words} từ)`, l.id, l.path);
+    if (doc?.fm[FM_REPAIRED]) add("info", "frontmatter-repaired", "Phần đầu file (frontmatter) không phải YAML hợp lệ, đã tự sửa khi đọc (nên đặt dấu nháy quanh dòng có dấu “:”)", l.id, l.path);
     if (doc) {
       const dir = path.posix.dirname(l.path);
       for (const link of doc.links) {

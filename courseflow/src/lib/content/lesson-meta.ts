@@ -50,17 +50,73 @@ export interface DocMeta {
 
 const FM = /^﻿?---\r?\n([\s\S]*?)\r?\n---\r?\n?/;
 
+/** Marker kept in `fm` when the front matter was not valid YAML and had to be repaired in memory (the file is never touched). */
+export const FM_REPAIRED = "_yamlRepaired";
+
+function asObject(v: unknown): Record<string, unknown> | null {
+  return v && typeof v === "object" && !Array.isArray(v) ? (v as Record<string, unknown>) : null;
+}
+
+/** Quote plain scalars that YAML cannot read ("Bài trước: [x](y.md)" is a mapping error), line by line. */
+function quoteRiskyScalars(src: string): string {
+  return src
+    .split(/\r?\n/)
+    .map((line) => {
+      const item = line.match(/^(\s*-\s+)(.+)$/);
+      const kv = item ? null : line.match(/^(\s*[A-Za-z_][\w-]*:\s+)(.+)$/);
+      const m = item ?? kv;
+      if (!m) return line;
+      const v = m[2].trim();
+      if (/^["']/.test(v) || /^[|>]/.test(v)) return line;
+      if (/: |\s#/.test(v) || /^[[{&*!%@`]/.test(v) && !/^\[[^\]]*\]$|^\{[^}]*\}$/.test(v)) return m[1] + JSON.stringify(v);
+      return line;
+    })
+    .join("\n");
+}
+
+/**
+ * Parse front matter without losing everything because of one bad line. Valid YAML is parsed as is; otherwise risky scalars are
+ * quoted, and as a last resort every top-level key is parsed on its own so `order`, `id`, `title`… survive a broken `prerequisites`.
+ */
+export function parseFrontmatterLenient(src: string): { data: Record<string, unknown>; repaired: boolean } {
+  try {
+    return { data: asObject(parseYaml(src)) ?? {}, repaired: false };
+  } catch {
+    /* fall through to repair */
+  }
+  try {
+    const data = asObject(parseYaml(quoteRiskyScalars(src)));
+    if (data) return { data, repaired: true };
+  } catch {
+    /* fall through to per-key parsing */
+  }
+  const groups: string[][] = [];
+  for (const line of src.split(/\r?\n/)) {
+    if (/^[A-Za-z_][\w-]*\s*:/.test(line) || !groups.length) groups.push([line]);
+    else groups[groups.length - 1].push(line);
+  }
+  const data: Record<string, unknown> = {};
+  for (const g of groups) {
+    const text = g.join("\n");
+    for (const candidate of [text, quoteRiskyScalars(text)]) {
+      try {
+        Object.assign(data, asObject(parseYaml(candidate)) ?? {});
+        break;
+      } catch {
+        /* try the next candidate, then skip this key */
+      }
+    }
+  }
+  return { data, repaired: true };
+}
+
 export function splitFrontmatter(text: string): { fm: Frontmatter; body: string; fmLines: number } {
   const m = text.match(FM);
   if (!m) return { fm: {}, body: text.replace(/^﻿/, ""), fmLines: 0 };
-  let fm: Frontmatter = {};
-  try {
-    const parsed = parseYaml(m[1]);
-    if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) fm = parsed as Frontmatter;
-  } catch {
-    fm = {};
-  }
-  return { fm: sanitizeFrontmatter(fm), body: text.slice(m[0].length), fmLines: m[0].split("\n").length - 1 };
+  const { data, repaired } = parseFrontmatterLenient(m[1]);
+  const fm = sanitizeFrontmatter(data as Frontmatter);
+  if (repaired) fm[FM_REPAIRED] = true;
+  return { fm, body: text.slice(m[0].length), fmLines: m[0].split("\n").length - 1 };
 }
 
 function strList(v: unknown): string[] | undefined {

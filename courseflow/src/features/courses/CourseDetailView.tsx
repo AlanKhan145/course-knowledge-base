@@ -1,5 +1,5 @@
 "use client";
-import { BookOpen, CheckCircle2, ChevronDown, ChevronRight, CircleHelp, ClipboardCheck, ExternalLink, FileText, GraduationCap, Heart, Layers, ListChecks, NotebookPen, PlayCircle, Timer } from "lucide-react";
+import { BookOpen, CheckCircle2, ChevronDown, ChevronRight, CircleHelp, ClipboardCheck, ExternalLink, FileText, GraduationCap, Heart, Layers, ListChecks, ListOrdered, NotebookPen, PlayCircle, Timer } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import type { CourseDetail } from "@/lib/content/types";
@@ -8,11 +8,13 @@ import { CourseCover } from "@/components/CourseCover";
 import { ProgressBar } from "@/features/catalog/CourseCard";
 import { StatusIcon, ReviewDot } from "@/features/lessons/CourseOutline";
 import { toggleFavorite, useLearner } from "@/features/progress/store";
+import { ManageModule } from "./ManageModule";
 import { SyncCourseButton } from "./SyncCourseButton";
 
-export function CourseDetailView({ course }: { course: CourseDetail }) {
+export function CourseDetailView({ course, canManage = false }: { course: CourseDetail; canManage?: boolean }) {
   const s = useLearner((x) => x);
   const [open, setOpen] = useState<Record<string, boolean>>({});
+  const [manage, setManage] = useState(false);
   const all = useMemo(() => course.modules.flatMap((m) => m.lessons), [course.modules]);
   const done = all.filter((l) => s.lessons[l.id]?.status === "completed").length;
   const pct = all.length ? Math.round((done / all.length) * 100) : 0;
@@ -115,10 +117,28 @@ export function CourseDetailView({ course }: { course: CourseDetail }) {
           <section aria-labelledby="curriculum">
             <div className="mb-3 flex items-end justify-between">
               <h2 id="curriculum" className="text-xl font-semibold">Nội dung khóa học</h2>
-              <button onClick={() => setOpen(Object.fromEntries(course.modules.map((m) => [m.id, !allOpen])))} className="text-sm text-accent hover:underline">
-                {allOpen ? "Thu gọn tất cả" : "Mở tất cả"}
-              </button>
+              <div className="flex items-center gap-4">
+                {canManage ? (
+                  <button
+                    type="button"
+                    onClick={() => setManage((v) => !v)}
+                    aria-pressed={manage}
+                    className={cn("inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1 text-sm", manage ? "border-accent bg-accent/10 text-accent" : "border-border text-text-2 hover:bg-surface-2")}
+                    title="Đổi thứ tự hoặc xóa bài học; tên file tự đánh số lại"
+                  >
+                    <ListOrdered className="size-4" /> {manage ? "Xong sắp xếp" : "Sắp xếp & xóa bài"}
+                  </button>
+                ) : null}
+                <button onClick={() => setOpen(Object.fromEntries(course.modules.map((m) => [m.id, !allOpen])))} className="text-sm text-accent hover:underline">
+                  {allOpen ? "Thu gọn tất cả" : "Mở tất cả"}
+                </button>
+              </div>
             </div>
+            {manage ? (
+              <p className="mb-3 rounded-lg bg-accent/10 px-3 py-2 text-sm text-text-2">
+                Mở một module, rồi kéo thả, gõ số vị trí hoặc bấm mũi tên để đổi thứ tự; bấm thùng rác để xóa bài. Khi áp dụng, tên file tự đánh số lại (02 → 05, xóa 03 thì các bài sau dồn lên), dòng <code>order:</code> và các liên kết giữa bài được tự cập nhật. Bài bị xóa nằm trong thùng rác, không mất hẳn.
+              </p>
+            ) : null}
             <div className="divide-y divide-border overflow-hidden rounded-2xl border border-border bg-surface">
               {course.modules.map((m) => {
                 const mDone = m.lessons.filter((l) => s.lessons[l.id]?.status === "completed").length;
@@ -139,7 +159,9 @@ export function CourseDetailView({ course }: { course: CourseDetail }) {
                         {state === "done" ? "Hoàn thành" : state === "learning" ? `${mDone}/${m.lessons.length}` : "Chưa học"}
                       </span>
                     </button>
-                    {isOpen ? (
+                    {isOpen && manage && canManage ? (
+                      <ManageModule key={m.lessons.map((l) => `${l.id}:${l.slug}`).join("|")} courseSlug={course.slug} moduleId={m.id} lessons={m.lessons.map((l) => ({ id: l.id, title: l.title }))} />
+                    ) : isOpen ? (
                       <ul className="border-t border-border bg-bg-elevated/60 py-1">
                         {m.lessons.map((l, i) => (
                           <li key={l.id}>
