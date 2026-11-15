@@ -53,6 +53,8 @@ npm start           # http://localhost:3210
 | Trang chủ: tiếp tục học, thống kê thật, gợi ý | `/` |
 | Khám phá: lọc lĩnh vực / chuyên ngành / ngôn ngữ / trình độ / trạng thái | `/explore` |
 | Tìm kiếm toàn văn có đoạn trích tô sáng | `/search` (hoặc `Ctrl + K` ở mọi trang) |
+| Chọn giúp tôi một khóa ngẫu nhiên (theo lĩnh vực) | `/random` |
+| Sơ đồ lộ trình từng lĩnh vực: học gì trước | `/roadmap`, `/roadmap/<lĩnh vực>` |
 | Chi tiết khóa, nội dung module, kiểm tra cuối khóa | `/courses/<khóa>` |
 | Đọc bài: sidebar, mục lục, quiz, ghi chú, đánh dấu | `/learn/<khóa>/<bài>` |
 | Soạn và lưu Markdown, xem trước trực tiếp, diff, lịch sử | `/edit/<khóa>/<bài>` |
@@ -62,7 +64,7 @@ npm start           # http://localhost:3210
 | Báo cáo chất lượng | `/quality` |
 | Xuất / nhập tiến độ, quét lại | `/settings` |
 
-Phím tắt khi đọc bài: `[` `]` chuyển bài, `F` chế độ tập trung, `/` tìm kiếm. Trong trình soạn thảo: `Ctrl + S` để lưu.
+Phím tắt khi đọc bài: `[` `]` chuyển bài, `F` chế độ tập trung, `L` nghe bài (máy đọc to), `/` tìm kiếm. Trong trình soạn thảo: `Ctrl + S` để lưu.
 
 ## Viết bài theo template
 
@@ -86,6 +88,7 @@ B. …
 - [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): kiến trúc, luồng dữ liệu, an toàn.
 - [docs/CONTENT_SCHEMA.md](docs/CONTENT_SCHEMA.md): quy tắc nhận diện khóa/module/bài, câu hỏi, chấm điểm.
 - [docs/LEARNING_DESIGN.md](docs/LEARNING_DESIGN.md): cơ sở khoa học (FSRS, truy hồi, mức tự tin).
+- [docs/LAZY_MODES.md](docs/LAZY_MODES.md): nghe bài học, bốc khóa ngẫu nhiên, lộ trình theo lĩnh vực.
 - [docs/TESTING.md](docs/TESTING.md): kiểm thử.
 - [docs/STATUS.md](docs/STATUS.md): tính năng đã xong / chưa xong.
 - `reports/SURVEY.md`: báo cáo khảo sát kho; `reports/QUALITY.md`: báo cáo chất lượng.

@@ -85,6 +85,13 @@ export interface ReaderPrefs {
   fontSize: number; // px
   width: "narrow" | "normal" | "wide";
   font: "sans" | "serif";
+  /** Listen mode (text-to-speech). */
+  listenRate?: number;
+  listenAutoNext?: boolean;
+  listenAutoComplete?: boolean;
+  listenKeepAwake?: boolean;
+  /** Chosen voice (voiceURI) per language code: vi, en, zh… */
+  listenVoices?: Record<string, string>;
 }
 
 export interface LearnerState {

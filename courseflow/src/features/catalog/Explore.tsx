@@ -2,7 +2,7 @@
 import { Illustration } from "@/components/Illustration";
 import * as Dialog from "@radix-ui/react-dialog";
 import MiniSearch from "minisearch";
-import { ChevronRight, Filter, Search, X } from "lucide-react";
+import { ChevronRight, Dices, Filter, Search, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
@@ -159,6 +159,9 @@ export function Explore({ courses, domains }: { courses: CourseSummary[]; domain
               </button>
             ) : null}
           </label>
+          <Link href={domain ? `/random?domain=${domain}&auto=1` : "/random?auto=1"} className="flex h-10 items-center gap-1.5 rounded-xl border border-border bg-surface px-3 text-sm hover:border-border-strong" title="Bốc ngẫu nhiên một khóa (theo lĩnh vực đang chọn)">
+            <Dices className="size-4" /> <span className="hidden sm:inline">Ngẫu nhiên</span>
+          </Link>
           <select value={sort} onChange={(e) => setParam("sort", e.target.value === "default" ? "" : e.target.value)} className="h-10 min-w-0 flex-1 rounded-xl border border-border bg-surface px-2 text-sm sm:flex-none" aria-label="Sắp xếp">
             <option value="default">Theo danh mục</option>
             <option value="title">Tên A–Z</option>

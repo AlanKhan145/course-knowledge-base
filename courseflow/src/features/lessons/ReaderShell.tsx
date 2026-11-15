@@ -1,6 +1,6 @@
 "use client";
 import * as Dialog from "@radix-ui/react-dialog";
-import { ArrowUp, ChevronLeft, ChevronRight, Clock, Expand, ListTree, Minimize2, PanelLeft, Search, X } from "lucide-react";
+import { ArrowUp, ChevronLeft, ChevronRight, Clock, Expand, Headphones, ListTree, Minimize2, PanelLeft, Search, X } from "lucide-react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
@@ -15,6 +15,7 @@ import { CourseOutline } from "./CourseOutline";
 import { TableOfContents } from "./TableOfContents";
 import { LessonActions } from "./LessonActions";
 import { ReadingPrefs } from "./ReadingPrefs";
+import { ListenPlayer } from "./listen/ListenPlayer";
 import { highlightTerms } from "./highlight-terms";
 
 export interface ReaderCourse {
@@ -53,6 +54,8 @@ export function ReaderShell({ course, lesson, toc, prev, next, position, related
   const [drawer, setDrawer] = useState(false);
   const [tocOpen, setTocOpen] = useState(false);
   const [progress, setProgress] = useState(0);
+  // ?listen=1 is added when the player moves on to the next lesson, so listening continues hands-free
+  const [listenOpen, setListenOpen] = useState(() => sp.get("listen") === "1");
   const articleRef = useRef<HTMLElement>(null);
   const countable = lesson.kind === "lesson";
 
@@ -80,6 +83,7 @@ export function ReaderShell({ course, lesson, toc, prev, next, position, related
     const evs = ["scroll", "keydown", "pointermove", "pointerdown", "touchstart"] as const;
     evs.forEach((e) => window.addEventListener(e, mark, { passive: true }));
     const id = setInterval(() => {
+      if (document.documentElement.dataset.listening === "1") return; // the listen player counts its own time
       if (document.visibilityState === "visible" && Date.now() - lastActive < 120_000) addReadingTime(lesson.id, 15);
     }, 15_000);
     return () => {
@@ -136,6 +140,7 @@ export function ReaderShell({ course, lesson, toc, prev, next, position, related
       if ((e.altKey && e.key === "ArrowRight") || e.key === "]") (e.preventDefault(), go(next?.slug));
       else if ((e.altKey && e.key === "ArrowLeft") || e.key === "[") (e.preventDefault(), go(prev?.slug));
       else if (e.key === "f" && !e.altKey) setFocus((f) => !f);
+      else if ((e.key === "l" || e.key === "L") && !e.altKey) setListenOpen((o) => !o);
       else if (e.key === "Escape") setFocus(false);
       else if (e.key === "/") (e.preventDefault(), openCommandPalette());
     };
@@ -175,6 +180,9 @@ export function ReaderShell({ course, lesson, toc, prev, next, position, related
           <div className="ml-auto flex items-center gap-1">
             <button type="button" onClick={() => openCommandPalette()} className="flex size-9 items-center justify-center rounded-xl text-muted hover:bg-surface-2 hover:text-text" aria-label="Tìm kiếm">
               <Search className="size-4" />
+            </button>
+            <button type="button" onClick={() => setListenOpen((o) => !o)} className={cn("flex h-9 items-center gap-1.5 rounded-xl px-2.5 text-sm font-medium hover:bg-surface-2", listenOpen ? "bg-accent-soft text-accent-ink" : "text-muted hover:text-text")} aria-pressed={listenOpen} aria-label="Nghe bài học (L)" title="Nghe bài học — để máy đọc to (L)">
+              <Headphones className="size-4" /> <span className="hidden sm:inline">Nghe</span>
             </button>
             <ReadingPrefs />
             <button type="button" onClick={() => setFocus((f) => !f)} className={cn("hidden size-9 items-center justify-center rounded-xl hover:bg-surface-2 sm:flex", focus ? "text-accent" : "text-muted")} aria-pressed={focus} aria-label="Chế độ tập trung (F)" title="Chế độ tập trung (F)">
@@ -278,7 +286,7 @@ export function ReaderShell({ course, lesson, toc, prev, next, position, related
 
       {/* mobile: TOC button */}
       {toc.length ? (
-        <button type="button" onClick={() => setTocOpen(true)} className="chrome-hide fixed right-4 bottom-4 z-30 flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-2.5 text-sm font-medium shadow-pop xl:hidden" aria-label="Mục lục bài">
+        <button type="button" onClick={() => setTocOpen(true)} className={cn("chrome-hide fixed right-4 z-30 flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-2.5 text-sm font-medium shadow-pop xl:hidden", listenOpen ? "bottom-24" : "bottom-4")} aria-label="Mục lục bài">
           <ListTree className="size-4" /> Mục lục
         </button>
       ) : null}
@@ -291,6 +299,18 @@ export function ReaderShell({ course, lesson, toc, prev, next, position, related
           <TableOfContents toc={toc} />
         </div>
       </Drawer>
+      {listenOpen ? (
+        <ListenPlayer
+          articleRef={articleRef}
+          lessonId={lesson.id}
+          lessonTitle={lesson.title}
+          courseId={course.id}
+          lessonLang={lesson.lang}
+          countable={countable}
+          nextHref={next ? `/learn/${course.slug}/${next.slug}` : null}
+          onClose={() => setListenOpen(false)}
+        />
+      ) : null}
     </div>
   );
 }

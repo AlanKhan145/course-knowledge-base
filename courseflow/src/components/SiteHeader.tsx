@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Compass, Home, NotebookPen, Search, Settings, Shuffle } from "lucide-react";
+import { Compass, Home, Map as MapIcon, NotebookPen, Search, Settings, Shuffle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { ThemeToggle } from "./ThemeToggle";
 import { openCommandPalette } from "@/features/search/palette-bus";
@@ -9,6 +9,7 @@ import { openCommandPalette } from "@/features/search/palette-bus";
 const NAV = [
   { href: "/", label: "Trang chủ", icon: Home },
   { href: "/explore", label: "Khám phá", icon: Compass },
+  { href: "/roadmap", label: "Lộ trình", icon: MapIcon },
   { href: "/practice", label: "Ôn tập", icon: Shuffle },
   { href: "/review", label: "Biên tập", icon: NotebookPen },
   { href: "/settings", label: "Cài đặt", icon: Settings },

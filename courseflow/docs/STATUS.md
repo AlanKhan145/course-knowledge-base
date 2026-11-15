@@ -32,6 +32,11 @@
 - **Soạn và lưu Markdown trên web**: CodeMirror, xem trước trực tiếp (cùng renderer, quiz tương tác), chèn nhanh khối mẫu, panel khớp template, xem diff trước khi lưu, sao lưu mỗi lần lưu, lịch sử và khôi phục, chặn ghi đè khi file đổi ở nơi khác, giữ nguyên kiểu xuống dòng, cập nhật chỉ mục ngay.
 - Template: `templates/lesson.md` (thứ tự mục dựa trên bằng chứng), `quiz.json` (8 dạng), `course.yaml`, `module.yaml`, `README.md`; trang `/templates` xem trước + chép/tải.
 
+**Chế độ cho người lười** (xem `docs/LAZY_MODES.md`)
+- Nghe bài học: máy đọc to bằng giọng của trình duyệt, đa ngôn ngữ (Việt/Anh/Trung/Nhật/Hàn/Nga), tô sáng đoạn đang đọc, tự chuyển bài, hẹn giờ tắt, giữ màn hình sáng.
+- Chọn giúp tôi một khóa ngẫu nhiên, lọc theo lĩnh vực / chuyên ngành, chưa học / đang học dở.
+- Sơ đồ lộ trình từng lĩnh vực (chuỗi chuyên ngành, cột giai đoạn có mũi tên, lộ trình tuyển chọn Quant Engineer, chế độ danh sách), cấu hình trong `manifests/_roadmap.yaml`.
+
 **Khác**
 - Trang chủ dùng số liệu thật: tiếp tục học, ôn hôm nay, chuỗi ngày, biểu đồ 7 ngày, yêu thích, gợi ý theo lĩnh vực.
 - Trang Khám phá (lọc, tìm mờ, sắp xếp), tìm kiếm toàn văn có đoạn trích tô sáng và tô sáng ngay trong bài.
@@ -44,6 +49,7 @@
 - Lần quét đầu mất ~40 phút, các lần sau vẫn 5–15 phút vì phải duyệt cây thư mục trên ổ D chậm. Hướng cải thiện: theo dõi thay đổi bằng watcher.
 - Số câu hỏi trong catalog lấy theo lần quét đầy đủ gần nhất. Vài cải tiến parser sau đó (heading cùng cấp, `**Câu 1.** **x**`) chỉ áp dụng cho file được đọc lại; chạy `npm run scan:force` để cập nhật toàn bộ.
 - Bộ lọc câu "mẫu lặp" là heuristic (tên bài trong ngoặc kép), chưa thống kê trùng lặp trên toàn khóa như đề xuất F3 đầy đủ.
+- Lộ trình tự động chỉ là gợi ý (chia giai đoạn theo trình độ hoặc từ khóa trong tên khóa); chỉ lĩnh vực Tài chính có lộ trình tuyển chọn thủ công. Giọng đọc phụ thuộc máy (cần Edge hoặc cài thêm giọng để có tiếng Việt tự nhiên); trình duyệt điện thoại thường dừng đọc khi tắt màn hình.
 - Chưa có: câu hỏi trước bài (F6), khung "giải thích bằng lời của bạn" có cấu trúc (F7), biểu đồ hiệu chỉnh (F8), tóm tắt tuần (F9), tối ưu tham số FSRS (F13). Xem `docs/LEARNING_DESIGN.md`.
 - Nhiều tài khoản và đồng bộ giữa các máy: chưa có, hiện dùng Xuất/Nhập JSON. Kiến trúc store đã tách theo profile.
 - Sinh câu hỏi nháp bằng AI: chưa làm (cần cấu hình AI và quy trình duyệt).

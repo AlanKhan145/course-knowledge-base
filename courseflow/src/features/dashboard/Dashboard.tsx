@@ -1,6 +1,6 @@
 "use client";
 import { Illustration } from "@/components/Illustration";
-import { ArrowRight, Bookmark, CheckCircle2, Clock, Flame, Heart, PlayCircle, Search, Trophy } from "lucide-react";
+import { ArrowRight, Bookmark, CheckCircle2, Clock, Dices, Flame, Heart, Map as MapIcon, PlayCircle, Search, Trophy } from "lucide-react";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { CourseSummary } from "@/lib/content/types";
@@ -93,6 +93,14 @@ export function Dashboard({ stats, domains, recent, featured }: Props) {
             <span className="flex-1">Tìm khóa học, bài học, nội dung… (có dấu hoặc không dấu)</span>
             <kbd className="hidden rounded-md border border-border px-2 py-0.5 font-mono text-xs sm:inline">Ctrl K</kbd>
           </button>
+          <div className="mt-3 flex flex-wrap gap-2">
+            <Link href="/random?auto=1" className="inline-flex items-center gap-2 rounded-xl bg-accent px-4 py-2.5 text-sm font-semibold text-white shadow-card transition hover:bg-accent-hover dark:text-bg">
+              <Dices className="size-4" /> Chọn giúp tôi một khóa
+            </Link>
+            <Link href="/roadmap" className="inline-flex items-center gap-2 rounded-xl border border-border bg-bg-elevated px-4 py-2.5 text-sm font-medium transition hover:border-border-strong">
+              <MapIcon className="size-4" /> Xem lộ trình học
+            </Link>
+          </div>
         </div>
       </section>
 

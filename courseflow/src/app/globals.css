@@ -365,3 +365,15 @@ mark.search-hit {
 
 /* focus mode hides chrome around the article */
 [data-focus="true"] .chrome-hide { display: none !important; }
+
+/* listen mode: block currently being read aloud */
+.prose-lesson .tts-current {
+  background: color-mix(in oklab, var(--amber) 20%, transparent);
+  box-shadow: 0 0 0 6px color-mix(in oklab, var(--amber) 20%, transparent);
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+.prose-lesson tr.tts-current td,
+.prose-lesson tr.tts-current th {
+  background: color-mix(in oklab, var(--amber) 24%, transparent);
+}

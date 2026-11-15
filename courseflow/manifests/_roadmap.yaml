@@ -1,0 +1,176 @@
+# Lộ trình học — do BẠN chỉnh. Web đọc file này mỗi lần mở trang Lộ trình (không cần quét lại học liệu).
+#
+# 1) domains.<id lĩnh vực>.trackOrder: thứ tự chuyên ngành nên học (theo TÊN chuyên ngành, không phân biệt dấu/hoa thường).
+#    Chuyên ngành không liệt kê vẫn hiện, xếp phía sau theo thứ tự thư mục.
+# 2) paths: lộ trình tuyển chọn — danh sách khóa theo đúng thứ tự bạn muốn (slug khóa), kèm ghi chú vì sao xếp ở đó.
+#    `domain` là lĩnh vực nơi lộ trình được hiển thị.
+#
+# Trong mỗi chuyên ngành, các khóa được xếp tự động: Nhập môn → Nền tảng → Trung cấp & thực hành → Nâng cao
+# (suy ra từ trình độ hoặc từ khóa trong tên khóa) — đó chỉ là gợi ý. Muốn chính xác hơn, hãy thêm một `path`.
+
+domains:
+  01-ai-and-du-lieu:
+    note: "Đi từ toán/thống kê → machine learning → deep learning → LLM/RAG/Agent → đưa vào sản xuất."
+    trackOrder:
+      - Toán, Thống kê & Thuật toán AI
+      - Data Science, Analytics & ML
+      - Machine Learning & Data Science
+      - Phân tích dữ liệu & BI
+      - Data Engineering
+      - Deep Learning, Thị giác & NLP
+      - LLM, RAG & AI Agents
+      - AI Engineering & LLM
+      - Information Retrieval & Vector Search
+      - Mô hình sinh & Ảnh AI
+      - MLOps & Triển khai AI
+      - AI hỗ trợ phát triển phần mềm
+      - Tự động hóa AI & No-code
+  02-lap-trinh-and-phat-trien-phan-mem:
+    note: "Ngôn ngữ nền (Python) → cấu trúc dữ liệu → cơ sở dữ liệu → web (frontend/backend) → mobile → kiến trúc, kiểm thử."
+    trackOrder:
+      - Python
+      - Cấu trúc dữ liệu & Giải thuật
+      - Cơ sở dữ liệu
+      - Frontend
+      - Backend & API
+      - Web & Backend
+      - Web Full-stack
+      - Mobile
+      - Kiểm thử phần mềm
+      - Kiến trúc & Tích hợp
+      - C++, Hệ thống & Hiệu năng
+      - IoT & Tự động hóa
+  03-ha-tang-mang-and-an-ninh:
+    trackOrder:
+      - Mạng & Giao tiếp hệ thống
+      - An ninh mạng & DevSecOps
+      - Blockchain & Web3
+  04-thiet-ke-and-sang-tao-so:
+    note: "Thiết kế giao diện trước, rồi minh họa/chuyển động, cuối cùng 3D và AR."
+    trackOrder:
+      - UX-UI & Design Systems
+      - Thiết kế giao diện App & Web
+      - Figma & Design-to-Code
+      - Chuyển động & Tương tác UI
+      - UI-UX cho Game
+      - Vẽ, Minh họa & Manga
+      - Hoạt hình 2D & Motion Graphics
+      - Hoạt hình & Anime
+      - Blender & 3D
+      - Lens Studio & AR
+      - Food Photography
+  05-phat-trien-game:
+    note: "Hiểu thiết kế game → chọn một engine (Unity / Godot / Unreal) → nghệ thuật, shader → kiểm thử và phát hành."
+    trackOrder:
+      - Game Design
+      - Game Development Roadmaps
+      - Unity & C#
+      - Godot & Engine khác
+      - Unreal Engine
+      - Ren'Py & Visual Novels
+      - Toán, Logic & AI game
+      - Game Art
+      - Đồ họa, Shader & VFX
+      - Âm thanh game
+      - QA, Tối ưu & Phát hành
+      - Dự án game mẫu
+  06-ngon-ngu:
+    note: "Học cách học ngôn ngữ trước, rồi chọn MỘT ngôn ngữ để theo đến cùng (Anh → thêm ngôn ngữ thứ hai khi đã vững)."
+    trackOrder:
+      - Nghiên cứu học ngôn ngữ
+      - Tiếng Anh
+      - Tiếng Trung
+      - Tiếng Nhật
+      - Tiếng Hàn
+      - Tiếng Tây Ban Nha
+      - Tiếng Pháp
+      - Tiếng Đức
+      - Tiếng Nga
+  07-kinh-doanh-and-quan-ly:
+    trackOrder:
+      - Product & Engineering Management
+      - Developer Relations & Technical Writing
+  08-suc-khoe-and-doi-song:
+    trackOrder:
+      - Dinh dưỡng
+      - Tập luyện & Thể hình
+      - Calisthenics, Tập tại nhà & Tư thế
+      - Cơ bụng 6 múi & Giảm mỡ
+      - Tăng cơ, Gym & Sức mạnh
+  09-viet-and-sang-tac:
+    trackOrder:
+      - Ý tưởng, cấu trúc & cốt truyện
+      - Nhân vật, bối cảnh & worldbuilding
+      - Kịch bản phim & truyện
+      - Viết tiểu thuyết
+      - Viết học thuật & Nghiên cứu
+      - Book Review
+  10-tai-chinh-and-dau-tu:
+    note: "Chứng khoán cơ bản → toán/thống kê → danh mục → chuỗi thời gian → giao dịch thuật toán. Xem thêm lộ trình Quant Engineer bên dưới."
+    trackOrder:
+      - Chứng khoán & Đầu tư
+      - Toán & Thống kê định lượng
+      - Tài chính định lượng & Quản lý danh mục
+      - Chuỗi thời gian & ML tài chính
+      - Algorithmic Trading & Backtesting
+  11-ngoai-hinh-and-phong-cach:
+    trackOrder:
+      - Chăm sóc da
+      - Phong cách & Phối đồ nam
+      - Chải chuốt, Tóc, Râu & Nước hoa
+      - Thần thái, Body language & Tự tin
+
+paths:
+  - id: quant-engineer
+    domain: 10-tai-chinh-and-dau-tu
+    title: "Quant Engineer — 24 khóa (khoảng 390 giờ)"
+    description: "Hai nhánh chạy song song: nhánh A (toán, tài chính, giao dịch, ML) và nhánh B (C++, hệ thống, dữ liệu). Nguồn: 00-THU-TU-HOC-QUANT-ENGINEER.md trong thư mục Tài chính & Đầu tư."
+    steps:
+      - slug: 10-python-for-finance-investment-fundamentals-and-data-analytics
+        note: "Làm quen Python áp vào tài chính: lợi suất, rủi ro, hồi quy, CAPM, Markowitz, Monte Carlo. Lướt nếu đã vững Python."
+      - slug: probability-and-statistics-complete-course-2026
+        note: "Làm chắc xác suất, phân phối, kiểm định giả thuyết, hồi quy. Lướt nhanh nếu đã mạnh."
+      - slug: 01-statistics-for-finance
+        note: "Lõi toán của cả lộ trình: phân phối, suy luận, ước lượng, chuỗi lợi suất. Học kỹ vì các khóa sau dựa vào đây."
+      - slug: 08-math-0-1-linear-algebra-for-data-science-and-machine-learning
+        note: "Đại số tuyến tính cho ML và tối ưu danh mục: ma trận, trị riêng, SVD. Học song song với khóa 01 nếu toán yếu."
+      - slug: 02-quantitative-finance-and-algorithmic-trading-in-python
+        note: "Bản đồ tổng quan tài chính định lượng: danh mục, trái phiếu, phái sinh, Monte Carlo, VaR."
+      - slug: 13-portfolio-management-and-optimization-excel-r-python-ai
+        note: "Tối ưu danh mục thực hành: efficient frontier, Sharpe, VaR; Excel, R và PyPortfolioOpt."
+      - slug: 14-market-risk-and-stress-testing-in-python
+        note: "Khóa ngắn bổ trợ rủi ro thị trường: VaR lịch sử/tham số, tail risk, drawdown, stress test."
+      - slug: 09-stochastic-calculus
+        note: "Nền toán cho định giá phái sinh: martingale, chuyển động Brown, bổ đề Itô, Girsanov. Ngắn nhưng khó, xếp sau khóa 02."
+      - slug: 03-time-series-analysis-in-python
+        note: "Công cụ phân tích giá và biến động: AR, MA, ARMA, ARIMA, ARCH/GARCH."
+      - slug: 11-algorithmic-trading-and-time-series-analysis-in-python-and-r
+        note: "Chuỗi thời gian áp vào giao dịch: SMA/RSI, backtrader, ARIMA, GARCH, cointegration, pairs trading."
+      - slug: 15-become-a-quant-algorithmic-trading-with-python-and-ai
+        note: "Học qua một nền tảng thực tế (QuantConnect): phát triển chiến lược, backtest, quản lý rủi ro, order, position sizing, XGBoost. Chọn khóa này hoặc khóa 04 làm khóa chính."
+      - slug: 04-algorithmic-trading-a-z-with-python-machine-learning-and-aws
+        note: "Dự án lớn nhất của nhánh giao dịch: chiến lược momentum/mean reversion, backtest, kiểm thử nâng cao, tín hiệu ML, giao dịch qua API, triển khai AWS."
+      - slug: 16-algorithmic-trading-and-quantitative-analysis-using-python
+        note: "Hướng nghiên cứu và triển khai bằng Python: API dữ liệu, phân tích định lượng, kiểm thử chiến lược, tự động hóa. Trùng nhiều với khóa 04 và 15."
+      - slug: 24-a-primer-on-quant-trading
+        note: "Chuyên sâu microstructure: order book, market making (Avellaneda–Stoikov), thanh khoản, market impact, thực thi tối ưu."
+      - slug: 12-foundations-of-alpha-the-theory-behind-algorithmic-trading
+        note: "Khung tư duy của một hệ thống quant: alpha, rủi ro, chi phí giao dịch, xây danh mục, execution, dữ liệu, nghiên cứu."
+      - slug: 06-financial-engineering-and-artificial-intelligence-in-python
+        note: "Cầu nối ML và tài chính: dự báo, tối ưu danh mục, CAPM, học tăng cường, HMM. Học cuối nhánh A."
+      - slug: 17-complete-modern-c-from-c-98-to-c-23
+        note: "Nền C++ hiện đại: RAII, smart pointer, move, template, STL, ranges, coroutine. Nhảy sang khóa 18 nếu C++ đã vững."
+      - slug: 18-modern-c-from-intermediate-to-advanced
+        note: "Nâng cấp C++: STL sâu, thuật toán, kỹ thuật viết mã hiệu quả."
+      - slug: 05-learn-multithreading-with-modern-c
+        note: "Nhập môn đồng thời bằng C++: thread, mutex, condition variable, atomics, bất đồng bộ."
+      - slug: 20-linux-system-programming-a-programmers-practical-approach
+        note: "Hệ thống Linux: system call, tiến trình, thread, signal, IPC, bộ nhớ ảo."
+      - slug: 19-modern-c-multithreading-and-lock-free-programming-c-20-23
+        note: "Chuyên sâu cho HFT: memory model, atomics, cấu trúc lock-free, thread pool, thuật toán đồng thời."
+      - slug: 21-high-performance-python-master-speed-scale-and-efficiency
+        note: "Tăng tốc code nghiên cứu: profiling, tối ưu bộ nhớ, NumPy, Cython, multiprocessing."
+      - slug: 22-sql-and-postgresql-the-complete-developer-s-guide
+        note: "Lưu trữ dữ liệu thị trường: thiết kế CSDL, index, tối ưu truy vấn, PostgreSQL."
+      - slug: 23-c-data-structures-and-algorithms-leetcode-exercises
+        note: "Ôn cấu trúc dữ liệu và thuật toán bằng C++ để phỏng vấn."
