@@ -1,677 +1,882 @@
-﻿# Unit 07 — Come/came/come: Động từ Come và cách diễn đạt sự di chuyển
+---
+id: evu-elementary-unit-07-come
+title: "Unit 07 — Come / Came / Come: Động từ Come và sự di chuyển"
+description: "Phân biệt come và go, chia động từ bất quy tắc, sử dụng các cụm từ và hội thoại thường ngày."
+difficulty: beginner
+language: vi
+tags: [english, vocabulary, A1-A2, irregular-verbs, movement]
+objectives:
+  - Phân biệt come và go theo điểm quy chiếu.
+  - Chia đúng come, came, comes, coming và quá khứ phân từ come.
+  - Sử dụng các cụm từ chỉ hướng, nguồn gốc, sự trở lại và lời mời.
+  - Vận dụng trong hội thoại và bài tập tổng hợp.
+assessment: true
+---
+
+# Unit 07 — Come / Came / Come: Động từ Come và sự di chuyển
+
+> [!SUMMARY] Tổng quan khóa học nhỏ
+> **Trình độ:** A1–A2 · **Chủ đề:** Động từ trong đời sống (Module 02 của English Vocabulary in Use — Elementary). Bạn sẽ học cách chọn come hoặc go theo góc nhìn, chia động từ và sử dụng các cụm quen thuộc trong giao tiếp. Các ví dụ và đề ôn tập được biên soạn để tự học.
+
+## 1. Lộ trình và mục tiêu
+
+| Module | Bài học | Kết quả cần đạt |
+|---|---|---|
+| 01 — Nền tảng | 01. Các dạng của come; 02. Come và go | Chia động từ, chọn điểm quy chiếu |
+| 02 — Hướng di chuyển | 03. Come in, out, here; 04. Come back, home | Diễn tả ra vào và trở về |
+| 03 — Giao tiếp | 05. Come from; 06. Come along, come and see | Hỏi quê quán, mời đi cùng, mời ghé thăm |
+| 04 — Vận dụng | 07. Hội thoại và lỗi thường gặp; 08. Luyện tập tổng hợp | Phản xạ và sửa lỗi |
+
+```mermaid
+flowchart TD
+    M1["01 · Nền tảng<br/>Dạng động từ và điểm quy chiếu"] --> M2["02 · Hướng di chuyển<br/>in · out · here · back · home"]
+    M2 --> M3["03 · Giao tiếp<br/>from · along · and see"]
+    M3 --> M4["04 · Vận dụng<br/>Hội thoại và sửa lỗi"]
+    M4 --> Q["Kiểm tra tổng hợp"]
+    classDef foundation fill:#dbeafe,stroke:#2563eb,color:#172554,stroke-width:2px;
+    classDef practice fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px;
+    class M1,M2,M3 foundation;
+    class M4,Q practice;
+```
+
+Học theo thứ tự: hiểu hướng di chuyển trước, rồi ghép come với các từ đi kèm. Cuối mỗi bài có nhiệm vụ ngắn; cuối tài liệu có đề kiểm tra và giải thích đáp án.
+
+**Mục tiêu học tập**
+
+- [ ] Nhớ come – came – come và chia được động từ theo ngữ cảnh.
+- [ ] Giải thích được vì sao người nói chọn come thay vì go.
+- [ ] Phân biệt come in, come out, come here, come back và come home.
+- [ ] Hỏi và trả lời về nơi xuất thân; mời bạn tham gia hoặc ghé thăm.
+- [ ] Sửa được lỗi giới từ và chia động từ; đạt ít nhất 80% câu trắc nghiệm và đúng/sai.
+
+**Kiến thức cần chuẩn bị:** chủ ngữ I/you/he/she/we/they, hiện tại đơn, quá khứ đơn, cấu trúc câu hỏi với do/does/did. Các dạng nâng cao như hiện tại hoàn thành được giải thích ngay trong bài.
+
+**Thử đoán trước:** Nếu bạn ở nhà, bạn mời bạn mình đến nhà bằng come hay go? Tại sao nói come home chứ không nói come to home? Hãy tự trả lời trước khi đọc.
+
+---
+
+## 2. Module 01 — Nền tảng: dạng động từ và điểm quy chiếu
+
+### 2.1. Bài 01 — Come, came, come: cách chia động từ
+
+**Come** /kʌm/ thường diễn tả sự di chuyển đến một điểm được lấy làm mốc trong cuộc trò chuyện. Đây là động từ bất quy tắc: quá khứ không thêm `-ed`.
+
+[Nghe phát âm UK/US và tra nghĩa come tại Cambridge Learner's Dictionary](https://dictionary.cambridge.org/dictionary/learner-english/come).
+
+| Dạng | Từ | Khi sử dụng | Ví dụ và nghĩa |
+|---|---|---|---|
+| V1 | come /kʌm/ | Hiện tại đơn với I/you/we/they; sau can, do, does, did | I come here every Friday. — Tôi đến đây mỗi thứ Sáu. |
+| V2 | came /keɪm/ | Quá khứ đơn khẳng định | She came yesterday. — Cô ấy đã đến hôm qua. |
+| V3 | come /kʌm/ | Sau have/has/had trong thì hoàn thành | He has come back. — Anh ấy đã quay lại. |
+| V-ing | coming | Sau am/is/are trong hiện tại tiếp diễn | I'm coming now. — Tôi đang đến đây. |
+| V-s | comes | Hiện tại đơn với he/she/it | She comes here every week. — Cô ấy đến đây mỗi tuần. |
+
+```mermaid
+flowchart LR
+    subgraph P["QUÁ KHỨ"]
+        A["Yesterday<br/>She came here."]
+    end
+    subgraph N["HIỆN TẠI"]
+        B["Every day<br/>She comes here."]
+        C["Right now<br/>She is coming."]
+    end
+    subgraph F["TƯƠNG LAI"]
+        D["Tomorrow<br/>She will come."]
+    end
+    A --> B --> D
+    B -. "Đang diễn ra" .-> C
+    A -. "Liên hệ hiện tại" .-> E["She has come back.<br/>Đã quay lại"]
+    classDef past fill:#ffedd5,stroke:#ea580c,color:#7c2d12;
+    classDef now fill:#dbeafe,stroke:#2563eb,color:#172554;
+    classDef future fill:#dcfce7,stroke:#16a34a,color:#14532d;
+    class A past;
+    class B,C,E now;
+    class D future;
+```
+
+Sơ đồ là trục thời gian minh họa ngữ cảnh, không phải công thức cho mọi tình huống. Hiện tại hoàn thành mô tả sự kiện quá khứ có liên hệ với hiện tại; không dùng với một mốc quá khứ đã kết thúc như yesterday trong cách dùng thông thường.
+
+**Ví dụ có lời giải:** Điền từ vào “What time did you ___ home?”
+
+1. Câu hỏi có trợ động từ `did`, đã mang dấu hiệu quá khứ.
+2. Động từ chính trở về V1.
+3. Kết quả: **What time did you come home?** — Bạn đã về nhà lúc mấy giờ?
+
+> [!WARNING] Hai lỗi quan trọng
+> Không viết `did you came` hoặc `has came`. Hãy dùng `did you come` và `has come`. Dạng `coming` bỏ e cuối trước khi thêm -ing.
 
-Trang trái: Kiến thức và ví dụ minh họa. Trang phải: Exercises 7.1–7.5.
+**Tự luyện:** Điền dạng đúng: (a) She ___ every Monday. (b) They ___ here last night. (c) He has ___ home. (d) I am ___ now.
 
-> Module 02: Động từ trong đời sống Phạm vi: English Vocabulary in Use — Elementary, Unit 7, trang 18–19 (PDF trang 21–22). Trình độ: A1–A2 Hình thức: Tự học từ vựng · Giải thích tiếng Việt · Ví dụ song ngữ · Luyện tập ứng dụng.
+<details>
+<summary>Xem đáp án Bài 01</summary>
+
+(a) comes; (b) came; (c) come; (d) coming.
+
+</details>
+
+### 2.2. Bài 02 — Come và Go: chọn đúng hướng di chuyển
+
+Come và go không tương ứng cứng nhắc với “đến” và “đi” trong tiếng Việt. Bạn phải xác định **điểm quy chiếu**: địa điểm của người nói, người nghe hoặc địa điểm được xem là trung tâm của tình huống.
 
-## 1. Tổng quan bài học
+```mermaid
+flowchart TB
+    subgraph C["COME · hướng về điểm quy chiếu"]
+        direction LR
+        A["Bạn đang ở xa"] -->|come| B["Tôi ở nhà<br/>Điểm quy chiếu"]
+    end
+    subgraph G["GO · hướng tới nơi khác"]
+        direction LR
+        D["Tôi đang ở nhà<br/>Điểm quy chiếu"] -->|go| E["Trường học"]
+    end
+    classDef anchor fill:#dbeafe,stroke:#2563eb,color:#172554,stroke-width:2px;
+    classDef place fill:#f1f5f9,stroke:#64748b,color:#0f172a;
+    class B,D anchor;
+    class A,E place;
+```
 
-### 1.1. Come có nghĩa là gì?
+**Hình minh họa: điểm xuất phát và điểm đến**
 
-Trong tiếng Anh, come thường mang nghĩa đến, đi tới hoặc di chuyển về phía một địa điểm.
+| Nhà | Trường học |
+|:---:|:---:|
+| ![Ngôi nhà](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F3E0.svg "House — OpenMoji") | ![Trường học](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F3EB.svg "School — OpenMoji") |
 
-Tuy nhiên, không phải lúc nào từ "đến" trong tiếng Việt cũng được dịch thành come. Việc lựa chọn giữa come và go phụ thuộc vào hướng di chuyển và vị trí được lấy làm điểm quy chiếu.
+| Tình huống | Câu phù hợp | Lý do |
+|---|---|---|
+| Tôi ở nhà, mời bạn đến nhà | Come to my house. — Hãy đến nhà tôi. | Hướng về người nói |
+| Tôi ở nhà, chuẩn bị đi học và nói với mẹ | I'm going to school. — Con đang đi đến trường. | Đi từ nhà tới nơi khác |
+| Bạn đang chờ tôi ở trường, tôi gọi cho bạn | I'm coming to school now. — Tớ đang đến trường đây. | Hướng tới người nghe |
 
-Ví dụ:
+```mermaid
+flowchart TD
+    A["Xác định người di chuyển và nơi đến"] --> B{"Nơi đến là điểm quy chiếu<br/>của người nói hoặc người nghe?"}
+    B -->|Có| C["Thường dùng COME"]
+    B -->|Không| D["Thường dùng GO"]
+    C --> E["I'm coming to your house."]
+    D --> F["I'm going to the library."]
+    classDef yes fill:#dcfce7,stroke:#16a34a,color:#14532d;
+    classDef no fill:#ffedd5,stroke:#ea580c,color:#7c2d12;
+    class C,E yes;
+    class D,F no;
+```
 
-- Come here, please. — Làm ơn đến đây.
-- Go to school. — Đi đến trường.
-- She came back yesterday. — Cô ấy đã quay lại hôm qua.
-- What time did you come home? — Bạn về nhà lúc mấy giờ?
+Đây là quy tắc định hướng cơ bản, không phải quy tắc tuyệt đối. Come cũng có thể dùng khi mời ai cùng tham gia một chuyến đi với mình (xem Bài 06). Đọc thêm: [Come or go? — Cambridge English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/come-or-go).
 
-Điểm quan trọng là come thường diễn tả chuyển động hướng về người nói, người nghe hoặc địa điểm được coi là điểm đến trong cuộc trò chuyện.
+**Tự luyện:** Bạn đang ở thư viện và gọi một người bạn đến chỗ mình. Chọn come/go trong câu “Can you ___ to the library?” Sau đó đổi bối cảnh: bạn ở nhà và báo với mẹ rằng mình sắp đi thư viện.
 
-### 1.2. Mục tiêu học tập
+<details>
+<summary>Xem đáp án Bài 02</summary>
 
-Sau khi hoàn thành bài học, bạn có thể:
+Can you **come** to the library? / I'm **going** to the library.
 
-1. Phân biệt come và go dựa trên hướng di chuyển.
-2. Sử dụng đúng ba dạng động từ come – came – come.
-3. Giải thích và áp dụng các cụm come in, come out, come back, come home, come from.
-4. Sử dụng những lời mời thông dụng như Come here, Come along và Come and see me.
-5. Đặt câu về nơi xuất thân, thời điểm về nhà và những hoạt động hằng ngày.
-6. Hoàn thành các dạng bài tập điền từ, hội thoại và vận dụng cá nhân.
+</details>
 
-## 2. Kiến thức cốt lõi về Come
+---
 
-### 2.1. Ba dạng động từ: Come – Came – Come
+## 3. Module 02 — Hướng di chuyển và sự trở lại
 
-Come là động từ bất quy tắc (irregular verb). Vì vậy, dạng quá khứ của nó không được tạo bằng cách thêm `-ed`.
+### 3.1. Bài 03 — Come in, come out và come here
 
-| Dạng                 | Động từ | Cách sử dụng                           |
-| -------------------- | ------- | -------------------------------------- |
-| V1 — Nguyên mẫu      | come    | Hiện tại đơn, sau động từ khuyết thiếu |
-| V2 — Quá khứ đơn     | came    | Sự việc đã xảy ra trong quá khứ        |
-| V3 — Quá khứ phân từ | come    | Dùng với have/has/had                  |
-| V-ing                | coming  | Thì tiếp diễn                          |
-| Ngôi thứ ba số ít    | comes   | He/She/It ở hiện tại đơn               |
+![Cánh cửa ra vào](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F6AA.svg "Door — OpenMoji")
 
-Ví dụ theo thời gian:
+**Come in**: đi vào một không gian, thường hướng đến nơi người nói hoặc điểm quy chiếu đang ở. Khi có người gõ cửa, lời mời `Come in!` nghĩa là “Mời vào!”.
 
-| Thì                 | Câu tiếng Anh                | Nghĩa tiếng Việt           |
-| ------------------- | ---------------------------- | -------------------------- |
-| Hiện tại đơn        | I come here every day.       | Tôi đến đây mỗi ngày.      |
-| Hiện tại đơn        | He comes here every Tuesday. | Anh ấy đến đây mỗi thứ Ba. |
-| Quá khứ đơn         | She came yesterday.          | Cô ấy đã đến hôm qua.      |
-| Hiện tại tiếp diễn  | He is coming now.            | Anh ấy đang đến đây.       |
-| Hiện tại hoàn thành | She has come back.           | Cô ấy đã quay lại.         |
+**Come out**: đi ra khỏi một không gian hoặc xuất hiện từ vật chứa. Không chỉ người mà đồ vật cũng có thể come out.
 
-Ghi nhớ:
+**Come here**: di chuyển tới chỗ người nói; thường dùng để gọi ai đó lại gần.
 
-- come → came: Khi nói về một hành động đã xảy ra trong quá khứ.
-- come → comes: Khi chủ ngữ là he, she, it ở hiện tại đơn.
-- come → coming: Khi diễn tả hành động đang diễn ra hoặc một kế hoạch đã được sắp xếp.
-- have/has + come: Không sử dụng have came.
+```mermaid
+flowchart TB
+    subgraph IN["COME IN · đi vào"]
+        direction LR
+        A["Bên ngoài"] -->|come in| B["Bên trong phòng"]
+    end
+    subgraph OUT["COME OUT · đi ra"]
+        direction LR
+        C["Bên trong cửa hàng"] -->|come out| D["Bên ngoài"]
+    end
+    subgraph HERE["COME HERE · đến đây"]
+        direction LR
+        E["Người ở xa"] -->|come here| F["Người nói"]
+    end
+    classDef destination fill:#dcfce7,stroke:#16a34a,color:#14532d,stroke-width:2px;
+    class B,D,F destination;
+```
 
-### 2.2. Phân biệt Come và Go
+Mũi tên chỉ hướng của người hoặc đồ vật. Trong các ví dụ này, ô màu xanh là đích đến. Khi cần nói rõ không gian, dùng **come into + nơi chốn** hoặc **come out of + nơi chốn/vật chứa**.
 
-Đây là kiến thức quan trọng nhất của Unit 07.
+| Cụm | Ví dụ | Nghĩa |
+|---|---|---|
+| come in | Please come in and sit down. | Mời vào và ngồi xuống. |
+| come into | She came into the classroom. | Cô ấy bước vào lớp học. |
+| come out | He came out a minute later. | Anh ấy đi ra một phút sau. |
+| come out of | The ticket comes out of the machine. | Vé đi ra từ máy. |
+| come here | Can you come here for a minute? | Bạn có thể đến đây một phút không? |
 
-- Come: Di chuyển về phía người nói, người nghe hoặc điểm đến đang được lấy làm mốc.
-- Go: Di chuyển tới một nơi khác, thường được nhìn nhận là rời xa vị trí hiện tại.
+![Chiếc vé dùng để minh họa vật đi ra từ máy bán vé](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F3AB.svg "Ticket — OpenMoji")
 
-Sơ đồ đơn giản: GO — đi tới nơi khác; COME — đi về điểm quy chiếu.
+**Ví dụ có lời giải:** Bạn đang chờ ngoài cửa hàng. Một phụ nữ bước ra, tay cầm túi. Có thể nói “A woman came out of the shop with two bags.” Chọn `came` vì sự việc đã xảy ra; `out of` chỉ nơi người phụ nữ đi ra.
 
-Tình huống 1 — Bạn đang ở nhà
+> [!TIP] Nếu không nêu địa điểm, dùng come in hoặc come out. Nếu nêu rõ vật chứa, dùng come into the room hoặc come out of the room. Không thêm to trước here.
 
-Bạn nói với một người bạn:
+**Tự luyện:** Chọn in, out of, here: (a) Please come ___ and sit down. (b) The card came ___ the machine. (c) Come ___! I want to show you something.
 
-\- Come to my house. — Hãy đến nhà tôi.
+<details>
+<summary>Xem đáp án Bài 03</summary>
 
-Bạn dùng come vì nhà của bạn là địa điểm người bạn sẽ di chuyển tới.
+(a) in; (b) out of; (c) here.
 
-Tình huống 2 — Bạn đang chuẩn bị rời nhà
+</details>
 
-Bạn nói:
+### 3.2. Bài 04 — Come back, come home và go back
 
-\- I'm going to school. — Tôi đang đi đến trường.
+![Ngôi nhà — nơi trở về](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F3E0.svg "House — OpenMoji")
 
-Bạn dùng go vì bạn đang di chuyển từ nhà tới một địa điểm khác.
+**Come back** nghĩa là trở lại một địa điểm đã rời đi, với nơi trở lại được coi là điểm quy chiếu. **Come home** nhấn mạnh việc trở về nhà. **Go back** cũng là quay trở lại, nhưng người nói nhìn đích đến như một nơi khác.
 
-Tình huống 3 — Người bạn đang chờ bạn ở trường
+```mermaid
+flowchart LR
+    H["Nhà / điểm quy chiếu"] -->|went away| A["Nơi khác"]
+    A -->|came back / came home| H
+    classDef home fill:#dbeafe,stroke:#2563eb,color:#172554,stroke-width:2px;
+    class H home;
+```
 
-Bạn nói với người bạn đó:
+Một chuyến đi có thể gồm hai chặng: rời nhà (went away) và trở lại nhà (came back hoặc came home). Với come back, có thể nói cả nơi xuất phát bằng `from` và đích đến bằng `to`.
 
-\- I'm coming to school now. — Tôi đang đến trường đây.
+| Cấu trúc | Ví dụ | Nghĩa |
+|---|---|---|
+| come back | She came back yesterday. | Cô ấy quay lại hôm qua. |
+| come back from + place | They came back from Italy. | Họ trở về từ Ý. |
+| come back to + place | Come back to the classroom. | Hãy quay lại lớp. |
+| go back to + place | Go back to your room. | Hãy quay về phòng của bạn. |
+| come home | I came home at nine. | Tôi về nhà lúc chín giờ. |
 
-Lúc này, come phù hợp vì trường học chính là nơi người nghe đang chờ bạn.
+**Điểm dễ nhầm:** `home` và `here` có thể làm trạng từ chỉ đích đến, không cần `to`. Khi dùng một cụm danh từ như `my house`, cần giới từ `to`.
 
-Kết luận: Không có quy tắc đơn giản rằng come luôn là "đến" và go luôn là "đi". Cần xác định ai đang nói, ai đang nghe và địa điểm nào được lấy làm mốc.
+| Đúng | Sai trong ngữ cảnh chỉ đích đến thông thường |
+|---|---|
+| come home | come to home |
+| go home | go to home |
+| come here | come to here |
+| come to my house | come my house |
 
-## 3. Các cách sử dụng quan trọng của Come
+**Hội thoại mẫu:**
 
-### 3.1. Come in và Come out — Đi vào và đi ra
+- Mum: What time did you come home last night? — Tối qua con về nhà lúc mấy giờ?
+- Anne: At about eleven. — Dạ khoảng 11 giờ.
+- Mum: That's much too late! — Như thế muộn quá!
 
-Hai cụm động từ này thường dùng khi mô tả việc đi vào hoặc đi ra khỏi một không gian.
+**Tự luyện:** Dịch sang tiếng Anh: (a) Tôi về nhà lúc sáu giờ mỗi ngày. (b) Cô ấy đã quay lại hôm qua. (c) Họ đã trở về từ Nhật Bản.
 
-#### A. Come in — Đi vào
+<details>
+<summary>Xem đáp án Bài 04</summary>
 
-Come in diễn tả hành động đi từ bên ngoài vào bên trong, thường hướng tới nơi người nói đang ở.
+(a) I come home at six every day. (b) She came back yesterday. (c) They came back from Japan.
 
-Tình huống: Một người gõ cửa phòng làm việc.
+</details>
 
-A: Knock, knock! — Cốc, cốc!
+---
 
-B: Come in! — Mời vào!
+## 4. Module 03 — Nguồn gốc và lời mời
 
-Người bên ngoài mở cửa và bước vào phòng.
+### 4.1. Bài 05 — Come from: hỏi và nói về nơi xuất thân
 
-Một số câu khác:
+![Lá cờ Việt Nam](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F1FB-1F1F3.svg "Vietnam — OpenMoji")
 
-- Please come in. — Xin mời vào.
-- Come in and sit down. — Vào đây và ngồi xuống.
-- Can I come in? — Tôi có thể vào không?
+**Come from** có thể diễn tả nguồn gốc, quê hương hoặc quốc gia xuất thân. Trong nghĩa này, nó thường không mô tả chuyển động đang diễn ra.
 
-#### B. Come out — Đi ra
+Cấu trúc khẳng định: `Subject + come/comes + from + place`.
 
-Come out diễn tả việc đi ra ngoài hoặc xuất hiện từ một không gian bên trong.
+Cấu trúc câu hỏi: `Where + do/does + subject + come from?`
 
-Ví dụ:
+| Câu hỏi | Câu trả lời |
+|---|---|
+| Where do you come from? — Bạn đến từ đâu? | I come from Vietnam. — Tôi đến từ Việt Nam. |
+| Where does she come from? — Cô ấy đến từ đâu? | She comes from Brazil. — Cô ấy đến từ Brazil. |
+| What country do you come from? — Bạn đến từ quốc gia nào? | I'm from Norway. — Tôi đến từ Na Uy. |
 
-A woman came out of the shop with two big bags.
+| Đất nước | Quốc tịch | Câu dùng come from |
+|---|---|---|
+| Vietnam | Vietnamese | I come from Vietnam. |
+| Norway | Norwegian | He comes from Norway. |
+| Brazil | Brazilian | She comes from Brazil. |
+| Japan | Japanese | They come from Japan. |
+| Italy | Italian | We come from Italy. |
 
-→ Một người phụ nữ bước ra khỏi cửa hàng với hai chiếc túi lớn.
+`Where are you from?` và `Where do you come from?` đều có thể hỏi về nơi xuất thân. `I'm Vietnamese` nói về quốc tịch; `I'm from Vietnam` nói về nơi xuất thân. Chúng thường cung cấp thông tin gần nhau nhưng không phải luôn đồng nhất.
 
-Trong tình huống này, người quan sát đang ở bên ngoài cửa hàng.
+**Phân biệt hai nghĩa của from:**
 
-Một ví dụ khác:
+- I come from Vietnam. — Tôi đến từ Việt Nam (nơi xuất thân).
+- I came back from Vietnam yesterday. — Tôi trở về từ Việt Nam hôm qua (hành trình cụ thể).
 
-You put your money in, and the ticket comes out of the machine.
+**Tự luyện:** Đặt câu hỏi về quê hương của một người bạn rồi trả lời thay người đó, dùng she hoặc he.
 
-→ Bạn cho tiền vào, và vé đi ra từ máy.
+<details>
+<summary>Xem đáp án mẫu Bài 05</summary>
 
-Điều này cho thấy come out không chỉ áp dụng cho con người mà còn có thể dùng với đồ vật.
+Where does she come from? She comes from Japan.
 
-So sánh:
+</details>
 
-| Come in          | Come out              |
-| ---------------- | --------------------- |
-| Đi vào bên trong | Đi ra bên ngoài       |
-| Come in, please. | The ticket comes out. |
-| Mời vào.         | Vé đi ra.             |
+### 4.2. Bài 06 — Come along, come with us và come and see
 
-Lưu ý: come out of + địa điểm/vật chứa được dùng khi muốn nói rõ thứ gì đó đi ra từ đâu.
+![Vẫy tay mời bạn cùng tham gia](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F44B.svg "Waving hand — OpenMoji")
 
-### 3.2. Come back — Quay trở lại
+**Come along** có nghĩa là đi cùng hoặc tham gia cùng người khác trong ngữ cảnh lời mời. `Come with us` là một cách nói trực tiếp, tương đương trong tình huống mời đi chung.
 
-Come back nghĩa là quay trở lại một địa điểm đã từng rời đi.
+- We're going to the cinema tonight. Do you want to come along? — Tối nay chúng tôi đi xem phim. Bạn muốn đi cùng không?
+- Come with us! — Đi cùng chúng tôi nhé!
 
-Cách dùng này nhấn mạnh việc trở lại nơi được xem là "ở đây" hoặc điểm quy chiếu của người nói.
+![Rạp chiếu phim](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F3AC.svg "Clapper board — OpenMoji")
 
-Ví dụ:
+**Come and see someone**: đến gặp hoặc ghé thăm ai đó. Không nên dịch từng từ thành “đến và nhìn” trong ngữ cảnh mời thăm.
 
-She went away for three days. She came back yesterday.
+- Come and see me sometime. — Khi nào rảnh hãy ghé thăm tôi nhé.
+- Please come and see us next weekend. — Cuối tuần sau hãy đến thăm chúng tôi nhé.
 
-→ Cô ấy đi vắng ba ngày. Cô ấy đã quay lại hôm qua.
+```mermaid
+flowchart TD
+    A["Bạn muốn mời người khác"] --> B{"Mời đi cùng hay mời ghé thăm?"}
+    B -->|Đi cùng| C["Come along!<br/>Come with us!"]
+    B -->|Ghé thăm| D["Come and see me/us!"]
+    B -->|Đến gần ngay bây giờ| E["Come here, please!"]
+    classDef invitation fill:#fef3c7,stroke:#d97706,color:#78350f;
+    class C,D,E invitation;
+```
 
-Trong câu này:
+Sơ đồ giúp chọn cụm từ theo mục đích giao tiếp. Với lời mời lịch sự, có thể dùng `Would you like to come along?` (Bạn có muốn đi cùng không?).
 
-- went away: Đã rời đi.
-- came back: Đã trở lại.
+**Tự luyện:** Viết hai lời mời: một lời mời bạn đi xem phim cùng nhóm và một lời mời bạn ghé thăm mình cuối tuần.
 
-#### Come back và Go back
+<details>
+<summary>Xem đáp án mẫu Bài 06</summary>
 
-Hai cụm đều mang ý nghĩa quay lại, nhưng khác nhau ở góc nhìn.
+Would you like to come along to the cinema? / Come and see me this weekend.
 
-| Cụm từ    | Ý nghĩa                                     | Ví dụ                 |
-| --------- | ------------------------------------------- | --------------------- |
-| come back | Quay trở lại nơi được coi là điểm quy chiếu | Come back here!       |
-| go back   | Quay về một nơi khác                        | Go back to your room. |
+</details>
 
-Ví dụ:
+---
 
-Come back to the classroom.
+## 5. Module 04 — Hội thoại, sửa lỗi và luyện tập
 
-→ Hãy quay lại lớp học.
+### 5.1. Bài 07 — Hội thoại thực tế và những lỗi thường gặp
 
-Go back to your classroom.
+**Tình huống A — Khách tới phòng làm việc**
 
-→ Hãy quay về lớp học của bạn.
+```mermaid
+sequenceDiagram
+    participant V as Visitor · Khách
+    participant H as Host · Chủ phòng
+    V->>H: Can I come in?
+    H-->>V: Yes, please come in.
+    Note over V,H: Khách bước vào phòng
+    V->>H: Thank you.
+```
 
-Sự khác biệt phụ thuộc vào người nói đang đứng ở đâu và địa điểm nào đang được nhấn mạnh.
+- Can I come in? — Tôi vào được không?
+- Yes, please come in. — Được chứ, mời vào.
+- Thank you. — Cảm ơn bạn.
 
-#### Come back from
+**Tình huống B — Gặp bạn mới**
 
-Khi muốn nói một người trở về từ đâu, sử dụng:
+- A: Where do you come from? — Bạn đến từ đâu?
+- B: I come from Vietnam. — Tôi đến từ Việt Nam.
+- A: Which city? — Thành phố nào?
+- B: Hanoi. — Hà Nội.
 
-come back + from + địa điểm
+**Tình huống C — Hẹn gặp ở trường**
 
-Ví dụ:
+- A: I'm at school. Where are you? — Tớ ở trường rồi. Cậu ở đâu?
+- B: I'm coming now. — Tớ đang đến đây.
+- A: Come and see me after class. — Tan học ghé gặp tớ nhé.
 
-- They came back from Italy yesterday. — Họ đã trở về từ Ý hôm qua.
-- She came back from school. — Cô ấy đã trở về từ trường.
+**Tình huống D — Rủ bạn đi chơi**
 
-### 3.3. Come home — Về nhà
+- A: We're going to the cinema tonight. Do you want to come along? — Tối nay chúng tớ đi xem phim. Cậu muốn đi cùng không?
+- B: Yes, I'd love to! — Có chứ, tớ rất muốn!
 
-Come home được dùng khi nhà là địa điểm được xem là "ở đây" đối với người nói hoặc người nghe.
+**Những lỗi thường gặp**
 
-Ví dụ về cuộc hội thoại giữa mẹ và con:
+| Sai | Đúng | Vì sao? |
+|---|---|---|
+| She come back yesterday. | She came back yesterday. | Quá khứ đơn khẳng định dùng V2. |
+| I come to home at six. | I come home at six. | Home chỉ đích đến không cần to. |
+| She come here every day. | She comes here every day. | Hiện tại đơn với she cần comes. |
+| He is come here now. | He is coming here now. | Tiếp diễn dùng be + V-ing. |
+| They have came back. | They have come back. | V3 của come là come. |
+| Did you came home late? | Did you come home late? | Sau did dùng V1. |
+| Where does she comes from? | Where does she come from? | Sau does dùng V1. |
+| Come my house. | Come to my house. | Danh từ chỉ địa điểm cần to trong mẫu này. |
 
-Mother: What time did you come home last night?
+**Bài tự làm:** Đóng cả hai vai trong một hội thoại gồm 4 lượt: hỏi quê hương, trả lời, mời bạn đi chơi, chấp nhận lời mời. Đọc to hai lần mà không nhìn mẫu.
 
-→ Tối qua con về nhà lúc mấy giờ?
+### 5.2. Bài 08 — Luyện tập tổng hợp và mở rộng
 
-Anne: Oh, about eleven o'clock.
+**Bài A — Điền dạng phù hợp của come**
 
-→ Dạ, khoảng 11 giờ ạ.
+1. Please ___ in and sit down.
+2. She ___ back yesterday.
+3. Where do you ___ from?
+4. He ___ here every Tuesday.
+5. What time did you ___ home?
+6. We're going to a party. Do you want to ___ along?
+7. Every time I pay, the ticket ___ out of the machine.
+8. My friend is ___ to visit me tomorrow.
 
-Mother: What! Eleven! That's much too late!
+<details>
+<summary>Xem đáp án Bài A</summary>
 
-→ Gì cơ! 11 giờ à! Muộn quá đấy!
+1. come; 2. came; 3. come; 4. comes; 5. come; 6. come; 7. comes; 8. coming.
 
-Trong cuộc hội thoại này, người mẹ sử dụng come home vì đang nói về việc người con trở về nhà.
+</details>
 
-Lưu ý về giới từ:
-
-| Đúng              | Sai            |
-| ----------------- | -------------- |
-| Come home.        | Come to home.  |
-| Go home.          | Go to home.    |
-| Come to my house. | Come my house. |
-
-Trong những cách diễn đạt này, home hoạt động như một trạng từ chỉ nơi chốn, vì vậy không cần to. Tuy nhiên, với my house, cần dùng giới từ to.
-
-### 3.4. Come here — Đến đây
-
-Come here dùng khi muốn một người di chuyển đến gần người nói.
-
-Ví dụ:
-
-Come here, please.
-
-→ Làm ơn đến đây.
-
-Can you come here for a minute?
-
-→ Bạn có thể đến đây một phút không?
-
-Cụm này rất phổ biến trong giao tiếp hằng ngày, đặc biệt khi gọi ai đó lại gần.
-
-Không nói come to here trong cách dùng thông thường. Chỉ cần come here.
-
-### 3.5. Come from — Đến từ đâu
-
-Come from được sử dụng để nói về quê hương, đất nước, nơi xuất thân hoặc nguồn gốc.
-
-Cấu trúc:
-
-Subject + come/comes + from + place
-
-Ví dụ:
-
-A: What country do you come from?
-
-→ Bạn đến từ quốc gia nào?
-
-B: I'm from Norway.
-
-→ Tôi đến từ Na Uy.
-
-Có thể trả lời theo những cách khác nhau:
-
-- I come from Norway. — Tôi đến từ Na Uy.
-- I'm from Norway. — Tôi đến từ Na Uy.
-- I'm Norwegian. — Tôi là người Na Uy.
-
-Ba câu này gần giống nhau về thông tin, nhưng câu thứ ba sử dụng tính từ chỉ quốc tịch.
-
-Một số ví dụ bổ sung:
-
-- Where do you come from? — Bạn đến từ đâu?
-- I come from Vietnam. — Tôi đến từ Việt Nam.
-- She comes from Brazil. — Cô ấy đến từ Brazil.
-- They come from Japan. — Họ đến từ Nhật Bản.
-
-Phân biệt với Where are you from?
-
-Trong giao tiếp, hai câu hỏi sau đều tự nhiên:
-
-- Where do you come from?
-- Where are you from?
-
-Cả hai đều có thể hỏi về nơi xuất thân của một người.
-
-### 3.6. Come along — Đi cùng
-
-Come along được sử dụng để mời người khác tham gia hoạt động hoặc đi cùng một nhóm.
-
-Ví dụ:
-
-We're going to a disco tonight. Do you want to come along?
-
-→ Tối nay chúng tôi sẽ đi vũ trường. Bạn có muốn đi cùng không?
-
-Ở đây, come along mang nghĩa tương đương come with us.
-
-Ví dụ khác:
-
-We're going to the cinema. Would you like to come along?
-
-→ Chúng tôi sắp đi xem phim. Bạn có muốn đi cùng không?
-
-### 3.7. Come and see — Đến gặp hoặc đến thăm
-
-Come and see someone là cách diễn đạt thân thiện khi muốn mời ai đó đến gặp hoặc ghé thăm.
-
-Ví dụ:
-
-Come and see me some time.
-
-→ Khi nào rảnh hãy đến thăm tôi nhé.
-
-Please come and see us next weekend.
-
-→ Cuối tuần sau hãy đến thăm chúng tôi nhé.
-
-Điểm cần nhớ:
-
-- come and see me: Đến thăm tôi.
-- come and see us: Đến thăm chúng tôi.
-
-Trong ngữ cảnh này, cụm come and see có thể hiểu tự nhiên là "đến gặp" hoặc "ghé thăm", thay vì dịch cứng thành "đến và nhìn".
-
-## 4. Bảng tổng hợp từ vựng và cụm từ
-
-| Từ/cụm từ      | Nghĩa tiếng Việt  | Ví dụ                        |
-| -------------- | ----------------- | ---------------------------- |
-| come           | đến               | Come here.                   |
-| came           | đã đến            | She came yesterday.          |
-| come in        | đi vào            | Please come in.              |
-| come out       | đi ra             | He came out of the room.     |
-| come back      | quay trở lại      | Come back soon.              |
-| come home      | về nhà            | Come home early.             |
-| come from      | đến từ            | I come from Vietnam.         |
-| come along     | đi cùng           | Do you want to come along?   |
-| come and see   | đến thăm          | Come and see me.             |
-| come here      | đến đây           | Come here, please.           |
-| come to school | đến trường        | He comes to school at eight. |
-| come late      | đến muộn          | She came late.               |
-| come with us   | đi cùng chúng tôi | Come with us.                |
-
-### 4.1. Ghi nhớ theo nhóm
-
-COME
-
-Đi đến · Hướng về · Quay lại
-
-Hướng di chuyển
-
-come in · come out · come here
-
-Quay trở lại
-
-come back · come home
-
-Nguồn gốc
-
-come from
-
-Lời mời
-
-come along · come and see
-
-Khi học một động từ, không nên chỉ ghi nghĩa của từ đơn lẻ. Hãy ghi nhớ cả những cụm thường đi kèm, vì giới từ hoặc trạng từ có thể thay đổi ý nghĩa của động từ.
-
-### 4.2. Phân biệt các giới từ và trạng từ đi với Come
-
-| Thành phần | Chức năng           | Ví dụ            |
-| ---------- | ------------------- | ---------------- |
-| in         | Hướng vào bên trong | Come in.         |
-| out        | Hướng ra ngoài      | Come out.        |
-| back       | Trở lại             | Come back.       |
-| from       | Xuất phát từ đâu    | Come from Italy. |
-| to         | Hướng tới địa điểm  | Come to school.  |
-| along      | Đi cùng, tham gia   | Come along.      |
-
-Một lỗi phổ biến khi học tiếng Anh là ghi nhớ come chỉ mang nghĩa "đến" mà bỏ qua các từ kết hợp với nó.
-
-## 5. Áp dụng vào hội thoại hằng ngày
-
-### 5.1. Tình huống 1 — Mời người khác vào phòng
-
-A: Can I come in?
-
-→ Tôi vào được không?
-
-B: Yes, please come in.
-
-→ Được chứ, mời vào.
-
-A: Thank you.
-
-→ Cảm ơn bạn.
-
-Từ cần nhớ: come in.
-
-### 5.2. Tình huống 2 — Hỏi về quê hương
-
-A: Where do you come from?
-
-→ Bạn đến từ đâu?
-
-B: I come from Vietnam.
-
-→ Tôi đến từ Việt Nam.
-
-A: Which city?
-
-→ Thành phố nào?
-
-B: Hanoi.
-
-→ Hà Nội.
-
-Từ cần nhớ: come from.
-
-### 5.3. Tình huống 3 — Hỏi thời gian về nhà
-
-A: What time did you come home yesterday?
-
-→ Hôm qua bạn về nhà lúc mấy giờ?
-
-B: I came home at nine o'clock.
-
-→ Tôi về nhà lúc 9 giờ.
-
-A: That's quite late!
-
-→ Khá muộn đấy!
-
-Từ cần nhớ: came home.
-
-### 5.4. Tình huống 4 — Mời bạn đi chơi
-
-A: We're going to the cinema tonight.
-
-→ Tối nay chúng tôi sẽ đi xem phim.
-
-B: That sounds great!
-
-→ Nghe tuyệt đấy!
-
-A: Do you want to come along?
-
-→ Bạn muốn đi cùng không?
-
-B: Yes, I'd love to!
-
-→ Có chứ, tôi rất muốn!
-
-Từ cần nhớ: come along.
-
-## 6. Những lỗi thường gặp
-
-### Lỗi 1 — Nhầm Came và Come
-
-Sai: She come back yesterday.
-
-Đúng: She came back yesterday.
-
-Giải thích: Yesterday là dấu hiệu của thời gian trong quá khứ. Vì vậy, động từ phải chuyển sang dạng came.
-
-### Lỗi 2 — Thêm To trước Home
-
-Sai: I come to home at six.
-
-Đúng: I come home at six.
-
-Giải thích: Khi home là trạng từ chỉ đích đến, không cần thêm giới từ to.
-
-### Lỗi 3 — Quên chia động từ với He/She/It
-
-Sai: She come here every day.
-
-Đúng: She comes here every day.
-
-Giải thích: Chủ ngữ she ở hiện tại đơn yêu cầu động từ comes.
-
-### Lỗi 4 — Dùng sai dạng trong hiện tại tiếp diễn
-
-Sai: He is come here now.
-
-Đúng: He is coming here now.
-
-Giải thích: Hiện tại tiếp diễn sử dụng am/is/are + V-ing.
-
-### Lỗi 5 — Dùng sai quá khứ phân từ
-
-Sai: They have came back.
-
-Đúng: They have come back.
-
-Giải thích: Động từ có ba dạng come – came – come, trong đó V3 là come, không phải came.
-
-## 7. Luyện tập ứng dụng
-
-### Bài A — Điền từ thích hợp
-
-Điền dạng đúng của come hoặc một cụm từ chứa come vào chỗ trống.
-
-1. Please \_\_\_\_\_\_ in and sit down.
-2. She \_\_\_\_\_\_ back yesterday.
-3. Where do you \_\_\_\_\_\_ from?
-4. He \_\_\_\_\_\_ here every Tuesday.
-5. What time did you \_\_\_\_\_\_ home?
-6. We are going to a party. Do you want to \_\_\_\_\_\_ along?
-7. The ticket \_\_\_\_\_\_ out of the machine.
-8. My friend is \_\_\_\_\_\_ to visit me tomorrow.
-
-1\.
-
-2\.
-
-3\.
-
-4\.
-
-5\.
-
-6\.
-
-7\.
-
-8\.
-
-Làm lạiKiểm tra đáp án
-
-### Bài B — Dịch câu từ tiếng Việt sang tiếng Anh
-
-Hãy dịch những câu sau, chú ý đến hướng di chuyển và cách chia động từ.
+**Bài B — Dịch sang tiếng Anh**
 
 1. Làm ơn vào đây.
 2. Cô ấy đã quay lại hôm qua.
 3. Tôi đến từ Việt Nam.
-4. Bạn về nhà lúc mấy giờ?
+4. Hôm qua bạn về nhà lúc mấy giờ?
 5. Bạn có muốn đi cùng chúng tôi không?
 
-&#x20;Xem đáp án mẫu
+<details>
+<summary>Xem đáp án Bài B</summary>
 
-### Bài C — Trả lời về bản thân
+1. Please come in. (Nếu gọi người khác lại gần, Please come here.)
+2. She came back yesterday.
+3. I come from Vietnam.
+4. What time did you come home yesterday?
+5. Do you want to come with us? / Do you want to come along?
 
-Trả lời bằng tiếng Anh, sử dụng câu hoàn chỉnh.
+</details>
 
-1. What time do you come home every day? — Bạn về nhà lúc mấy giờ mỗi ngày?
-2. What country do you come from? — Bạn đến từ quốc gia nào?
-3. What do you do when you come into your classroom? — Bạn làm gì khi bước vào lớp học?
+**Bài C — Trả lời về bản thân**
 
-Ví dụ:
+1. What time do you come home every day?
+2. What country do you come from?
+3. What do you do when you come into your classroom?
 
-- I come home at six o'clock every day.
-- I come from Vietnam.
-- I say hello to my teacher when I come into the classroom.
+Đáp án mẫu: I come home at six every day. / I come from Vietnam. / I say hello to my teacher when I come into the classroom.
 
-### Bài D — Luyện tập với Exercises 7.1–7.5
+**Bài D — Quan sát biểu tượng và viết câu thích hợp**
 
-Sử dụng phần bài tập ở trang phải của ảnh ghép để rèn luyện những kỹ năng sau:
+| Tình huống 1 | Tình huống 2 | Tình huống 3 |
+|:---:|:---:|:---:|
+| ![Cửa phòng](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F6AA.svg) | ![Nhà](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F3E0.svg) | ![Vẫy tay](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F44B.svg) |
+| Có người gõ cửa phòng bạn. | Mẹ hỏi con về giờ về nhà hôm qua. | Bạn gọi một người bạn đang đứng xa lại. |
 
-| Bài | Nội dung thực hành                | Kiến thức cần dùng                      |
-| --- | --------------------------------- | --------------------------------------- |
-| 7.1 | Điền từ vào câu và đoạn hội thoại | come in, come out, come from, come back |
-| 7.2 | Trả lời câu hỏi về bản thân       | come home, come from, come into         |
-| 7.3 | Quan sát tranh và viết lời thoại  | come in, come along, come here          |
-| 7.4 | Chia động từ come                 | come, came, comes, coming               |
-| 7.5 | Tra cứu thêm cụm động từ          | come round, come across, come up        |
+<details>
+<summary>Xem đáp án Bài D</summary>
 
-Ở bài 7.5, bạn có thể bắt đầu ghi nhớ một nghĩa thông dụng của từng cụm:
+1. Come in, please. 2. What time did you come home yesterday? 3. Come here, please.
 
-- come round: Ghé thăm nhà ai đó.
-- come across: Tình cờ gặp hoặc tìm thấy.
-- come up: Xuất hiện, nảy sinh.
+</details>
 
-Đây là các nghĩa tham khảo ban đầu. Những cụm động từ này còn có thể mang nghĩa khác tùy ngữ cảnh.
+**Bài E — Mở rộng từ vựng (không bắt buộc)**
 
-## 8. Câu hỏi ôn tập trắc nghiệm
+| Cụm | Một nghĩa thông dụng | Ví dụ |
+|---|---|---|
+| [come round](https://dictionary.cambridge.org/dictionary/english/come-round) | Ghé thăm nhà ai đó (Anh-Anh) | Come round this evening. — Tối nay ghé qua nhé. |
+| [come across](https://dictionary.cambridge.org/dictionary/english/come-across) | Tình cờ gặp hoặc tìm thấy | I came across an old photo. — Tôi tình cờ tìm thấy một bức ảnh cũ. |
+| [come up](https://dictionary.cambridge.org/dictionary/english/come-up) | Xuất hiện, nảy sinh | A problem came up. — Một vấn đề phát sinh. |
 
-Chọn một đáp án đúng nhất cho mỗi câu. Hãy hoàn thành trước khi xem giải thích.
+Các cụm trên có nhiều nghĩa khác; ở trình độ này chỉ cần ghi nhớ nghĩa vừa học.
 
-Câu 1. Bạn đang ở trong phòng. Một người bạn gõ cửa. Bạn nên nói gì?
+**Đối chiếu bài tập sách:** Phần 7.1–7.5 được nhắc trong nội dung Unit 07 bạn cung cấp. Bài A–E ở đây là bài luyện mới tương ứng các kỹ năng điền từ, trả lời cá nhân, quan sát hình, chia động từ và mở rộng từ vựng; không phải bản sao đề sách.
 
-A. Go back!
+---
 
-B. Come in!
+## 6. Hệ thống hóa kiến thức
 
-C. Come from!
+```mermaid
+flowchart LR
+    C["COME<br/>Hướng về điểm quy chiếu"] --> A["Hướng di chuyển"]
+    C --> B["Quay trở lại"]
+    C --> D["Nguồn gốc"]
+    C --> E["Lời mời"]
+    A --> A1["in · out · here"]
+    B --> B1["back · home"]
+    D --> D1["from + place"]
+    E --> E1["along · with us · and see"]
+    classDef root fill:#1d4ed8,stroke:#1e3a8a,color:#ffffff,stroke-width:2px;
+    classDef branch fill:#dbeafe,stroke:#2563eb,color:#172554;
+    classDef leaf fill:#f0fdf4,stroke:#16a34a,color:#14532d;
+    class C root;
+    class A,B,D,E branch;
+    class A1,B1,D1,E1 leaf;
+```
 
-D. Come out!
+Học cụm từ theo nhóm chức năng thay vì ghi nhớ một nghĩa duy nhất của come.
 
-Câu 2. Chọn câu đúng để diễn đạt: 'Cô ấy đã quay lại hôm qua.'
+| Cụm | Nghĩa | Ví dụ ngắn |
+|---|---|---|
+| come | đến | Come to school. |
+| came | đã đến | She came yesterday. |
+| come in | đi vào | Please come in. |
+| come out | đi ra | He came out of the shop. |
+| come back | quay lại | Come back soon. |
+| come home | về nhà | Come home early. |
+| come here | đến đây | Come here, please. |
+| come from | đến từ | I come from Vietnam. |
+| come along | đi cùng | Do you want to come along? |
+| come and see | đến thăm/gặp | Come and see me. |
+| come with us | đi cùng chúng tôi | Come with us! |
+| come late | đến muộn | She came late. |
 
-A. She came back yesterday.
+> [!TIP] Trước khi viết một câu, hãy kiểm tra ba điểm: (1) nghĩa của cụm từ; (2) điểm quy chiếu; (3) dạng của động từ. Nhớ come home/here không cần to, nhưng come to my house cần to.
 
-B. She come back yesterday.
+---
 
-C. She coming back yesterday.
+## 7. Câu hỏi ôn tập
 
-D. She comes back yesterday.
+**Hướng dẫn:** 16 câu chọn một đáp án, 8 câu đúng/sai. Mỗi câu 1 điểm. Hãy làm trước khi xem giải thích. Mục tiêu đề xuất: từ 20/24 câu đúng (trên 80%). Các câu được viết theo cú pháp `### Câu N` để CourseFlow có thể nhận diện.
 
-Câu 3. Câu nào đúng khi hỏi ai đó đến từ quốc gia nào?
+### Câu 1
 
-A. Where do you come home?
+Bạn đang ở trong phòng và nghe bạn mình gõ cửa. Bạn nên nói gì?
 
-B. Where are you come?
+A. Come in!  
+B. Go back!  
+C. Come from!  
+D. Come out!  
 
-C. What country do you come from?
+**Đáp án:** A. **Giải thích:** Come in là lời mời đi vào phòng; out chỉ đi ra, back chỉ quay lại và from chỉ nguồn gốc.
 
-D. What country do you come in?
+### Câu 2
 
-Câu 4. Bạn muốn nói 'Cô ấy về nhà lúc 8 giờ tối' bằng cách dùng come. Câu nào đúng?
+She ___ back yesterday.
 
-A. She comes to home at eight.
+A. come  
+B. came  
+C. coming  
+D. comes  
 
-B. She come home at eight.
+**Đáp án:** B. **Giải thích:** Yesterday chỉ một thời điểm quá khứ đã kết thúc; câu khẳng định dùng came (V2).
 
-C. She is comes home at eight.
+### Câu 3
 
-D. She comes home at eight.
+Your friend is waiting at the library. You call your friend and say:
 
-Câu 5. Bạn muốn mời người bạn tham gia chuyến đi cùng nhóm. Bạn nói gì?
+A. I coming now.  
+B. I came now.  
+C. I'm coming to the library now.  
+D. I come to here now.  
 
-A. Do you want to come along?
+**Đáp án:** C. **Giải thích:** Thư viện là nơi người nghe chờ bạn, phù hợp với come; hành động đang diễn ra dùng am + coming.
 
-B. Where do you come from?
+### Câu 4
 
-C. When did you come home?
+Which sentence correctly means “Cô ấy về nhà lúc 8 giờ mỗi ngày”?
 
-D. Please come out of the shop.
+A. She come home at eight every day.  
+B. She comes to home at eight every day.  
+C. She came home at eight every day.  
+D. She comes home at eight every day.  
 
-Kiểm tra kết quảLàm lại
+**Đáp án:** D. **Giải thích:** Thói quen hiện tại dùng comes với she; home không cần to. C có thể mô tả thói quen trong quá khứ nhưng không phù hợp nghĩa hiện tại được hỏi.
 
-## 9. Tổng kết bài học
+### Câu 5
 
-### 9.1. Những điểm cần ghi nhớ
+Bạn muốn hỏi một người đến từ quốc gia nào. Câu nào phù hợp?
 
-| Kiến thức          | Quy tắc quan trọng                                         |
-| ------------------ | ---------------------------------------------------------- |
-| Come và Go         | Come hướng về điểm quy chiếu; go thường hướng tới nơi khác |
-| Come – Came – Come | Nguyên mẫu – Quá khứ đơn – Quá khứ phân từ                 |
-| Come in / Come out | Đi vào / đi ra                                             |
-| Come back          | Quay trở lại                                               |
-| Come home          | Về nhà, không cần to                                       |
-| Come from          | Nói về nguồn gốc, quê hương                                |
-| Come along         | Đi cùng hoặc tham gia                                      |
-| Come and see       | Đến gặp hoặc ghé thăm                                      |
+A. What country do you come from?  
+B. What country do you come in?  
+C. Where are you come?  
+D. When do you come home?  
 
-### 9.2. Công thức ghi nhớ nhanh
+**Đáp án:** A. **Giải thích:** Come from hỏi về nơi xuất thân; when hỏi thời gian và come in chỉ đi vào.
 
-- Come + in/out/back: Diễn tả hướng hoặc sự trở lại.
-- Come + home/here: Diễn tả điểm đến, không cần to.
-- Come + from + place: Diễn tả nguồn gốc.
-- Come + to + place: Diễn tả việc đi tới một địa điểm.
-- Come + along: Mời tham gia hoặc đi cùng.
+### Câu 6
 
-### 9.3. Checklist hoàn thành
+The ticket ___ out of the machine every time I pay.
 
-- Tôi phân biệt được come và go trong những tình huống đơn giản.
-- Tôi nhớ ba dạng come – came – come.
-- Tôi sử dụng đúng come in, come out, come back, come home.
-- Tôi biết hỏi và trả lời về quê hương bằng come from.
-- Tôi có thể sử dụng come along để mời người khác đi cùng.
-- Tôi hoàn thành Exercises 7.1–7.5.
-- Tôi trả lời đúng ít nhất 4/5 câu trắc nghiệm.
-- Tôi tự viết được ít nhất ba câu có chứa come.
+A. came  
+B. comes  
+C. come  
+D. coming  
 
-Thông điệp cuối bài: Khi sử dụng come, hãy xác định người nào đang di chuyển, di chuyển về đâu và địa điểm nào đang được xem là điểm quy chiếu. Đây là chìa khóa để lựa chọn come và go một cách tự nhiên.
+**Đáp án:** B. **Giải thích:** Ticket là danh từ số ít; hành động lặp lại dùng hiện tại đơn comes.
 
-[← Unit 06: Make và sự tạo ra](https://06-make-made-made.md?utm_source=chatgpt.com) · [Unit 08: Take — Thời gian, phương tiện và mang theo →](https://08-take-took-taken.md?utm_source=chatgpt.com)
+### Câu 7
 
-↑ Trở về mục lục khóa học
+They have ___ back from Italy.
+
+A. came  
+B. comes  
+C. come  
+D. coming  
+
+**Đáp án:** C. **Giải thích:** Have + V3; dạng quá khứ phân từ của come vẫn là come.
+
+### Câu 8
+
+Bạn muốn mời một người bạn tham gia chuyến đi cùng nhóm. Bạn nói gì?
+
+A. What time did you come home?  
+B. Where do you come from?  
+C. Come out of the shop.  
+D. Do you want to come along?  
+
+**Đáp án:** D. **Giải thích:** Come along trong lời mời nghĩa là đi cùng hoặc tham gia.
+
+### Câu 9
+
+What time did you ___ home last night?
+
+A. come  
+B. came  
+C. comes  
+D. coming  
+
+**Đáp án:** A. **Giải thích:** Did đã biểu thị quá khứ, động từ chính phải là V1 come.
+
+### Câu 10
+
+Bạn đang ở ngoài cửa hàng và thấy một người bước ra. Chọn câu mô tả hành động đã xảy ra.
+
+A. She came into the shop.  
+B. She came out of the shop.  
+C. She comes from the shop.  
+D. She came home the shop.  
+
+**Đáp án:** B. **Giải thích:** Come out of chỉ chuyển động từ trong ra ngoài; into chỉ hướng ngược lại.
+
+### Câu 11
+
+Where ___ she come from?
+
+A. do  
+B. is  
+C. does  
+D. are  
+
+**Đáp án:** C. **Giải thích:** Câu hỏi hiện tại đơn có chủ ngữ she dùng does + V1. Không dùng be với mẫu câu này.
+
+### Câu 12
+
+Bạn đang ở nhà và muốn mời bạn mình đến chơi. Câu nào đúng?
+
+A. Come my house.  
+B. Come to home.  
+C. Go here to my house.  
+D. Come to my house.  
+
+**Đáp án:** D. **Giải thích:** Come hướng về người nói; trước cụm danh từ my house cần to.
+
+### Câu 13
+
+I'm ___ to visit you tomorrow.
+
+A. coming  
+B. came  
+C. come  
+D. comes  
+
+**Đáp án:** A. **Giải thích:** Hiện tại tiếp diễn có thể diễn tả kế hoạch đã sắp xếp; am + coming là dạng đúng.
+
+### Câu 14
+
+I ___ an old photo while cleaning my room yesterday. Điền cụm mang nghĩa tình cờ tìm thấy.
+
+A. came along  
+B. came across  
+C. came home  
+D. came in  
+
+**Đáp án:** B. **Giải thích:** Come across có thể nghĩa là tình cờ tìm thấy; yesterday yêu cầu came across.
+
+### Câu 15
+
+Bạn đang ở văn phòng, bảo một đồng nghiệp quay về phòng riêng của họ. Đích đến là nơi khác với chỗ bạn. Chọn câu tự nhiên nhất.
+
+A. Come from your room.  
+B. Come here to your room.  
+C. Go back to your room.  
+D. Come out of your room.  
+
+**Đáp án:** C. **Giải thích:** Go back phù hợp vì người nói ở văn phòng, không ở phòng riêng của đồng nghiệp.
+
+### Câu 16
+
+“Come and see us next weekend” có nghĩa tự nhiên nhất là gì?
+
+A. Hãy nhìn chúng tôi từ xa cuối tuần sau.  
+B. Hãy đi ra khỏi nhà cuối tuần sau.  
+C. Bạn đến từ đâu vào cuối tuần sau?  
+D. Hãy ghé thăm chúng tôi cuối tuần sau.  
+
+**Đáp án:** D. **Giải thích:** Come and see someone trong lời mời mang nghĩa đến gặp hoặc ghé thăm ai đó.
+
+### Câu 17
+
+Đúng hay sai: Ba dạng V1, V2, V3 của come lần lượt là come, came, come.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Come là động từ bất quy tắc với dạng quá khứ phân từ giống nguyên mẫu.
+
+### Câu 18
+
+Đúng hay sai: Trong câu “I come to home every day”, to là bắt buộc.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Home ở đây là trạng từ chỉ đích đến. Câu đúng là I come home every day.
+
+### Câu 19
+
+Đúng hay sai: Người nói có thể dùng come khi di chuyển về phía người nghe, dù người nói chưa đến nơi.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Người nghe cũng có thể là điểm quy chiếu, như I'm coming to your house.
+
+### Câu 20
+
+Đúng hay sai: Come out chỉ dùng cho người, không thể dùng cho đồ vật.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Đồ vật cũng có thể đi ra từ một vật chứa, ví dụ vé ra khỏi máy.
+
+### Câu 21
+
+Đúng hay sai: “Where does she comes from?” là câu hỏi đúng ngữ pháp.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Sau does phải dùng V1: Where does she come from?
+
+### Câu 22
+
+Đúng hay sai: “I come from Vietnam” có thể được dùng để nói về nơi xuất thân.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Come from trong ngữ cảnh giới thiệu bản thân chỉ nguồn gốc, không nhất thiết là chuyển động hiện tại.
+
+### Câu 23
+
+Đúng hay sai: “They have came back” đúng vì came là dạng quá khứ.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Thì hoàn thành dùng V3, không dùng V2. Câu đúng là They have come back.
+
+### Câu 24
+
+Đúng hay sai: “Do you want to come along?” có thể dùng khi mời một người đi xem phim cùng nhóm.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Come along trong ngữ cảnh này nghĩa là đi cùng hoặc tham gia một hoạt động.
+
+---
+
+## 8. Luyện thêm — Quiz tương tác nâng cao
+
+```quiz
+title: Luyện tập vận dụng Come
+questions:
+  - type: fill_blank
+    prompt: "She ___ back yesterday. (come)"
+    blanks: [["came"]]
+    explanation: "Yesterday chỉ quá khứ; dùng came."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "Where does he ___ from?"
+    blanks: [["come"]]
+    explanation: "Sau does dùng nguyên mẫu."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "They have ___ home. (come)"
+    blanks: [["come"]]
+    explanation: "Have + V3; V3 của come là come."
+    difficulty: medium
+  - type: matching
+    prompt: "Ghép cụm từ với ý nghĩa phù hợp."
+    pairs:
+      - { left: "come in", right: "đi vào" }
+      - { left: "come out", right: "đi ra" }
+      - { left: "come back", right: "quay trở lại" }
+      - { left: "come from", right: "đến từ / có nguồn gốc từ" }
+      - { left: "come along", right: "đi cùng nhóm" }
+      - { left: "come and see", right: "đến gặp hoặc ghé thăm" }
+  - type: ordering
+    prompt: "Sắp xếp các nhóm từ thành câu hỏi: Hôm qua bạn về nhà lúc mấy giờ?"
+    items: ["What time", "did you", "come home", "yesterday?"]
+  - type: single
+    prompt: "Chọn câu phù hợp khi bạn đang ở trường và gọi bạn mình đến chỗ bạn."
+    options:
+      - { id: A, text: "Can you go to home?" }
+      - { id: B, text: "Can you come to school?" }
+      - { id: C, text: "Can you came to school?" }
+      - { id: D, text: "Can you comes to school?" }
+    answer: B
+    explanation: "Come hướng về người nói; sau can dùng V1."
+    difficulty: medium
+```
+
+## 9. Tự đánh giá và kế hoạch ôn tập
+
+Điểm phần 7 được tính như sau (không gộp phần luyện thêm):
+
+$$
+\text{Điểm phần trăm} = \frac{\text{Số câu đúng}}{24} \times 100\%
+$$
+
+| Số câu đúng | Hướng ôn tập đề xuất |
+|---|---|
+| 22–24 | Chuyển sang hội thoại tự do và bài tiếp theo |
+| 20–21 | Đạt mục tiêu; ôn lại câu sai |
+| 15–19 | Học lại nhóm kiến thức hay nhầm rồi làm lại đề |
+| 0–14 | Học lại Module 01–03 trước khi luyện đề |
+
+```mermaid
+flowchart TD
+    A["Làm 24 câu không nhìn đáp án"] --> B{"Đúng ít nhất 20 câu?"}
+    B -->|Có| C["Ghi lại lỗi sai và luyện nói"]
+    B -->|Chưa| D["Ôn bài tương ứng với lỗi sai"]
+    D --> E["Tự viết 3 câu mới"]
+    E --> A
+    C --> F["Ôn lại sau 1, 3 và 7 ngày"]
+    classDef good fill:#dcfce7,stroke:#16a34a,color:#14532d;
+    classDef retry fill:#ffedd5,stroke:#ea580c,color:#7c2d12;
+    class C,F good;
+    class D,E retry;
+```
+
+Đây là kế hoạch ôn tập gợi ý, không phải số liệu đo hiệu quả học tập. Không cần đồ thị thống kê vì bài không có dữ liệu định lượng thực nghiệm; các sơ đồ hướng, trục thời gian và quy trình phù hợp hơn.
+
+**Checklist hoàn thành**
+
+- [ ] Tôi phát âm và nhớ ba dạng come – came – come.
+- [ ] Tôi chọn được come hoặc go theo bối cảnh.
+- [ ] Tôi biết dùng in, out of, here, back và home đúng vị trí.
+- [ ] Tôi hỏi và trả lời về nơi xuất thân.
+- [ ] Tôi biết mời bạn đi cùng hoặc ghé thăm.
+- [ ] Tôi viết được ít nhất 5 câu mới và một đoạn hội thoại 4 lượt.
+- [ ] Tôi đạt ít nhất 20/24 câu phần kiểm tra chính.
+- [ ] Tôi tự giải thích được những câu mình đã làm sai.
+
+**Giải thích bằng lời của bạn:** Come khác go như thế nào? Tại sao did you come đúng còn did you came sai? Hãy nghĩ ra một tình huống bạn có thể dùng come along.
+
+## 10. Tài liệu tham khảo và bài tiếp theo
+
+- [Cambridge English Grammar Today — Come or go?](https://dictionary.cambridge.org/grammar/british-grammar/come-or-go): cách chọn động từ dựa trên góc nhìn.
+- [Cambridge Learner's Dictionary — Come](https://dictionary.cambridge.org/dictionary/learner-english/come): định nghĩa, cách chia, phát âm UK/US và ví dụ.
+- [Cambridge Dictionary — Come](https://dictionary.cambridge.org/dictionary/english/come): các nghĩa và cụm động từ liên quan.
+- [OpenMoji](https://openmoji.org/) · [Kho SVG](https://github.com/hfg-gmuend/openmoji) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): toàn bộ hình minh họa biểu tượng trong bài thuộc OpenMoji, không chỉnh sửa. Các hình là gợi ý trực quan, không phải tranh trong sách. Cần kết nối mạng để tải ảnh từ GitHub.
+- Phạm vi Unit 07 và tên bài dựa trên bản nội dung người học cung cấp; phần mở rộng, câu hỏi và ví dụ mới được biên soạn thêm.
+
+**Bài học tiếp theo:** Unit 08 — Take / took / taken: thời gian, phương tiện và mang theo. Bài trước: Unit 06 — Make / made / made. Chỉ thêm đường dẫn nội bộ khi hai file thực sự tồn tại trong cùng khóa học.
+
+[↑ Trở về đầu bài](#unit-07--come--came--come-động-từ-come-và-sự-di-chuyển)

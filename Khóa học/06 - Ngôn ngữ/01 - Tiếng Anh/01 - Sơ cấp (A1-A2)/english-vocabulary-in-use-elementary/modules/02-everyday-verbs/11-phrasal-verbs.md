@@ -1,565 +1,382 @@
-﻿# Unit 11 — Phrasal Verbs: Cụm động từ trong tiếng Anh
+---
+id: evu-elementary--unit-11
+title: "Unit 11 — Phrasal Verbs: Cụm động từ trong tiếng Anh"
+description: "Sử dụng các cụm động từ thông dụng trong sinh hoạt, phân biệt nghĩa theo ngữ cảnh và đặt tân ngữ đúng vị trí."
+order: 11
+difficulty: beginner
+language: vi
+tags: [english, vocabulary, phrasal-verbs, a1, a2]
+objectives:
+  - Giải thích cấu tạo của cụm động từ.
+  - Sử dụng các cụm với get, turn, go, put, come, do và take.
+  - Phân biệt nghĩa theo ngữ cảnh và đặt tân ngữ đúng vị trí.
+  - Áp dụng vào các tình huống giao tiếp hằng ngày.
+assessment: true
+---
 
-> Module 02: Động từ trong đời sống Giáo trình: English Vocabulary in Use — Elementary Phạm vi: Unit 11, trang 26–27 (PDF trang 29–30) Trình độ: A1–A2 Hình thức: Học từ vựng · Giải thích tiếng Việt · Ví dụ song ngữ · Luyện tập
+# Unit 11 — Phrasal Verbs: Cụm động từ trong tiếng Anh
+
+> [!SUMMARY] Tóm tắt bài học
+> Học cụm động từ như một đơn vị nghĩa hoàn chỉnh thay vì dịch từng từ. Bài học tập trung vào 13 cụm chính, các nghĩa thường gặp và quy tắc đặt tân ngữ trong câu.
 
-## 1. Tổng quan bài học
+| Thông tin | Nội dung |
+|---|---|
+| Giáo trình | English Vocabulary in Use — Elementary |
+| Module | 02 — Động từ trong đời sống |
+| Phạm vi | Unit 11, trang 26–27 (PDF trang 29–30) |
+| Trình độ | A1–A2 |
 
-### 1.1. Phrasal Verb là gì?
+## 1. Tổng quan
 
-Trong tiếng Anh, một động từ có thể kết hợp với những từ ngắn như up, down, on, off, over để tạo ra một cụm mang ý nghĩa riêng.
+Bạn thức dậy, mặc áo khoác, bật TV, giảm âm lượng hoặc cởi giày khi về nhà. Tiếng Anh thường diễn đạt những hành động quen thuộc này bằng **phrasal verbs** (cụm động từ). Chỉ cần thay một từ ngắn phía sau động từ, ý nghĩa có thể thay đổi hoàn toàn: `turn on` là bật, nhưng `turn off` là tắt.
 
-Những cụm này được gọi là Phrasal Verbs — Cụm động từ.
+## 2. Mục tiêu học tập
 
-Ví dụ, động từ turn có nghĩa cơ bản là xoay hoặc quay. Tuy nhiên, khi kết hợp với những từ khác, nó tạo thành các ý nghĩa mới.
+- [ ] Giải thích được cấu tạo của phrasal verb.
+- [ ] Sử dụng được 13 cụm chính với 7 động từ get, turn, go, put, come, do và take.
+- [ ] Phân biệt turn on/off và turn up/down.
+- [ ] Xác định nghĩa phù hợp của turn down, do up và take off theo ngữ cảnh.
+- [ ] Đặt danh từ và đại từ tân ngữ đúng vị trí.
+- [ ] Viết và nói được các câu mô tả sinh hoạt hằng ngày.
 
-| Phrasal Verb | Nghĩa tiếng Việt       | Ví dụ               |
-| ------------ | ---------------------- | ------------------- |
-| turn on      | Bật                    | Turn on the TV.     |
-| turn off     | Tắt                    | Turn off the light. |
-| turn up      | Vặn to, tăng âm lượng  | Turn up the music.  |
-| turn down    | Vặn nhỏ, giảm âm lượng | Turn down the TV.   |
+## 3. Kiến thức cần chuẩn bị
 
-Chỉ cần thay một từ nhỏ phía sau turn, ý nghĩa của cả cụm đã thay đổi.
+Bạn chỉ cần biết động từ, danh từ, đại từ tân ngữ (`it`, `them`) và cách chia động từ ở hiện tại, quá khứ đơn. Ví dụ: `get → got`, `go → went`, `do → did`, `take → took`, `put → put`, `turn → turned`.
 
-Điều này cho thấy một nguyên tắc quan trọng:
+## 4. Thử đoán trước
 
-Không nên dịch từng từ riêng lẻ trong phrasal verb. Hãy học cả cụm và đặt nó trong một tình huống cụ thể.
+1. Nếu TV đang tắt, bạn nói *Turn on the TV* hay *Turn up the TV*?
+2. *She turned down the invitation* có phải là cô ấy vặn nhỏ lời mời không?
+3. Khi thay *the TV* bằng *it*, bạn viết *Turn it on* hay *Turn on it*?
+
+Hãy tự đoán trước rồi đối chiếu với các phần dưới đây.
+
+## 5. Kiến thức cốt lõi
+
+### 5.1. Phrasal verb là gì?
+
+Một **phrasal verb** thường gồm một động từ (verb) và một tiểu từ (particle). Trong cách học mở rộng của bài này, ta học cả các cụm động từ kết hợp với giới từ, chẳng hạn *get on with somebody*.
+
+```mermaid
+flowchart LR
+    V["Verb: turn"] --> C["turn + particle"]
+    P["Particle: on / off / up / down"] --> C
+    C --> A["turn on: bật"]
+    C --> B["turn off: tắt"]
+    C --> D["turn up: tăng âm lượng"]
+    C --> E["turn down: giảm âm lượng"]
+    classDef core fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef result fill:#ecfdf5,stroke:#059669,color:#064e3b
+    class V,P,C core
+    class A,B,D,E result
+```
+
+**Cách đọc sơ đồ:** một động từ kết hợp với các tiểu từ khác nhau tạo ra những cụm mang nghĩa khác nhau. Không dịch *get up* thành “lấy lên” khi nói về việc thức dậy.
+
+| Động từ | Tiểu từ | Cụm | Nghĩa trong bài |
+|---|---|---|---|
+| get | up | get up | thức dậy, ra khỏi giường |
+| get | over | get over | bình phục, vượt qua |
+| turn | on | turn on | bật |
+| put | on | put on | mặc vào |
+| take | off | take off | cởi ra / cất cánh |
+
+### 5.2. Nhóm GET — Sinh hoạt, quan hệ và hồi phục
+
+#### 5.2.1. Get up — Thức dậy, ra khỏi giường
+
+![Một người bước ra khỏi giường](https://globalsymbols.com/uploads/production/image/imagefile/45519/17_45520_cdb50209-66e4-41fc-8b1d-10abe3ca3797.png "Get up — ra khỏi giường")
+
+*Hình 1. Get up — ra khỏi giường. [Nguồn: ARASAAC / Global Symbols](https://globalsymbols.com/symbolsets/arasaac/symbols/45520).*
+
+- **I got up at 6.30 this morning.** — Sáng nay tôi dậy lúc 6 giờ 30.
+- **I usually get up early.** — Tôi thường dậy sớm.
+
+| Wake up | Get up |
+|---|---|
+| Tỉnh giấc | Dậy, ra khỏi giường |
+| I woke up at 6. | I got up at 6.30. |
+
+```mermaid
+flowchart LR
+    A["Asleep — đang ngủ"] -->|wake up| B["Awake — đã tỉnh giấc"]
+    B -->|get up| C["Out of bed — ra khỏi giường"]
+    classDef s fill:#f1f5f9,stroke:#64748b,color:#0f172a
+    classDef e fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class A,B s
+    class C e
+```
+
+Một người có thể tỉnh lúc 6 giờ nhưng vẫn nằm trên giường đến 6 giờ 30: *I woke up at six, but I got up at half past six.*
+
+#### 5.2.2. Get on with somebody — Hòa hợp với ai đó
+
+Cụm này diễn tả quan hệ giữa người với người. Có thể thêm *well* hoặc *very well* để thể hiện mức độ hòa hợp.
+
+- **I get on well with my classmates.** — Tôi hòa hợp với các bạn cùng lớp.
+- **I didn't like my sister when I was young, but now we get on very well.** — Khi còn nhỏ tôi không thích chị/em gái mình, nhưng bây giờ chúng tôi rất hòa hợp.
+- **They don't get on with each other.** — Họ không hòa hợp với nhau.
+
+> [!NOTE]
+> *Get on a bus* nghĩa là lên xe buýt. Khi nói về quan hệ, hãy chú ý cấu trúc *get on (well) with somebody*.
+
+#### 5.2.3. Get over — Bình phục, vượt qua
 
-### 1.2. Mục tiêu học tập
+Dùng khi một người vượt qua bệnh tật hoặc một khó khăn.
+
+- **He soon got over his cold.** — Anh ấy nhanh chóng khỏi cảm lạnh.
+- **She got over her illness.** — Cô ấy đã bình phục sau trận ốm.
 
-Sau khi hoàn thành bài học, bạn có thể:
+Cấu trúc: **get over + illness / cold / difficulty**. Không tách *get over* để đưa tân ngữ vào giữa trong nghĩa này.
+
+### 5.3. Nhóm TURN — Bật, tắt và điều chỉnh âm lượng
 
-- Giải thích được cấu tạo của phrasal verb.
-- Nhận diện và sử dụng các cụm động từ thông dụng với get, turn, go, put, come, do và take.
-- Phân biệt những cụm dễ nhầm như turn on/off và turn up/down.
-- Nhận biết một phrasal verb có thể mang nhiều nghĩa.
-- Sử dụng đúng vị trí của tân ngữ trong những cụm như turn it on và put it on.
-- Áp dụng các cụm động từ trong giao tiếp hằng ngày và hoàn thành bài tập.
+| Cụm | Nghĩa | Câu ví dụ | Dịch nghĩa |
+|---|---|---|---|
+| **turn on** | bật | Turn on the TV. | Bật TV lên. |
+| **turn off** | tắt | Turn off the light. | Tắt đèn đi. |
+| **turn up** | vặn to | Turn up the music. | Vặn nhạc to lên. |
+| **turn down** | vặn nhỏ | Turn down the TV. | Vặn TV nhỏ xuống. |
 
-## 2. Cấu tạo của Phrasal Verbs
+```mermaid
+flowchart TB
+    A["TURN"] --> B["Trạng thái thiết bị"]
+    A --> C["Mức âm lượng"]
+    B --> D["ON — bật"]
+    B --> E["OFF — tắt"]
+    C --> F["UP — tăng"]
+    C --> G["DOWN — giảm"]
+    classDef main fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef positive fill:#dcfce7,stroke:#16a34a,color:#14532d
+    classDef negative fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+    class A,B,C main
+    class D,F positive
+    class E,G negative
+```
 
-### 2.1. Công thức cơ bản
+**On/off** thay đổi trạng thái bật/tắt, còn **up/down** thay đổi mức âm lượng. Hãy xem hai mô hình trực quan sau.
 
-Một phrasal verb thường được tạo thành từ hai thành phần:
+```mermaid
+stateDiagram-v2
+    state "OFF — thiết bị tắt" as OFF
+    state "ON — thiết bị bật" as ON
+    OFF --> ON: turn on
+    ON --> OFF: turn off
+```
 
-Verb + Particle (động từ + tiểu từ)
+```mermaid
+flowchart LR
+    L["Thấp: 2/10"] -->|turn up| M["Vừa: 5/10"]
+    M -->|turn up| H["Cao: 8/10"]
+    H -->|turn down| M
+    M -->|turn down| L
+    classDef low fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef mid fill:#dcfce7,stroke:#16a34a,color:#14532d
+    classDef high fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+    class L low
+    class M mid
+    class H high
+```
 
-Tiểu từ có thể là một trạng từ hoặc giới từ.
+```mermaid
+xychart-beta
+    title "Ví dụ thay đổi mức âm lượng"
+    x-axis ["Ban đầu", "Turn up", "Turn up", "Turn down", "Turn down"]
+    y-axis "Mức âm lượng giả định" 0 --> 10
+    line [2, 5, 8, 5, 2]
+```
 
-Ví dụ:
+Đồ thị biểu diễn một chuỗi thao tác giả định: tăng hai lần rồi giảm hai lần. Các mức 2, 5, 8 chỉ là ví dụ minh họa, không phải số liệu đo âm thanh. *Turn down* không nhất thiết tắt hẳn âm thanh.
 
-| Verb | Particle | Phrasal Verb | Nghĩa               |
-| ---- | -------- | ------------ | ------------------- |
-| get  | up       | get up       | Thức dậy            |
-| get  | over     | get over     | Bình phục, vượt qua |
-| turn | on       | turn on      | Bật                 |
-| turn | off      | turn off     | Tắt                 |
-| put  | on       | put on       | Mặc vào             |
-| take | off      | take off     | Cởi ra, cất cánh    |
+**Ví dụ theo tình huống:**
 
-Có những cụm dài hơn hai từ, chẳng hạn:
+- **He always turns on the TV at nine to watch the news.** — Anh ấy luôn bật TV lúc 9 giờ để xem tin tức.
+- **It's sunny. Turn the light off.** — Trời nắng. Hãy tắt đèn đi.
+- **Turn the TV up. I can't hear it.** — Vặn TV to lên. Tôi không nghe thấy.
+- **Turn the TV down. It's too loud.** — Vặn TV nhỏ xuống. Nó quá ồn.
 
-get on with somebody
+### 5.4. Nhóm GO — Tiếp tục và chuông báo / phát nổ
 
-→ Hòa hợp với ai đó.
+#### 5.4.1. Go on — Tiếp tục
 
-Ở đây, get on with hoạt động như một cụm ba thành phần.
+Cấu trúc **go on + V-ing** diễn tả việc tiếp tục một hành động đang làm.
 
-### 2.2. Vì sao không nên dịch từng từ?
+- **Don't stop. Go on talking.** — Đừng dừng lại. Hãy nói tiếp.
+- **She went on writing novels all her life.** — Cô ấy tiếp tục viết tiểu thuyết suốt đời.
+- **Go on reading.** — Hãy đọc tiếp.
 
-Hãy xem ví dụ:
+#### 5.4.2. Go off — Phát nổ hoặc chuông báo reo
 
-Get up
+- **A bomb went off.** — Một quả bom đã phát nổ.
+- **My alarm went off at 6 a.m.** — Chuông báo thức của tôi reo lúc 6 giờ sáng.
 
-- get: có thể mang nghĩa nhận, lấy, trở nên hoặc đến
-- up: lên, phía trên
-- get up: thức dậy, ra khỏi giường
+Trong hai ví dụ trên, chủ ngữ là vật phát nổ hoặc thiết bị phát tín hiệu. *Go off* không có nghĩa là “tắt” trong những tình huống này.
 
-Nếu dịch từng từ thành "lấy lên", bạn sẽ hiểu sai ý nghĩa.
+### 5.5. Nhóm PUT và COME — Mặc đồ và thúc giục
 
-Ví dụ:
+#### 5.5.1. Put on — Mặc, đeo vào
 
-I got up at 6.30 this morning.
+![Một người đang mặc áo khoác xanh](https://globalsymbols.com/uploads/production/image/imagefile/21238/17_21239_c69f09c2-0dd1-4906-bd63-79f3ac68e83e.png "Put on — mặc áo khoác")
 
-→ Sáng nay tôi thức dậy lúc 6 giờ 30.
+*Hình 2. Put on a coat. [Nguồn: ARASAAC / Global Symbols](https://globalsymbols.com/symbolsets/arasaac/symbols/21239?locale=es).*
 
-Trong câu này, got up là dạng quá khứ của get up.
+- **It's cold and windy outside. Put your coat on.** — Ngoài trời lạnh và có gió. Hãy mặc áo khoác vào.
+- **Put on your shoes.** — Hãy đi giày vào.
+- **Put on your hat.** — Hãy đội mũ vào.
 
-Tương tự:
+| Put on | Wear |
+|---|---|
+| Hành động mặc vào | Trạng thái mặc trên người |
+| She puts on her coat. | She is wearing a coat. |
+| Cô ấy mặc áo khoác vào. | Cô ấy đang mặc áo khoác. |
 
-She soon got over her cold.
+#### 5.5.2. Come on — Nhanh lên / Thôi nào
 
-→ Cô ấy nhanh chóng khỏi cảm lạnh.
+*Come on!* có thể dùng để thúc giục hoặc động viên.
 
-Ở đây, get over không mang nghĩa di chuyển qua một vật, mà diễn tả việc bình phục sau khi bị bệnh.
+- **Come on! We're late.** — Nhanh lên! Chúng ta muộn rồi.
+- **Come on! Let's go.** — Nhanh lên! Đi thôi.
+- **Come on! You can do it.** — Cố lên! Bạn làm được mà.
 
-## 3. Nhóm Get — Get up, Get on, Get over
+### 5.6. Một cụm động từ có thể có nhiều nghĩa
 
-### 3.1. Get up — Thức dậy
+#### 5.6.1. Turn down — Vặn nhỏ hoặc từ chối
 
-[Sad Boy Getting Up](https://images.openai.com/static-rsc-4/ZtUg_tIpvMLvybHgyqiJn0YizDzMhMe6jwPSybOXQOUImhjSomgJ7leVrlGN2q68AIDOTQpUcC02mgNQ_08A5bEUq7j0BgxupxUYMGNkM_V1bNS-4dCyXHDM9Pb0Htggs9O0W638op-tTqoiR6VlaelABHyEO2IrjkKMvVixB9n2vnUA7t14lZuOsOEhQx55?purpose=inline)
+| Đối tượng đi kèm | Nghĩa | Ví dụ |
+|---|---|---|
+| music, TV, stereo | giảm âm lượng | She turned down the stereo. |
+| invitation, offer | từ chối | She turned down the invitation. |
 
-Get up có nghĩa là thức dậy và ra khỏi giường.
+- Cô ấy vặn nhỏ dàn âm thanh.
+- Cô ấy từ chối lời mời.
 
-I got up at 6.30 this morning.
+#### 5.6.2. Do up — Cài, buộc hoặc sửa sang
 
-→ Sáng nay tôi dậy lúc 6 giờ 30.
+| Cụm | Nghĩa | Ví dụ |
+|---|---|---|
+| do up a coat | cài áo khoác | She did up her coat. |
+| do up a flat | sửa sang căn hộ | She did up her flat. |
 
-I usually get up early.
+*Flat* là căn hộ trong tiếng Anh-Anh. Câu thứ nhất diễn tả cài áo, câu thứ hai diễn tả sửa sang nhà cửa.
 
-→ Tôi thường dậy sớm.
+#### 5.6.3. Take off — Cởi ra hoặc cất cánh
 
-Phân biệt hai cụm:
+![Máy bay đang cất cánh trong ánh hoàng hôn](https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/An_airplane_takes_off_in_the_sunset.jpg/960px-An_airplane_takes_off_in_the_sunset.jpg "The plane takes off — Máy bay cất cánh")
 
-| Cụm từ  | Nghĩa                    |
-| ------- | ------------------------ |
-| wake up | Tỉnh giấc                |
-| get up  | Ra khỏi giường, thức dậy |
+*Hình 3. The plane takes off. Ảnh: Liuboyoupeter, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_airplane_takes_off_in_the_sunset.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), không chỉnh sửa.*
 
-Ví dụ:
+- **She took off her shoes.** — Cô ấy cởi giày ra.
+- **Our plane takes off at 12.30.** — Máy bay của chúng tôi cất cánh lúc 12 giờ 30.
 
-I woke up at 6, but I got up at 6.30.
+```mermaid
+flowchart TB
+    T["TAKE OFF"] --> Q{"Ngữ cảnh?"}
+    Q -->|Người + quần áo| C["Cởi bỏ"]
+    Q -->|Máy bay làm chủ ngữ| P["Cất cánh"]
+    C --> E["She took off her shoes."]
+    P --> F["The plane took off."]
+    classDef main fill:#dbeafe,stroke:#2563eb,color:#172554
+    classDef ex fill:#ecfdf5,stroke:#059669,color:#064e3b
+    class T,Q main
+    class C,P,E,F ex
+```
 
-→ Tôi tỉnh giấc lúc 6 giờ, nhưng 6 giờ 30 mới ra khỏi giường.
+Không thể chọn nghĩa chỉ từ hai từ *take off*. Hãy nhìn chủ ngữ, tân ngữ và tình huống.
 
-### 3.2. Get on (with somebody) — Hòa hợp với ai đó
+## 6. Giải thích chi tiết: Vị trí tân ngữ
 
-Get on with somebody diễn tả mối quan hệ tốt đẹp hoặc khả năng hòa hợp với người khác.
+### 6.1. Cụm có thể tách (separable)
 
-Ví dụ:
+Với *turn on/off/up/down*, *put on*, *take off* (nghĩa cởi bỏ), *do up*, danh từ tân ngữ có thể đứng sau cả cụm hoặc giữa động từ và tiểu từ.
 
-I hated my sister when I was young, but now we get on very well.
+| Dạng | Ví dụ | Đúng hay sai? |
+|---|---|---|
+| Verb + particle + noun | Turn on the TV. | Đúng |
+| Verb + noun + particle | Turn the TV on. | Đúng |
+| Verb + pronoun + particle | Turn it on. | Đúng |
+| Verb + particle + pronoun | Turn on it. | Sai trong nghĩa bật TV |
 
-→ Khi còn nhỏ, tôi từng không thích chị/em gái mình, nhưng bây giờ chúng tôi rất hòa hợp.
+Khi tân ngữ là đại từ như *it, them*, hãy đặt đại từ ở giữa đối với những cụm có thể tách này.
 
-Các cách diễn đạt:
+### 6.2. Cụm không tách và cụm không cần tân ngữ
 
-- get on well with somebody → hòa hợp với ai
-- get on very well with somebody → rất hòa hợp với ai
-- don't get on with somebody → không hòa hợp với ai
+- **Get over:** She got over her cold. Không viết *She got her cold over* với nghĩa khỏi cảm lạnh.
+- **Get on with:** I get on well with her. Không đặt *her* vào giữa *get* và *on*.
+- **Không cần tân ngữ:** I get up early. / The plane took off. / The alarm went off. / Come on!
 
-Ví dụ:
+```mermaid
+flowchart TB
+    A["Xác định cụm và nghĩa"] --> B{"Có tân ngữ đi kèm?"}
+    B -->|Không| C["The plane took off."]
+    B -->|Có| D{"Cụm có thể tách?"}
+    D -->|Không| E["She got over it."]
+    D -->|Có| F{"Tân ngữ là đại từ?"}
+    F -->|Có| G["Verb + pronoun + particle: Turn it on."]
+    F -->|Không| H["Turn on the TV / Turn the TV on."]
+    classDef decision fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef correct fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class B,D,F decision
+    class C,E,G,H correct
+```
 
-I get on well with my classmates.
+Sơ đồ áp dụng cho các cách dùng đã học. Cần tra cấu trúc từng cụm mới, không suy ra mọi cụm có cùng quy tắc.
 
-→ Tôi hòa hợp với các bạn cùng lớp.
+## 7. Ví dụ minh họa
 
-Lưu ý: Get on còn có nghĩa là lên một phương tiện, như get on a bus. Vì vậy, cần dựa vào ngữ cảnh để hiểu đúng.
+### 7.1. Một buổi sáng trước khi đi học
 
-### 3.3. Get over — Bình phục hoặc vượt qua
+**Đoạn hội thoại:**
 
-Get over thường diễn tả việc vượt qua bệnh tật hoặc một trải nghiệm khó khăn.
+| English | Tiếng Việt |
+|---|---|
+| Mum: Come on! We're late. | Mẹ: Nhanh lên! Chúng ta muộn rồi. |
+| Tom: I got up at 6.30, but I'm still tired. | Tom: Con dậy lúc 6 giờ 30 nhưng vẫn mệt. |
+| Mum: Put your coat on. It's cold. | Mẹ: Mặc áo khoác vào. Trời lạnh đấy. |
+| Tom: OK. I'll do it up. | Tom: Vâng. Con sẽ cài áo lại. |
+| Mum: Turn off the TV before you leave. | Mẹ: Tắt TV trước khi ra ngoài nhé. |
+| Tom: I'll turn it off now. | Tom: Con sẽ tắt ngay bây giờ. |
 
-Ví dụ:
+**Phân tích:** *Come on* dùng để thúc giục; *got up* là quá khứ của *get up*; *put your coat on* chỉ hành động mặc vào; *do it up* và *turn it off* đặt đại từ đúng vị trí.
 
-He soon got over his cold.
+### 7.2. Chọn nghĩa bằng ngữ cảnh
 
-→ Anh ấy nhanh chóng khỏi cảm lạnh.
+**Bài toán:** Dịch *She turned down the job offer.*
 
-She got over her illness.
+1. Xác định cụm: *turned down* là quá khứ của *turn down*.
+2. Xác định tân ngữ: *the job offer* — lời mời làm việc.
+3. Chọn nghĩa: đây không phải thiết bị âm thanh; *turn down* mang nghĩa từ chối.
+4. Kết quả: **Cô ấy đã từ chối lời mời làm việc.**
 
-→ Cô ấy đã bình phục sau trận ốm.
+## 8. Thực hành
 
-Cụm từ:
+### 8.1. Điền tiểu từ
 
-get over + illness / cold / difficulty
+Điền `on`, `off`, `up`, `down`, `over`, `with` vào chỗ trống.
 
-Trong những tình huống này, get over nhấn mạnh việc vượt qua một vấn đề và trở lại trạng thái tốt hơn.
+1. It's dark. Turn ___ the lights.
+2. The plane takes ___ at 8.30.
+3. Come ___! We're late.
+4. It's too loud. Turn ___ the music.
+5. She got ___ her illness quickly.
+6. I get ___ well ___ my sister.
+7. Please take ___ your shoes.
+8. The students went ___ working until late.
 
-## 4. Nhóm Turn — Bật, tắt và điều chỉnh âm lượng
+<details>
+<summary>Xem lời giải</summary>
 
-Động từ turn kết hợp với on, off, up, down để tạo thành bốn cụm rất phổ biến.
+1. on — bật đèn.
+2. off — máy bay cất cánh.
+3. on — thúc giục.
+4. down — giảm âm lượng.
+5. over — bình phục.
+6. on, with — hòa hợp.
+7. off — cởi giày.
+8. on — tiếp tục làm việc.
 
-TURN ON
+</details>
 
-Bật thiết bị
-
-Turn on the TV.
-
-TURN OFF
-
-Tắt thiết bị
-
-Turn off the light.
-
-TURN UP
-
-Tăng âm lượng
-
-Turn up the music.
-
-TURN DOWN
-
-Giảm âm lượng
-
-Turn down the TV.
-
-### 4.1. Turn on — Bật
-
-Sử dụng turn on khi bật một thiết bị điện hoặc nguồn sáng.
-
-Ví dụ:
-
-He always turns on the TV at 9 o'clock to watch the news.
-
-→ Anh ấy luôn bật TV lúc 9 giờ để xem tin tức.
-
-Please turn on the light.
-
-→ Làm ơn bật đèn.
-
-### 4.2. Turn off — Tắt
-
-Turn off mang nghĩa ngược với turn on.
-
-Ví dụ:
-
-It's a sunny day. Turn the light off.
-
-→ Hôm nay trời nắng. Hãy tắt đèn đi.
-
-Turn off the TV before you go to bed.
-
-→ Hãy tắt TV trước khi đi ngủ.
-
-### 4.3. Turn up — Vặn to
-
-Turn up dùng để tăng âm lượng của thiết bị.
-
-Ví dụ:
-
-Turn the TV up. I can't hear it.
-
-→ Hãy vặn TV to lên. Tôi không nghe thấy.
-
-Can you turn up the music?
-
-→ Bạn có thể bật nhạc to hơn không?
-
-### 4.4. Turn down — Vặn nhỏ
-
-Turn down được sử dụng để giảm âm lượng.
-
-Ví dụ:
-
-Turn the TV down. It's too loud.
-
-→ Hãy vặn TV nhỏ xuống. Nó quá ồn.
-
-Please turn down the music.
-
-→ Làm ơn vặn nhỏ nhạc.
-
-### 4.5. Phân biệt bốn cụm Turn
-
-| Tình huống                     | Cụm cần dùng |
-| ------------------------------ | ------------ |
-| TV đang tắt, muốn xem          | turn on      |
-| Đèn đang sáng, muốn tắt        | turn off     |
-| Nhạc quá nhỏ, muốn nghe rõ hơn | turn up      |
-| TV quá ồn, muốn yên tĩnh       | turn down    |
-
-Mẹo ghi nhớ:
-
-- On / Off: Bật hoặc tắt.
-- Up / Down: Tăng hoặc giảm.
-
-## 5. Nhóm Go — Go on và Go off
-
-### 5.1. Go on — Tiếp tục
-
-Go on thường có nghĩa là tiếp tục một hành động.
-
-Ví dụ:
-
-Don't stop. Go on talking. It's very interesting.
-
-→ Đừng dừng lại. Hãy tiếp tục nói. Chuyện rất thú vị.
-
-Cấu trúc thường gặp:
-
-go on + V-ing
-
-Ví dụ:
-
-- go on talking → tiếp tục nói
-- go on working → tiếp tục làm việc
-- go on reading → tiếp tục đọc
-
-She went on writing novels all her life.
-
-→ Cô ấy tiếp tục viết tiểu thuyết suốt cuộc đời.
-
-### 5.2. Go off — Phát nổ
-
-Một nghĩa quan trọng của go off là phát nổ, thường dùng với bom hoặc thiết bị nổ.
-
-Ví dụ:
-
-A bomb went off in a London station today.
-
-→ Một quả bom đã phát nổ tại một nhà ga ở London hôm nay.
-
-Đây là nghĩa cần nhận diện khi nói về sự cố hoặc tin tức.
-
-Ngoài ra, trong giao tiếp thường ngày, go off còn có thể diễn tả chuông báo thức hoặc thiết bị báo động phát ra âm thanh.
-
-Ví dụ bổ sung:
-
-My alarm went off at 6 a.m.
-
-→ Chuông báo thức của tôi reo lúc 6 giờ sáng.
-
-Phân biệt:
-
-| Go on          | Go off                      |
-| -------------- | --------------------------- |
-| Tiếp tục       | Phát nổ hoặc chuông báo reo |
-| Go on talking. | The alarm went off.         |
-
-## 6. Nhóm Put và Come — Mặc đồ và thúc giục
-
-### 6.1. Put on — Mặc vào
-
-[blunt cliparts #4096555 | Clipart Library](https://images.openai.com/static-rsc-4/ER5YW3FfTz8fIopQACBUW85Hq_RwhV7SmLbg2Gs_3_fRhd-7kLWsYtUbeEHj1HKP-wS981vNSc_42DkO54nVfD70iIAItlfNSYEqIeLQLJbJLv8QBsG_45r4X7nlzSwyHroC3ug9C5qQJn1y2zAMpWMXBVAUdlFKQqy6tstwCe4?purpose=inline)
-
-Put on diễn tả hành động mặc hoặc đeo một món đồ lên người.
-
-It's cold and windy outside. Put your coat on.
-
-→ Ngoài trời lạnh và có gió. Hãy mặc áo khoác vào.
-
-Put on your shoes.
-
-→ Hãy đi giày vào.
-
-Cấu trúc:
-
-put on + clothing
-
-Các cụm thường gặp:
-
-- put on a coat → mặc áo khoác
-- put on shoes → đi giày
-- put on a hat → đội mũ
-
-Put on nhấn mạnh hành động mặc vào, còn wear thường diễn tả trạng thái đang mặc.
-
-### 6.2. Come on — Nhanh lên / Thôi nào
-
-Come on! là một câu cảm thán rất phổ biến.
-
-Ví dụ:
-
-Come on! We're late.
-
-→ Nhanh lên! Chúng ta muộn rồi.
-
-Come on! Let's go.
-
-→ Nhanh lên! Đi thôi.
-
-Tùy ngữ cảnh, cụm này có thể mang ý nghĩa thúc giục hoặc động viên người khác.
-
-## 7. Một Phrasal Verb có thể có nhiều nghĩa
-
-Không phải mỗi cụm động từ chỉ có một ý nghĩa.
-
-Cùng một phrasal verb có thể mang những nghĩa khác nhau tùy vào danh từ hoặc tình huống xuất hiện.
-
-Đây là phần quan trọng để tránh dịch sai khi đọc và giao tiếp.
-
-### 7.1. Turn down — Vặn nhỏ hoặc từ chối
-
-Nghĩa 1: Vặn nhỏ âm lượng
-
-She turned down the stereo.
-
-→ Cô ấy vặn nhỏ dàn âm thanh.
-
-Nghĩa 2: Từ chối
-
-She turned down the invitation.
-
-→ Cô ấy đã từ chối lời mời.
-
-| Câu                       | Nghĩa                     |
-| ------------------------- | ------------------------- |
-| Turn down the music.      | Vặn nhỏ nhạc.             |
-| Turn down the invitation. | Từ chối lời mời.          |
-| Turn down the job offer.  | Từ chối lời mời làm việc. |
-
-Không thể dịch turn down thành "vặn nhỏ" trong tất cả các tình huống.
-
-### 7.2. Do up — Cài, buộc hoặc sửa sang
-
-[Papunetin kuvapankki](https://images.openai.com/static-rsc-4/XMZWeLzjSQ8_8x8-hihoKO_TpyE-4DA3aSkn5wnyMBDvrlC22Bz1xEuU-IQjoRaBFzPJ_VR23IQ5ClL3PB_xPpWSymR8p_jPPNu1GgEQgUhETUF__4Gt5v0pkb7_OvUGIy_8KQ6Ji3InxtEezY7ZdDqCx28llpQhlHyGxrpj2-0?purpose=inline)
-
-Do up a coat
-
-Cài áo khoác.
-
-[Paint repair team. Decorative repairment plaster of house room, craftsman master renovate putty wall apartment, process maintenance builder](https://images.openai.com/static-rsc-4/Md1rgMKNUyVMnerH-YPqornwBqSPR-_pcnxOqHOjmMWl63V714cZ8wRwV0UDH_MH_04P23C-34g0OnrQqEMurQbC9eS9tj8kPb3NcNvALEKuZRLDjKzCYz_phmSfwsX2oAMzMx5v9s6_i-qViHUi2YF5d5OR6EvyFs93JLV_wrctPA0ZTbFttw5qh_8NjmhB?purpose=inline)
-
-Do up a flat
-
-Sửa sang căn hộ.
-
-Hai ví dụ:
-
-She did up her coat.
-
-→ Cô ấy đã cài áo khoác.
-
-She did up her flat.
-
-→ Cô ấy đã sửa sang căn hộ.
-
-Cùng một cụm do up, nhưng nghĩa thay đổi theo đối tượng.
-
-### 7.3. Take off — Cởi ra hoặc cất cánh
-
-[Put on - Take off shoes](https://images.openai.com/static-rsc-4/xCumDp6Vr8ELaLK2ml2L01fWX8An-4JdlMag-rfKTKmYc75kY_rYKllz7zUEXKoTMwnCI_aCCNRGPlDXQEEUMW0eHfytfufLPi4MWLjycb78-yH2xk3H2MYtHGuHVGusVYFiwQc3eDOP66SYqU7QRsKTHHIssOAh2gfd5b5ZzFC2QvJE_ACkhLh1OkROhS98?purpose=inline)
-
-Take off shoes
-
-Cởi giày.
-
-[Take off plane from the runway](https://images.openai.com/static-rsc-4/tqN_XXmhC8bX9U2cQi4HpeoYiFx1Al1reM38s_0ftCw4crUVquTNq7DPSatGfX285bPZ-Pko4KglQgCvi-XqP7KuweDepEQjhGBtqkV7eU7awvrYzQbVcmIFh2nDvEeAQTcupo4vd5-UvCJC9hZlYciL1FCZm2zeEaD5MjZIkiTr_FC7UkKTIyXEQqsx7t18?purpose=inline)
-
-Plane takes off
-
-Máy bay cất cánh.
-
-Nghĩa 1: Cởi bỏ quần áo, giày dép
-
-She took off her shoes.
-
-→ Cô ấy cởi giày ra.
-
-Nghĩa 2: Máy bay cất cánh
-
-Our plane takes off at 12.30.
-
-→ Máy bay của chúng tôi cất cánh lúc 12 giờ 30.
-
-Khi gặp take off, hãy xác định chủ ngữ và đối tượng liên quan để lựa chọn nghĩa phù hợp.
-
-## 8. Vị trí tân ngữ trong Phrasal Verbs
-
-Một điểm ngữ pháp quan trọng là không phải phrasal verb nào cũng có cùng cách sắp xếp các thành phần.
-
-### 8.1. Cụm động từ có thể tách
-
-Với các cụm như turn on, turn off, put on, take off và do up, danh từ có thể đứng ở hai vị trí.
-
-Ví dụ:
-
-Turn on the TV.
-
-Hoặc:
-
-Turn the TV on.
-
-Cả hai đều đúng.
-
-Tương tự:
-
-- Put on your coat.
-- Put your coat on.
-
-Tuy nhiên, khi tân ngữ là đại từ như it hoặc them, ta phải đặt đại từ vào giữa hai thành phần.
-
-| Đúng           | Sai            |
-| -------------- | -------------- |
-| Turn it on.    | Turn on it.    |
-| Put it on.     | Put on it.     |
-| Take them off. | Take off them. |
-| Do it up.      | Do up it.      |
-
-### 8.2. Không phải cụm nào cũng có thể tách
-
-Ví dụ:
-
-I get on well with my sister.
-
-→ Tôi hòa hợp với chị/em gái của mình.
-
-Không thể tùy tiện di chuyển my sister vào giữa get và on.
-
-Tương tự:
-
-She got over her cold.
-
-→ Cô ấy đã khỏi cảm lạnh.
-
-Không viết She got her cold over với nghĩa này.
-
-Quy tắc: Hãy ghi nhớ cả cấu trúc của cụm động từ, không chỉ ghi nhớ nghĩa.
-
-## 9. Tổng hợp các Phrasal Verbs quan trọng
-
-| Phrasal Verb | Nghĩa               | Câu ví dụ                       |
-| ------------ | ------------------- | ------------------------------- |
-| get up       | Thức dậy            | I get up at 6.                  |
-| get on with  | Hòa hợp với         | I get on well with her.         |
-| get over     | Bình phục, vượt qua | He got over his cold.           |
-| turn on      | Bật                 | Turn on the TV.                 |
-| turn off     | Tắt                 | Turn off the light.             |
-| turn up      | Vặn to              | Turn up the music.              |
-| turn down    | Vặn nhỏ             | Turn down the TV.               |
-| turn down    | Từ chối             | She turned down the invitation. |
-| go on        | Tiếp tục            | Go on talking.                  |
-| go off       | Phát nổ             | The bomb went off.              |
-| put on       | Mặc vào             | Put on your coat.               |
-| come on      | Nhanh lên           | Come on! We're late.            |
-| do up        | Cài, buộc           | Do up your coat.                |
-| do up        | Sửa sang            | They did up the flat.           |
-| take off     | Cởi ra              | Take off your shoes.            |
-| take off     | Cất cánh            | The plane took off.             |
-
-### Ghi nhớ theo chủ đề
-
-\#chatgpt-mermaid-\_r_28l\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_28l\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_28l\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_28l\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_28l\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_28l\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_28l\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_28l\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_28l\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_28l\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_28l\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_28l\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_28l\_ p{margin:0;}#chatgpt-mermaid-\_r_28l\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_28l\_ .label text,#chatgpt-mermaid-\_r_28l\_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ .node rect,#chatgpt-mermaid-\_r_28l\_ .node circle,#chatgpt-mermaid-\_r_28l\_ .node ellipse,#chatgpt-mermaid-\_r_28l\_ .node polygon,#chatgpt-mermaid-\_r_28l\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .rough-node .label text,#chatgpt-mermaid-\_r_28l\_ .node .label text,#chatgpt-mermaid-\_r_28l\_ .image-shape .label,#chatgpt-mermaid-\_r_28l\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_28l\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .rough-node .label,#chatgpt-mermaid-\_r_28l\_ .node .label,#chatgpt-mermaid-\_r_28l\_ .image-shape .label,#chatgpt-mermaid-\_r_28l\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_28l\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_28l\_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_28l\_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_28l\_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-\_r_28l\_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_28l\_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_28l\_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_28l\_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-\_r_28l\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_28l\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_28l\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_28l\_ .icon-shape,#chatgpt-mermaid-\_r_28l\_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_28l\_ .icon-shape p,#chatgpt-mermaid-\_r_28l\_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-\_r_28l\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_28l\_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_28l\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_28l\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_28l\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_28l\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_28l\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_28l\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_28l\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_28l\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_28l\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_28l\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_28l\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_28l\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_28l\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_28l\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .node rect,#chatgpt-mermaid-\_r_28l\_ .node circle,#chatgpt-mermaid-\_r_28l\_ .node ellipse,#chatgpt-mermaid-\_r_28l\_ .node polygon,#chatgpt-mermaid-\_r_28l\_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_28l\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_28l\_ .node.mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_28l\_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_28l\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_28l\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}Phrasal VerbsHoạt động cá nhânThiết bị và âm thanhChuyển động và hành độngTrạng thái và quan hệget upput on / take offdo upturn on / offturn up / downgo ongo offcome onget on withget over
-
-Sơ đồ giúp liên kết từ vựng với tình huống sử dụng. Khi ôn tập, hãy nhớ những cụm thuộc cùng một nhóm thay vì học riêng từng từ.
-
-## 10. Luyện tập ứng dụng
-
-### Bài A — Hoàn thành câu
-
-Điền một tiểu từ thích hợp: `on`, `off`, `up`, `down`, `over` hoặc `with`.
-
-1. It's dark. Turn \_\_\_\_\_\_ the lights.
-2. The plane takes \_\_\_\_\_\_ at 8.30.
-3. Come \_\_\_\_\_\_! We're late.
-4. It's too loud. Turn \_\_\_\_\_\_ the music.
-5. She got \_\_\_\_\_\_ her illness quickly.
-6. I get \_\_\_\_\_\_ well \_\_\_\_\_\_ my sister.
-7. Please take \_\_\_\_\_\_ your shoes.
-8. The students went \_\_\_\_\_\_ working until late.
-
-### Bài B — Chọn đúng Phrasal Verb
-
-Chọn cụm từ phù hợp với tình huống.
-
-1\. Bạn muốn xem TV nhưng TV đang tắt.
-
-A. turn off B. turn on C. turn down D. get over
-
-2\. Một người đang nói chuyện rất thú vị. Bạn muốn họ tiếp tục.
-
-A. go off B. put on C. go on D. take off
-
-3\. Trời lạnh và bạn cần mặc áo khoác.
-
-A. put on B. get on C. turn up D. take off
-
-4\. Bạn muốn từ chối một lời mời.
-
-A. turn on B. turn down C. go on D. get up
-
-### Bài C — Dịch câu sang tiếng Anh
+### 8.2. Dịch sang tiếng Anh
 
 1. Tôi thức dậy lúc 6 giờ 30 sáng nay.
 2. Làm ơn bật TV lên.
@@ -572,9 +389,25 @@ A. turn on B. turn down C. go on D. get up
 9. Nhanh lên! Chúng ta muộn rồi.
 10. Anh ấy đã nhanh chóng khỏi cảm lạnh.
 
-### Bài D — Sửa lỗi sai
+<details>
+<summary>Xem đáp án mẫu</summary>
 
-Mỗi câu sau có một lỗi liên quan đến phrasal verb. Hãy viết lại cho đúng.
+1. I got up at 6.30 this morning.
+2. Please turn on the TV.
+3. Turn down the music. It's too loud.
+4. She turned down the invitation.
+5. The plane takes off at 12.30.
+6. I get on well with my classmates.
+7. She took off her shoes.
+8. Don't stop. Go on talking.
+9. Come on! We're late.
+10. He soon got over his cold.
+
+Các cách viết tương đương như *Turn the TV on* cũng đúng.
+
+</details>
+
+### 8.3. Sửa lỗi
 
 1. Please turn on it.
 2. She take off her shoes yesterday.
@@ -583,147 +416,370 @@ Mỗi câu sau có một lỗi liên quan đến phrasal verb. Hãy viết lại
 5. He got up over his cold.
 6. Put on it before you go outside.
 
-### Bài E — Viết câu về bản thân
+<details>
+<summary>Xem lời giải</summary>
 
-Viết ít nhất năm câu sử dụng những cụm đã học.
+1. Please turn it on. — Đại từ ở giữa.
+2. She took off her shoes yesterday. — Quá khứ của take là took.
+3. I get on very well with my sister. — Cần with.
+4. The plane took off at noon. — Take off nghĩa là cất cánh.
+5. He got over his cold. — Không thêm up.
+6. Put it on before you go outside. — Đại từ ở giữa.
 
-Gợi ý:
+</details>
 
-- Bạn thường thức dậy lúc mấy giờ?
-- Bạn làm gì khi TV quá ồn?
-- Bạn có hòa hợp với anh chị em hoặc bạn bè không?
-- Bạn thường mặc gì khi trời lạnh?
-- Khi đang học mà gặp bài khó, bạn có tiếp tục học không?
+### 8.4. Viết về bản thân
 
-### Bài F — Exercises 11.1–11.5
+Viết ít nhất năm câu về giờ thức dậy, quần áo khi trời lạnh, quan hệ bạn bè, điều chỉnh TV và việc tiếp tục học khi gặp bài khó. Đọc từng câu thành tiếng, rồi thử thay danh từ bằng `it` hoặc `them` nếu phù hợp.
 
-Sử dụng trang Exercises bên phải của hình đầu bài để thực hành.
+### 8.5. Luyện tập trong giáo trình
 
-| Bài tập | Nội dung                            | Kỹ năng                |
-| ------- | ----------------------------------- | ---------------------- |
-| 11.1    | Nối các câu có ý nghĩa liên quan    | Hiểu tình huống        |
-| 11.2    | Điền tiểu từ thích hợp              | Nhận diện cấu trúc     |
-| 11.3    | Mô tả tranh bằng phrasal verbs      | Ứng dụng từ vựng       |
-| 11.4    | Phân nhóm phrasal verbs             | Hệ thống hóa kiến thức |
-| 11.5    | Thay cụm diễn đạt bằng phrasal verb | Viết lại câu           |
+| Bài | Nhiệm vụ | Kỹ năng |
+|---|---|---|
+| 11.1 | Nối các câu có ý nghĩa liên quan | Hiểu tình huống |
+| 11.2 | Điền tiểu từ | Nhận diện cấu trúc |
+| 11.3 | Mô tả tranh bằng phrasal verbs | Ứng dụng từ vựng |
+| 11.4 | Phân nhóm phrasal verbs | Hệ thống hóa |
+| 11.5 | Thay cụm diễn đạt bằng phrasal verb | Viết lại câu |
 
-Ở bài 11.4, không có một cách phân nhóm duy nhất. Bạn có thể nhóm theo chủ đề, theo động từ chính hoặc theo nghĩa.
+Có thể phân nhóm theo chủ đề, động từ chính hoặc nghĩa. Sử dụng trang bài tập 27 của giáo trình để làm các bài 11.1–11.5; nội dung đề gốc không được tái tạo ở đây vì trang bài tập chưa được cung cấp.
 
-## 11. Câu hỏi ôn tập trắc nghiệm
+## 9. Những lỗi thường gặp
 
-Chọn một đáp án đúng nhất cho mỗi câu hỏi.
+| Lỗi | Cách sửa | Lý do |
+|---|---|---|
+| Turn on the music. (khi nhạc quá nhỏ và đang phát) | Turn up the music. | Tăng âm lượng, không phải bật. |
+| Turn on it. | Turn it on. | Đại từ đứng giữa. |
+| Take off them. | Take them off. | Đại từ đứng giữa. |
+| I get on well my sister. | I get on well with my sister. | Thiếu with. |
+| She got her cold over. | She got over her cold. | Không tách trong nghĩa bình phục. |
+| She take off her shoes yesterday. | She took off her shoes yesterday. | Cần dạng quá khứ. |
+| Go on talk. | Go on talking. | Go on + V-ing khi tiếp tục cùng hành động. |
+
+> [!TIP] Học theo cụm và ngữ cảnh
+> Khi gặp một cụm nhiều nghĩa, viết hai câu chứa các tân ngữ hoặc chủ ngữ khác nhau. Ví dụ: *turn down the TV* và *turn down an invitation*.
+
+## 10. Giải thích bằng lời của bạn
+
+Không nhìn bảng từ vựng, hãy tự trả lời: phrasal verb là gì? Vì sao *turn down* có hai nghĩa? Khi nào phải viết *turn it on*? Tự tạo một ví dụ với *take off* nghĩa cởi bỏ và một ví dụ nghĩa cất cánh. Sau đó đối chiếu bài học.
+
+## 11. Câu hỏi ôn tập
+
+Chọn một đáp án đúng nhất, trừ câu có ghi chọn nhiều. Các câu đúng/sai có hai lựa chọn A và B. Mục tiêu tự luyện: đạt ít nhất 16/20 câu, sau đó làm lại những câu sai.
 
 ### Câu 1
 
-Bạn đang nghe nhạc, nhưng âm lượng quá lớn. Bạn nên nói gì?
+Bạn muốn xem TV nhưng TV đang tắt. Bạn nên nói gì?
 
-A. Please turn up the music. B. Please turn on the music. C. Please turn down the music. D. Please go on the music.
+A. Turn off the TV.  
+B. Turn on the TV.  
+C. Turn down the TV.  
+D. Get over the TV.
 
-Đáp án: C.
-
-Giải thích: Turn down diễn tả việc giảm âm lượng. Turn up có nghĩa ngược lại là tăng âm lượng.
+**Đáp án:** B. **Giải thích:** Turn on là bật thiết bị. Turn off là tắt, turn down là giảm âm lượng, get over là vượt qua hoặc bình phục.
 
 ### Câu 2
 
-Trong câu She turned down the invitation, cụm turned down có nghĩa gì?
+I can hardly hear the music. Please ___ the volume.
 
-A. Vặn nhỏ. B. Từ chối. C. Tiếp tục. D. Chấp nhận.
+A. turn up  
+B. turn off  
+C. turn down  
+D. take off
 
-Đáp án: B.
-
-Giải thích: Khi đi với invitation, cụm turn down mang nghĩa từ chối lời mời, không phải giảm âm lượng.
+**Đáp án:** A. **Giải thích:** Hardly hear nghĩa là hầu như không nghe thấy, vì vậy cần tăng âm lượng. Các phương án còn lại lần lượt là tắt, giảm và cởi bỏ/cất cánh.
 
 ### Câu 3
 
-Câu nào sử dụng phrasal verb đúng ngữ pháp?
+Bạn tỉnh giấc lúc 6 giờ nhưng đến 6 giờ 30 mới ra khỏi giường. Câu nào diễn đạt đúng?
 
-A. Turn on it. B. Put on them. C. Take off them. D. Turn it on.
+A. I got over at six, but I woke up at 6.30.  
+B. I got up at six, but I woke up at 6.30.  
+C. I went off at six, but I got up at 6.30.  
+D. I woke up at six, but I got up at 6.30.
 
-Đáp án: D.
-
-Giải thích: Với phrasal verb có thể tách như turn on, đại từ tân ngữ it phải đứng giữa động từ và tiểu từ.
+**Đáp án:** D. **Giải thích:** Wake up là tỉnh giấc, get up là dậy khỏi giường. B đảo thứ tự, còn A và C dùng cụm không phù hợp.
 
 ### Câu 4
 
-Trong câu The plane took off at noon, cụm took off có nghĩa gì?
+She turned down the invitation. Cụm turned down nghĩa là gì?
 
-A. Cất cánh. B. Cởi quần áo. C. Hạ cánh. D. Tiếp tục bay.
+A. Chấp nhận.  
+B. Vặn nhỏ âm lượng.  
+C. Từ chối.  
+D. Cài áo.
 
-Đáp án: A.
-
-Giải thích: Khi chủ ngữ là the plane, take off thường mang nghĩa máy bay cất cánh.
+**Đáp án:** C. **Giải thích:** Invitation là lời mời, do đó turn down mang nghĩa từ chối. Nghĩa giảm âm lượng chỉ phù hợp với ngữ cảnh âm thanh.
 
 ### Câu 5
 
-Bạn muốn nói "Cô ấy đã nhanh chóng bình phục sau trận ốm". Câu nào đúng?
+Chọn cách thay the TV bằng it trong câu Turn on the TV.
 
-A. She got on her illness quickly. B. She turned off her illness quickly. C. She got over her illness quickly. D. She went on her illness quickly.
+A. Turn on it.  
+B. Turn it on.  
+C. Turn it off.  
+D. Turn on them.
 
-Đáp án: C.
+**Đáp án:** B. **Giải thích:** Đại từ it đứng giữa turn và on. A sai vị trí; C đổi nghĩa thành tắt; D sai cả vị trí lẫn đại từ.
 
-Giải thích: Get over an illness có nghĩa là bình phục sau khi bị bệnh. Got là dạng quá khứ của get.
+### Câu 6
 
-## 12. Tổng kết và kiểm tra hoàn thành
+He was ill last week, but he has now ___ his cold.
 
-### 12.1. Những kiến thức cần nhớ
+A. got on  
+B. got up  
+C. turned down  
+D. got over
 
-Phrasal verbs là những cụm động từ được tạo bằng cách kết hợp một động từ với một hoặc nhiều tiểu từ.
+**Đáp án:** D. **Giải thích:** Get over a cold là khỏi cảm lạnh. Get on liên quan đến quan hệ hoặc lên phương tiện, get up là dậy, turn down là giảm âm lượng hoặc từ chối.
 
-Khi học, cần ghi nhớ ba điều:
+### Câu 7
 
-Thứ nhất: Tiểu từ có thể làm thay đổi ý nghĩa của động từ.
+I get on very well ___ my new classmates.
 
-- turn on → bật
-- turn off → tắt
-- turn up → vặn to
-- turn down → vặn nhỏ
+A. with  
+B. over  
+C. off  
+D. up
 
-Thứ hai: Một phrasal verb có thể mang nhiều nghĩa.
+**Đáp án:** A. **Giải thích:** Cấu trúc chỉ quan hệ là get on (well) with somebody. Các tiểu từ khác không hoàn thành cấu trúc này.
 
-- take off → cởi ra / cất cánh
-- turn down → vặn nhỏ / từ chối
-- do up → cài, buộc / sửa sang
+### Câu 8
 
-Thứ ba: Cấu trúc câu cũng quan trọng như nghĩa.
+Don't stop. Go on ___ your story.
 
-- Turn on the TV. — Đúng
-- Turn the TV on. — Đúng
-- Turn it on. — Đúng
-- Turn on it. — Sai
+A. tell  
+B. told  
+C. telling  
+D. tells
 
-### 12.2. Phương pháp ghi nhớ hiệu quả
+**Đáp án:** C. **Giải thích:** Go on + V-ing diễn tả tiếp tục cùng một hành động. Các dạng tell, told, tells không phù hợp với cấu trúc này.
 
-Khi gặp một phrasal verb mới, hãy tạo một mục ghi nhớ gồm ba thông tin:
+### Câu 9
 
-| Thành phần          | Ví dụ                       |
-| ------------------- | --------------------------- |
-| Phrasal verb        | turn down                   |
-| Nghĩa theo ngữ cảnh | vặn nhỏ / từ chối           |
-| Câu ví dụ           | Please turn down the music. |
+My alarm went off at six. Câu này nghĩa là gì?
 
-Nên ghi thêm một câu thứ hai nếu cụm có nhiều nghĩa.
+A. Tôi tắt chuông lúc 6 giờ.  
+B. Chuông báo thức reo lúc 6 giờ.  
+C. Tôi ra khỏi giường lúc 6 giờ.  
+D. Chuông ngừng reo lúc 6 giờ.
 
-Ví dụ:
+**Đáp án:** B. **Giải thích:** Go off với alarm là chuông reo. Turn off mới diễn tả hành động tắt thiết bị; get up mới là dậy.
 
-She turned down the invitation.
+### Câu 10
 
-→ Cô ấy từ chối lời mời.
+It's cold outside. ___ your coat before you leave.
 
-Cách này giúp bạn ghi nhớ ngữ cảnh thay vì chỉ học một bản dịch tiếng Việt.
+A. Put on  
+B. Take off  
+C. Get over  
+D. Go on
 
-### 12.3. Checklist hoàn thành
+**Đáp án:** A. **Giải thích:** Put on là mặc vào. Take off có nghĩa trái ngược trong ngữ cảnh quần áo; get over và go on không dùng để mặc đồ.
 
-- Tôi đã hiểu cấu tạo của phrasal verbs.
-- Tôi phân biệt được turn on, turn off, turn up, turn down.
-- Tôi đã học các cụm get up, get on with và get over.
-- Tôi phân biệt được hai nghĩa của turn down, do up và take off.
-- Tôi biết khi nào phải đặt đại từ vào giữa phrasal verb.
-- Tôi đã hoàn thành các bài luyện tập A–E.
-- Tôi đã thực hành Exercises 11.1–11.5.
-- Tôi đã hoàn thành năm câu trắc nghiệm ôn tập.
+### Câu 11
 
-Gợi ý ôn tập: Sau 1–3 ngày, hãy chọn năm phrasal verbs, tự đặt câu mới cho mỗi cụm và đọc thành tiếng. Ưu tiên sử dụng những tình huống quen thuộc như thức dậy, mặc quần áo, bật TV, nghe nhạc và đi học.
+She did up her flat before moving in. Did up nghĩa là gì?
 
-[← Unit 10: Các cách dùng đa dạng của Get](https://10-get-got-got.md?utm_source=chatgpt.com) · [Unit 12: Các hoạt động hằng ngày →](https://12-everyday-things.md?utm_source=chatgpt.com)
+A. Cài áo.  
+B. Cởi giày.  
+C. Bật đèn.  
+D. Sửa sang căn hộ.
 
-↑ Trở về mục lục khóa học
+**Đáp án:** D. **Giải thích:** Flat là căn hộ. Do up a flat là sửa sang căn hộ, còn do up a coat mới là cài áo.
+
+### Câu 12
+
+Which sentence means “Máy bay đã cất cánh lúc giữa trưa”?
+
+A. The plane got up at noon.  
+B. The plane turned off at noon.  
+C. The plane took off at noon.  
+D. The plane put on at noon.
+
+**Đáp án:** C. **Giải thích:** Take off với chủ ngữ plane mang nghĩa cất cánh; took là quá khứ của take. Các cụm khác không diễn đạt hành động này.
+
+### Câu 13
+
+Thay her shoes bằng them trong câu She took off her shoes.
+
+A. She took them off.  
+B. She took off them.  
+C. She put them on.  
+D. She takes them off.
+
+**Đáp án:** A. **Giải thích:** Them phải ở giữa take và off. B sai vị trí; C đổi nghĩa; D đổi thì quá khứ thành hiện tại.
+
+### Câu 14
+
+Phát biểu sau đúng hay sai: Turn up và turn on luôn có cùng nghĩa.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Turn up tăng âm lượng; turn on bật thiết bị. Thiết bị đang phát nhạc nhỏ cần turn up, không phải turn on.
+
+### Câu 15
+
+Phát biểu sau đúng hay sai: Put on nhấn mạnh hành động mặc vào, còn wear thường chỉ trạng thái đang mặc.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Put on là hành động đưa quần áo lên người; wear diễn tả việc mang hoặc mặc quần áo.
+
+### Câu 16
+
+Phát biểu sau đúng hay sai: She got her cold over là cách viết đúng của She got over her cold khi nói về việc khỏi cảm lạnh.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Get over trong nghĩa bình phục không tách được. Tân ngữ theo sau over.
+
+### Câu 17
+
+Phát biểu sau đúng hay sai: Come on! We're late có thể dùng để thúc giục người khác nhanh lên.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Come on! là lời thúc giục phù hợp khi đang muộn giờ.
+
+### Câu 18
+
+Phát biểu sau đúng hay sai: Take off bắt buộc phải có tân ngữ trong mọi nghĩa.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** The plane took off là một câu hoàn chỉnh không cần tân ngữ. Nghĩa cởi bỏ có thể đi với tân ngữ như shoes.
+
+### Câu 19
+
+Những câu nào đúng trong ngữ cảnh bật hoặc tắt thiết bị? (Chọn nhiều)
+
+A. Turn the light off.  
+B. Turn off it.  
+C. Turn it on.  
+D. Turn on it.
+
+**Đáp án:** A, C. **Giải thích:** Danh từ the light có thể ở giữa; đại từ it bắt buộc ở giữa đối với các cụm này. B và D sai vị trí đại từ.
+
+### Câu 20
+
+Những câu nào sử dụng đúng cụm động từ theo nghĩa đã học? (Chọn nhiều)
+
+A. She got her illness over.  
+B. She turned down the job offer.  
+C. I get on well my friend.  
+D. The plane took off at noon.
+
+**Đáp án:** B, D. **Giải thích:** B nói về từ chối lời mời làm việc; D nói về máy bay cất cánh. A phải viết got over her illness; C thiếu with.
+
+## 12. Luyện thêm
+
+```quiz
+title: "Luyện thêm — Phrasal Verbs"
+questions:
+  - type: fill_blank
+    prompt: "I usually get ___ at 7 a.m."
+    blanks: [["up"]]
+    explanation: "Get up là dậy khỏi giường."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "She got ___ her cold very quickly."
+    blanks: [["over"]]
+    explanation: "Get over a cold là khỏi cảm lạnh."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "I get on well ___ my brother."
+    blanks: [["with"]]
+    explanation: "Get on with somebody chỉ mối quan hệ."
+    difficulty: easy
+  - type: matching
+    prompt: "Ghép cụm từ với nghĩa phù hợp."
+    pairs:
+      - { left: "turn up the music", right: "vặn nhạc to lên" }
+      - { left: "turn down the invitation", right: "từ chối lời mời" }
+      - { left: "do up a coat", right: "cài áo khoác" }
+      - { left: "take off shoes", right: "cởi giày" }
+      - { left: "go on talking", right: "tiếp tục nói" }
+  - type: matching
+    prompt: "Ghép tình huống với lời nói phù hợp."
+    pairs:
+      - { left: "TV đang tắt", right: "Turn it on." }
+      - { left: "Nhạc quá lớn", right: "Turn it down." }
+      - { left: "Trời lạnh, chưa mặc áo", right: "Put your coat on." }
+      - { left: "Đã muộn giờ", right: "Come on!" }
+  - type: ordering
+    prompt: "Sắp xếp các hành động trong tình huống: tỉnh giấc, ra khỏi giường, mặc áo rồi cài áo."
+    items: ["Wake up", "Get up", "Put on a coat", "Do up the coat"]
+```
+
+## 13. Tóm tắt kiến thức
+
+| Phrasal verb | Nghĩa chính | Ví dụ ngắn |
+|---|---|---|
+| get up | dậy, ra khỏi giường | I get up early. |
+| get on with | hòa hợp với | I get on well with him. |
+| get over | bình phục, vượt qua | She got over her cold. |
+| turn on | bật | Turn on the TV. |
+| turn off | tắt | Turn the light off. |
+| turn up | tăng âm lượng | Turn up the music. |
+| turn down | giảm âm lượng / từ chối | Turn it down. / She turned down the offer. |
+| go on | tiếp tục | Go on talking. |
+| go off | phát nổ / chuông reo | The alarm went off. |
+| put on | mặc vào | Put your coat on. |
+| come on | nhanh lên / thôi nào | Come on! |
+| do up | cài, buộc / sửa sang | Do up your coat. / Do up the flat. |
+| take off | cởi ra / cất cánh | Take them off. / The plane took off. |
+
+```mermaid
+flowchart TB
+    A["13 PHRASAL VERBS"] --> B["Sinh hoạt cá nhân"]
+    A --> C["Thiết bị và âm thanh"]
+    A --> D["Hành động và sự kiện"]
+    A --> E["Quan hệ và hồi phục"]
+    B --> B1["get up / put on / do up / take off"]
+    C --> C1["turn on / off / up / down"]
+    D --> D1["go on / go off / come on"]
+    E --> E1["get on with / get over"]
+    classDef root fill:#1e40af,stroke:#1e3a8a,color:#ffffff
+    classDef branch fill:#dbeafe,stroke:#3b82f6,color:#172554
+    classDef leaf fill:#f0fdf4,stroke:#16a34a,color:#14532d
+    class A root
+    class B,C,D,E branch
+    class B1,C1,D1,E1 leaf
+```
+
+Sơ đồ nhóm theo một nghĩa tiêu biểu của mỗi cụm; những nghĩa phụ như *take off* (cất cánh) và *turn down* (từ chối) vẫn phải học bằng ngữ cảnh riêng.
+
+**Kế hoạch ôn tập gợi ý:** ngay sau bài, tự làm câu hỏi; ngày hôm sau, viết lại 5 cụm không nhìn tài liệu; sau 3 ngày, làm lại các câu sai; sau 7 ngày, tự kể một đoạn ngắn về sinh hoạt hằng ngày bằng tiếng Anh.
+
+**Checklist hoàn thành**
+
+- [ ] Nhớ được nghĩa của 13 cụm chính.
+- [ ] Phân biệt được wake up và get up, put on và wear.
+- [ ] Phân biệt được turn on/off/up/down.
+- [ ] Giải thích được các nghĩa của turn down, do up và take off.
+- [ ] Đặt được it/them đúng vị trí.
+- [ ] Hoàn thành các bài thực hành và câu hỏi ôn tập.
+
+## 14. Tài liệu tham khảo
+
+**Kiến thức chính:** English Vocabulary in Use — Elementary, Unit 11, trang 26–27 (phạm vi và nội dung bài học theo bản ghi Unit 11 được cung cấp; chưa đối chiếu trực tiếp trang sách).
+
+**Đọc thêm và nghe phát âm:**
+
+- [Cambridge Dictionary — Phrasal verbs and multi-word verbs](https://dictionary.cambridge.org/grammar/british-grammar/phrasal-verbs): cách phân biệt các loại cụm động từ và vị trí tân ngữ.
+- [British Council — Phrasal verbs](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/phrasal-verbs): luyện thêm ngữ pháp, ở trình độ cao hơn bài này.
+- [Cambridge Dictionary — get up](https://dictionary.cambridge.org/dictionary/english/get-up), [turn down](https://dictionary.cambridge.org/dictionary/english/turn-down), [take off](https://dictionary.cambridge.org/dictionary/english/take-off): tra nghĩa và phát âm (liên kết tra cứu bổ sung).
+- Ảnh minh họa 1–2: Sergio Palao, ARASAAC; chủ sở hữu Government of Aragon (Spain); [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), không chỉnh sửa. [Bộ biểu tượng trên Global Symbols](https://globalsymbols.com/symbolsets/arasaac). Chỉ dùng phù hợp điều kiện phi thương mại của giấy phép.
+
+> [!NOTE] Hiển thị học liệu
+> Bài dùng ảnh nhúng qua URL HTTPS và sơ đồ Mermaid trong Markdown. Cần kết nối Internet để tải ảnh và trình đọc có hỗ trợ Mermaid / quiz để hiển thị tương tác. Đồ thị `xychart-beta` cần phiên bản Mermaid có hỗ trợ XY Chart; nếu không, dùng sơ đồ mức âm lượng ngay phía trên. Các URL ảnh được lấy từ nguồn công khai; chưa xác nhận việc tải ảnh trực tiếp trong môi trường CourseFlow.
+
+## 15. Bài học tiếp theo
+
+Unit 12 — Các hoạt động hằng ngày: tiếp tục vận dụng cụm động từ vào những tình huống quen thuộc. Tên bài được giữ theo lộ trình; đường dẫn nội bộ chưa được thêm vì chưa có file đích để xác nhận.

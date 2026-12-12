@@ -1,621 +1,917 @@
-﻿# Unit 10 — Get/got/got: Các cách dùng đa dạng của Get
+---
+id: evu-elementary-unit-10-get-got-got
+title: "Unit 10 — Get/got/got: Các cách dùng đa dạng của Get"
+description: "Phân biệt các nghĩa của get theo cấu trúc, chia động từ và sử dụng trong tình huống giao tiếp hằng ngày."
+order: 10
+difficulty: beginner
+language: vi
+tags: [english, vocabulary, elementary, verbs, get, a1-a2]
+objectives:
+  - Phân biệt bốn nhóm cách dùng thông dụng của get.
+  - Sử dụng chính xác get, gets, got và getting.
+  - Phân biệt be với get khi mô tả trạng thái.
+  - Dùng đúng get to, get home, get here và get there.
+  - Vận dụng các cụm từ với get trong giao tiếp.
+assessment: true
+---
+
+# Unit 10 — Get/got/got: Các cách dùng đa dạng của Get
+
+> [!SUMMARY] Tóm tắt bài học
+> **Get** không có một nghĩa tiếng Việt cố định. Tùy cấu trúc, nó có thể diễn tả sự thay đổi trạng thái, việc có được thứ gì đó, việc đến một địa điểm hoặc một hành động trong cụm từ cố định.
+
+| Thông tin | Nội dung |
+|---|---|
+| Giáo trình | English Vocabulary in Use — Elementary |
+| Module | 02 — Động từ trong đời sống |
+| Phạm vi | Unit 10, trang 24–25 (PDF trang 27–28) |
+| Trình độ | A1–A2 |
+| Chủ đề | Động từ bất quy tắc, kết hợp từ và giao tiếp |
+
+## 1. Tổng quan
+
+Hãy tưởng tượng bạn thức dậy vào buổi sáng, đến trường, mua cà phê rồi cảm thấy mệt vào cuối ngày. Trong tiếng Anh, cả bốn hoạt động này đều có thể được diễn đạt bằng động từ **get**.
+
+| Câu tiếng Anh | Nghĩa tiếng Việt | Cách dùng |
+|---|---|---|
+| I get up at six. | Tôi dậy lúc sáu giờ. | Cụm động từ |
+| I get to school at seven. | Tôi đến trường lúc bảy giờ. | Đến địa điểm |
+| I get some coffee. | Tôi mua/lấy một ít cà phê. | Có được thứ gì đó |
+| I get tired in the evening. | Tôi trở nên mệt vào buổi tối. | Thay đổi trạng thái |
+
+Điều quan trọng không phải là thuộc một bản dịch của get, mà là nhận biết cấu trúc và ngữ cảnh đi kèm với nó.
+
+## 2. Mục tiêu học tập
+
+Sau bài học, bạn có thể:
+
+- [ ] Chia được động từ get trong hiện tại đơn, quá khứ đơn và hiện tại tiếp diễn.
+- [ ] Phân biệt get + adjective, get + noun, get to + place và các cụm cố định.
+- [ ] Giải thích sự khác nhau giữa *I'm tired* và *I'm getting tired*.
+- [ ] Đặt câu đúng với get home, get here và get there.
+- [ ] Hỏi đường, nói về lịch sinh hoạt và diễn tả những thay đổi thường ngày.
+- [ ] Hoàn thành bài luyện tập và tự sửa các lỗi sai.
+
+## 3. Kiến thức cần chuẩn bị
+
+| Thuật ngữ | Ý nghĩa | Ví dụ |
+|---|---|---|
+| Adjective (tính từ) | Mô tả trạng thái hoặc đặc điểm | tired, dark, wet |
+| Noun (danh từ) | Chỉ người, vật, sự việc | job, doctor, coffee |
+| Place (địa điểm) | Nơi chốn | school, the airport |
+| Phrasal verb (cụm động từ) | Động từ kết hợp với tiểu từ | get up, get back |
+
+Ký hiệu **S** là chủ ngữ, **V** là động từ. Không cần biết các cấu trúc nâng cao để học bài này.
+
+## 4. Thử đoán trước
+
+Trước khi đọc lý thuyết, hãy thử trả lời:
+
+1. *It's dark* và *It's getting dark* khác nhau ở đâu?
+2. *Get a doctor* có phải là mua bác sĩ không?
+3. Câu nào đúng: *I get home* hay *I get to home*?
+4. Nếu bạn tỉnh giấc lúc 6 giờ nhưng 6 giờ 15 mới ra khỏi giường, bạn dùng *wake up* và *get up* như thế nào?
+
+## 5. Kiến thức cốt lõi
+
+### 5.1. Các dạng của động từ Get
+
+**Get** /ɡet/ là động từ bất quy tắc. Trong tiếng Anh Anh, ba dạng cơ bản là **get – got – got**.
+
+| Dạng | Động từ | Ví dụ | Dịch nghĩa |
+|---|---|---|---|
+| Nguyên mẫu (V1) | get | I get home at six. | Tôi về nhà lúc sáu giờ. |
+| Hiện tại đơn, ngôi thứ ba số ít | gets | She gets up early. | Cô ấy dậy sớm. |
+| Quá khứ đơn (V2) | got | I got home late yesterday. | Hôm qua tôi về nhà muộn. |
+| Quá khứ phân từ (V3, BrE) | got | I've just got home. | Tôi vừa về đến nhà. |
+| Dạng V-ing | getting | It's getting dark. | Trời đang tối dần. |
+
+```mermaid
+flowchart TD
+    G["GET — động từ bất quy tắc"] --> P["Hiện tại đơn"]
+    G --> A["Quá khứ đơn"]
+    G --> C["Hiện tại tiếp diễn"]
+    G --> F["Quá khứ phân từ"]
+    P --> P1["I / you / we / they: get"]
+    P --> P2["he / she / it: gets"]
+    A --> A1["got"]
+    C --> C1["am / is / are + getting"]
+    F --> F1["got — Anh Anh"]
+    classDef root fill:#1e3a8a,stroke:#1d4ed8,color:#fff
+    classDef branch fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    classDef leaf fill:#f0fdf4,stroke:#16a34a,color:#14532d
+    class G root
+    class P,A,C,F branch
+    class P1,P2,A1,C1,F1 leaf
+```
 
-> Module 02: Động từ trong đời sống Giáo trình: English Vocabulary in Use — Elementary Phạm vi: Unit 10, trang 24–25 (PDF trang 27–28) Trình độ: A1–A2 Hình thức: Học từ vựng, ngữ pháp ứng dụng và luyện tập
+Sơ đồ cho thấy dạng động từ phụ thuộc vào thì và chủ ngữ, không phụ thuộc vào nghĩa riêng của get.
 
-## 1. Tổng quan bài học
+- Hiện tại đơn: *I get up at six every day.*
+- Quá khứ đơn: *I got a new job last month.*
+- Hiện tại tiếp diễn: *I'm getting tired.*
 
-### 1.1. Tại sao Get lại quan trọng?
+> [!NOTE] Anh Anh và Anh Mỹ
+> Trong tiếng Anh Mỹ, **gotten** cũng được dùng làm quá khứ phân từ, tùy nghĩa và cấu trúc. Ví dụ: *I've just gotten home.* Với giáo trình này, ưu tiên get – got – got. Cụm *I've got a new job* thường diễn đạt việc hiện có công việc mới; không nên coi mọi trường hợp *have got* là hiện tại hoàn thành chỉ hành động nhận được.
 
-Trong tiếng Anh, get là một trong những động từ phổ biến và linh hoạt nhất. Tùy vào từ đi kèm và ngữ cảnh, get có thể mang nhiều nghĩa khác nhau.
+### 5.2. Get + Adjective — Trở nên, thay đổi trạng thái
 
-Hãy quan sát bốn câu sau:
+Khi đứng trước một tính từ, get thường có nghĩa gần với **become**: chuyển sang một trạng thái mới.
 
-| Câu tiếng Anh         | Nghĩa tiếng Việt             | Vai trò của Get          |
-| --------------------- | ---------------------------- | ------------------------ |
-| I get tired.          | Tôi trở nên mệt mỏi.         | Thay đổi trạng thái      |
-| I get a job.          | Tôi kiếm được một công việc. | Nhận được hoặc kiếm được |
-| I get to school at 7. | Tôi đến trường lúc 7 giờ.    | Đến địa điểm             |
-| I get up at 6.        | Tôi thức dậy lúc 6 giờ.      | Cụm động từ              |
+**Cấu trúc:** `S + get/gets/got + adjective` hoặc `S + am/is/are + getting + adjective`.
 
-Cả bốn câu đều sử dụng get, nhưng ý nghĩa hoàn toàn khác nhau.
+![Bầu trời thành phố lúc mặt trời đang lặn](https://upload.wikimedia.org/wikipedia/commons/f/f1/Sunset_in_a_city.jpg "It's getting dark — Trời đang tối dần")
 
-Vì vậy, nguyên tắc quan trọng nhất là:
+*It's getting dark. — Trời đang tối dần.* Ảnh: [Mahmud339 — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sunset_in_a_city.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), không chỉnh sửa.
 
-Không học get như một từ có một nghĩa cố định. Hãy học get theo cấu trúc và cụm từ.
+```mermaid
+flowchart LR
+    A["It's light.<br/>Trời sáng"] --> B["It's getting dark.<br/>Trời đang tối dần"] --> C["It's dark.<br/>Trời tối"]
+    classDef before fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef during fill:#ffedd5,stroke:#ea580c,color:#7c2d12
+    classDef after fill:#1e293b,stroke:#64748b,color:#fff
+    class A before
+    class B during
+    class C after
+```
 
-### 1.2. Mục tiêu học tập
+Câu ở giữa nhấn mạnh quá trình chuyển đổi, còn hai câu ngoài mô tả trạng thái tại một thời điểm.
+
+**Đồ thị minh họa sự thay đổi trạng thái**
 
-Sau khi hoàn thành bài học, bạn có thể:
+```mermaid
+xychart-beta
+    title "It's getting dark — ánh sáng giảm dần"
+    x-axis "Các giai đoạn" ["Sáng", "Chạng vạng 1", "Chạng vạng 2", "Tối"]
+    y-axis "Độ sáng tương đối (minh họa)" 0 --> 100
+    line [100, 70, 30, 5]
+```
 
-- Giải thích bốn nhóm cách dùng phổ biến của get.
-- Phân biệt get + adjective, get + noun, get to + place và những cụm từ cố định.
-- Sử dụng đúng ba dạng động từ get – got – got.
-- Phân biệt get và be khi mô tả trạng thái.
-- Sử dụng get home, get there mà không thêm to.
-- Đặt câu về những tình huống thường gặp trong cuộc sống.
-- Hoàn thành các bài tập ứng dụng và câu hỏi ôn tập.
+Các giá trị trên là **giả định để minh họa ngôn ngữ**, không phải dữ liệu đo ánh sáng. Đường đi xuống biểu thị sự thay đổi mà cụm *getting dark* diễn đạt. Nếu trình đọc Markdown chưa hỗ trợ `xychart-beta`, có thể xem sơ đồ ba giai đoạn phía trên thay thế.
 
-## 2. Ba dạng của động từ Get
+Tương tự, khi một người bị bệnh rồi hồi phục:
 
-Get là một động từ bất quy tắc (irregular verb).
+```mermaid
+flowchart LR
+    A["She's ill.<br/>Cô ấy bị bệnh"] --> B["She's getting better.<br/>Cô ấy đang khá lên"] --> C["She's better.<br/>Cô ấy đã khá hơn"]
+    classDef ill fill:#fee2e2,stroke:#dc2626,color:#7f1d1d
+    classDef improving fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef better fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class A ill
+    class B improving
+    class C better
+```
+
+*Better* ở đây không nhất thiết có nghĩa là đã khỏi bệnh hoàn toàn; nó chỉ cho thấy tình trạng tốt hơn trước.
+
+| Cụm từ | Nghĩa | Ví dụ | Dịch nghĩa |
+|---|---|---|---|
+| get tired | trở nên mệt | I'm getting tired. | Tôi đang bắt đầu thấy mệt. |
+| get wet | bị ướt | I'm getting wet in the rain. | Tôi đang bị ướt vì mưa. |
+| get dark | trở nên tối | It gets dark early in winter. | Mùa đông trời tối sớm. |
+| get better | khá hơn | She's getting better. | Cô ấy đang khá lên. |
+| get cold | trở nên lạnh | It's getting cold. | Trời đang trở lạnh. |
+| get hot | trở nên nóng | It's getting hot. | Trời đang nóng lên. |
+| get sick | bị ốm | He got sick yesterday. | Hôm qua anh ấy bị ốm. |
 
-| Dạng                 | Động từ | Ví dụ                      |
-| -------------------- | ------- | -------------------------- |
-| V1 — Infinitive      | get     | I get home at 6 p.m.       |
-| V2 — Past Simple     | got     | I got home late yesterday. |
-| V3 — Past Participle | got     | I've got a new job.        |
-| V-ing                | getting | It's getting dark.         |
+### 5.3. Get + Noun — Nhận, lấy, mua hoặc kiếm được
 
-Trong tiếng Anh Anh, dạng quá khứ phân từ thường là got. Trong tiếng Anh Mỹ, gotten cũng được sử dụng, tùy cấu trúc và ý nghĩa.
+Khi get đứng trước một cụm danh từ, trong phạm vi bài này, nó thường diễn đạt việc có được hoặc đi lấy một người/vật cần thiết. Bản dịch cụ thể phụ thuộc vào ngữ cảnh.
 
-### 2.1. Cách chia trong những thì cơ bản
+**Cấu trúc:** `S + get/gets/got + noun phrase`.
+
+| Cụm từ | Nghĩa | Ví dụ | Dịch nghĩa |
+|---|---|---|---|
+| get a stamp | mua/lấy một con tem | I need to get a stamp. | Tôi cần mua/lấy một con tem. |
+| get a job | kiếm được việc | She got a job last week. | Cô ấy kiếm được việc tuần trước. |
+| get a doctor | gọi/tìm bác sĩ | Please get a doctor. | Làm ơn gọi bác sĩ. |
+| get some coffee | lấy/mua cà phê | I'll get some coffee. | Tôi sẽ lấy/mua cà phê. |
+| get a newspaper | mua/lấy báo | I'll get a newspaper. | Tôi sẽ mua/lấy một tờ báo. |
+| get a taxi | bắt/gọi taxi | Where can I get a taxi? | Tôi có thể bắt taxi ở đâu? |
+| get some water | lấy nước | Can you get some water? | Bạn lấy giúp một ít nước được không? |
 
-Hiện tại đơn — Present Simple
+![Một tách cà phê trên đĩa](https://upload.wikimedia.org/wikipedia/commons/8/86/Coffee_cup_and_saucer.jpg "I'll get some coffee")
 
-- I get up at 6 a.m. → Tôi thức dậy lúc 6 giờ sáng.
-- She gets up at 7 a.m. → Cô ấy thức dậy lúc 7 giờ sáng.
+*I'll get some coffee.* — Tôi sẽ đi lấy/mua một ít cà phê. Ảnh: [Navaneeth Krishnan S — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Coffee_cup_and_saucer.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), không chỉnh sửa.
 
-Với chủ ngữ he, she, it, động từ chuyển thành gets.
+![Taxi màu vàng trên đường](https://upload.wikimedia.org/wikipedia/commons/f/f4/Yellow_Taxi.jpg "Where can I get a taxi?")
+
+*Where can I get a taxi?* — Tôi có thể bắt taxi ở đâu? Ảnh: [Ngô Trung — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Yellow_Taxi.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), không chỉnh sửa.
+
+> [!TIP] Đừng dịch máy móc
+> *Get a doctor* nghĩa là tìm hoặc gọi bác sĩ đến giúp, không phải mua bác sĩ. *Get a job* nhấn mạnh việc có được công việc, còn *look for a job* là tìm kiếm công việc, chưa chắc đã có.
+
+### 5.4. Get to + Place — Đến một địa điểm
+
+Khi nói về việc đến nơi, get thường gần nghĩa với **arrive** hoặc **reach**. Với danh từ chỉ địa điểm thông thường, dùng `get to + place`.
+
+| Cụm từ | Nghĩa | Ví dụ |
+|---|---|---|
+| get to school | đến trường | I get to school at seven. |
+| get to work | đến nơi làm việc | She got to work late. |
+| get to the airport | đến sân bay | How can I get to the airport? |
+| get to the station | đến nhà ga | We got to the station at eight. |
+| get to the hospital | đến bệnh viện | How do I get to the hospital? |
+| get to New York | đến New York | Call me when you get to New York. |
+
+**Hỏi cách di chuyển:** `How + do/does + S + get to + place?`
+
+- *How do you get to work?* — Bạn đi làm bằng cách nào?
+- *I get to work by bus.* — Tôi đi làm bằng xe buýt.
+- *How does she get to school?* — Cô ấy đến trường bằng cách nào?
+- *She gets to school by bike.* — Cô ấy đến trường bằng xe đạp.
+- *I walk to school.* — Tôi đi bộ đến trường.
+
+**Hỏi đường:** `How can I get to + place?`
+
+*How can I get to the airport?* — Làm thế nào để tôi đến sân bay?
+
+```mermaid
+flowchart LR
+    A["Home<br/>6:45 — rời nhà"] -->|"go to school"| B["On the way<br/>đang trên đường"] -->|"get to school"| C["School<br/>7:00 — đến nơi"]
+    classDef start fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    classDef middle fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef end fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class A start
+    class B middle
+    class C end
+```
+
+Các giờ trên là ví dụ về lịch sinh hoạt. *Go to* nói về việc đi đến nơi đó nói chung; *get to* nhấn mạnh đến nơi. Tuy nhiên, *How do you get to work?* thường hỏi cách đi làm chứ không chỉ thời điểm đến.
+
+**Ngoại lệ quan trọng:** home, here và there khi là trạng từ chỉ hướng không cần `to`.
+
+| Đúng | Sai trong ngữ cảnh này | Nghĩa |
+|---|---|---|
+| get home | get to home | về đến nhà |
+| get here | get to here | đến đây |
+| get there | get to there | đến đó |
+
+- *When I get home, I have my lunch.* — Khi về nhà, tôi ăn trưa.
+- *I'll get there at six, so please ring me at 6.30.* — Tôi sẽ đến đó lúc sáu giờ, vì vậy hãy gọi cho tôi lúc sáu giờ rưỡi.
+
+### 5.5. Other phrases with Get — Những cụm từ thường gặp
+
+| Cụm từ | Nghĩa | Ví dụ | Dịch nghĩa |
+|---|---|---|---|
+| get married | kết hôn | They're getting married in April. | Họ sẽ kết hôn vào tháng Tư. |
+| get back | trở về | Call me when you get back. | Gọi tôi khi bạn trở về. |
+| get up | dậy, ra khỏi giường | I get up at six. | Tôi dậy lúc sáu giờ. |
+| get on | lên xe buýt, tàu, máy bay | Get on the bus. | Hãy lên xe buýt. |
+| get off | xuống xe buýt, tàu, máy bay | Get off the bus here. | Hãy xuống xe buýt ở đây. |
+| get in / get into | lên, vào ô tô hoặc taxi | Get in the taxi. | Hãy vào taxi. |
+| get out of | ra khỏi ô tô hoặc taxi | Get out of the car. | Hãy ra khỏi ô tô. |
+
+*Maria and David are getting married in April.* Dạng hiện tại tiếp diễn ở đây diễn tả một kế hoạch tương lai đã được sắp xếp. *Get married* là một cụm có tính từ/phân từ, không phải phrasal verb theo nghĩa chặt như *get up*.
+
+*When you get back from Hong Kong, ring me.* — Khi bạn trở về từ Hồng Kông, hãy gọi cho tôi. *Ring me* phổ biến trong Anh Anh; *call me* cũng đúng.
+
+![Đồng hồ báo thức điện tử](https://upload.wikimedia.org/wikipedia/commons/6/6d/Alarm_Clock.jpg "Wake up và get up")
+
+Ảnh: [Deavmi — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Alarm_Clock.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), không chỉnh sửa. Giờ trong ảnh chỉ là minh họa đồng hồ.
+
+```mermaid
+flowchart LR
+    A["Asleep<br/>Đang ngủ"] --> B["6:00 — wake up<br/>Tỉnh giấc"] --> C["6:15 — get up<br/>Ra khỏi giường"]
+    classDef sleeping fill:#e0e7ff,stroke:#6366f1,color:#312e81
+    classDef awake fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef rise fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class A sleeping
+    class B awake
+    class C rise
+```
+
+*I wake up at six, but I get up at 6.15.* — Tôi tỉnh giấc lúc sáu giờ nhưng sáu giờ mười lăm mới ra khỏi giường.
+
+![Hành khách đang lên xe buýt](https://upload.wikimedia.org/wikipedia/commons/4/4a/Passengers_boarding_a_bus_by_Dikie_Chukwuma.jpg "Get on the bus — Lên xe buýt")
+
+Ảnh: [Dike Chukwuma — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Passengers_boarding_a_bus_by_Dikie_Chukwuma.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), không chỉnh sửa.
+
+```mermaid
+flowchart TD
+    V{"Phương tiện nào?"} --> B["Bus / train / plane"]
+    V --> C["Car / taxi"]
+    B --> B1["Lên: get on"]
+    B --> B2["Xuống: get off"]
+    C --> C1["Vào: get in / into"]
+    C --> C2["Ra: get out of"]
+    classDef root fill:#1e3a8a,stroke:#1d4ed8,color:#fff
+    classDef bus fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
+    classDef car fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class V root
+    class B,B1,B2 bus
+    class C,C1,C2 car
+```
+
+Ví dụ: *I get on the bus at seven and get off at 7.30.* — Tôi lên xe buýt lúc bảy giờ và xuống xe lúc bảy giờ rưỡi.
+
+## 6. Giải thích chi tiết và cách phân biệt
+
+### 6.1. Be và Get + Adjective
+
+| Tiêu chí | Be + adjective | Get + adjective |
+|---|---|---|
+| Trọng tâm | Trạng thái | Sự thay đổi trạng thái |
+| Ví dụ 1 | I'm tired. | I'm getting tired. |
+| Nghĩa | Tôi mệt. | Tôi đang bắt đầu thấy mệt. |
+| Ví dụ 2 | It's cold. | It's getting cold. |
+| Nghĩa | Trời lạnh. | Trời đang trở lạnh. |
+| Ví dụ 3 | She's better. | She's getting better. |
+| Nghĩa | Cô ấy đã khá hơn. | Cô ấy đang khá lên. |
 
-Quá khứ đơn — Past Simple
+Cả hai cách có thể đúng trong một tình huống, nhưng người nói chọn get khi muốn nhấn mạnh việc trạng thái đã hoặc đang thay đổi.
 
-- I got a new job last month. → Tôi đã tìm được công việc mới vào tháng trước.
-- She got home late yesterday. → Hôm qua cô ấy về nhà muộn.
+### 6.2. Bản đồ tư duy bốn nhóm nghĩa
 
-Hiện tại tiếp diễn — Present Continuous
+```mermaid
+flowchart TD
+    G["GET — nghĩa phụ thuộc ngữ cảnh"] --> A["Get + adjective<br/>Trở nên"]
+    G --> N["Get + noun<br/>Có được / lấy / mua"]
+    G --> P["Get to + place<br/>Đến nơi"]
+    G --> F["Cụm cố định<br/>Học cả cụm"]
+    A --> A1["get tired<br/>get wet<br/>get better"]
+    N --> N1["get a job<br/>get a stamp<br/>get a taxi"]
+    P --> P1["get to school<br/>get to work<br/>get home / here / there"]
+    F --> F1["get up<br/>get back<br/>get married"]
+    classDef root fill:#172554,stroke:#1d4ed8,color:#fff
+    classDef adj fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    classDef noun fill:#dcfce7,stroke:#16a34a,color:#14532d
+    classDef place fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef phrase fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
+    class G root
+    class A,A1 adj
+    class N,N1 noun
+    class P,P1 place
+    class F,F1 phrase
+```
 
-- I'm getting tired. → Tôi đang dần cảm thấy mệt.
-- It's getting cold. → Trời đang trở lạnh.
+Đây là bốn nhóm học từ vựng, không phải bốn loại ngữ pháp loại trừ lẫn nhau: *get married* cũng là một cách diễn tả sự thay đổi trạng thái. Bản đồ giúp chọn nghĩa phù hợp nhanh hơn.
 
-Cấu trúc:
+### 6.3. Sơ đồ chọn cấu trúc khi đặt câu
 
-S + am/is/are + getting + adjective
+```mermaid
+flowchart TD
+    S["Bạn muốn diễn đạt điều gì?"] --> Q{"Thay đổi trạng thái?"}
+    Q -->|Có| A["get + adjective"]
+    Q -->|Không| R{"Có được / lấy thứ gì?"}
+    R -->|Có| B["get + noun"]
+    R -->|Không| T{"Đến một nơi?"}
+    T -->|Có| U{"home / here / there?"}
+    U -->|Có| C["get + home / here / there"]
+    U -->|Không| D["get to + place"]
+    T -->|Không| E["Kiểm tra cụm cố định<br/>hoặc nghĩa khác trong từ điển"]
+    classDef start fill:#1e3a8a,stroke:#1d4ed8,color:#fff
+    classDef question fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef result fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class S start
+    class Q,R,T,U question
+    class A,B,C,D,E result
+```
 
-Đây là cấu trúc quan trọng nhất trong nhóm đầu tiên của bài học.
+Sau khi chọn cấu trúc, hãy kiểm tra thì và chủ ngữ để quyết định dùng get, gets, got hay getting.
 
-## 3. Get + Adjective — Diễn tả sự thay đổi trạng thái
+## 7. Ví dụ minh họa có lời giải
 
-### 3.1. Khái niệm
+### 7.1. Chọn cụm từ theo ngữ cảnh
 
-Khi get đứng trước một tính từ (adjective), nó thường mang nghĩa:
+**Tình huống 1:** Mặt trời đang lặn và bầu trời ngày càng tối.
 
-Trở nên / dần trở nên / bắt đầu ở trạng thái nào đó.
+1. Ý cần diễn đạt là sự thay đổi trạng thái.
+2. Chọn get + adjective; tính từ là *dark*.
+3. Hành động đang diễn ra, chủ ngữ là *it*, nên dùng *is getting*.
 
-Công thức:
+**Kết quả:** *It's getting dark.*
 
-Subject + get/gets/got + adjective
+**Tình huống 2:** Bạn muốn gửi bưu thiếp nhưng chưa có tem.
 
-Ví dụ:
+1. Bạn cần có được một vật: *a stamp*.
+2. Chọn get + noun. Sau *need* trong cấu trúc này dùng *to + V*.
 
-- get tired → trở nên mệt mỏi
-- get dark → trở nên tối
-- get better → trở nên khá hơn
-- get wet → bị ướt
-- get cold → trở nên lạnh
+**Kết quả:** *I need to get a stamp.*
 
-Khác với be, động từ get nhấn mạnh quá trình thay đổi từ trạng thái này sang trạng thái khác.
+**Tình huống 3:** Hôm qua bạn về đến nhà lúc tám giờ tối.
 
-### 3.2. Ví dụ: Trời đang tối dần
+1. Đây là việc đến một nơi, nhưng *home* không cần *to*.
+2. *Yesterday* chỉ quá khứ; dùng *got*.
 
-[مشهد حديقة مشمسة | EPS تحميل مجاني - Pikbest](https://images.openai.com/static-rsc-4/HHKd96fii8P36Mf-cw6ncp0shvlB0ZkgiYW09wYPH-IW-Rkn2iPpXgmBnOGG0zU6oXgA0cp_Fx6RqjQVX5y6uJhRLrREipsaoQ14wU0k4HsSE8QPirOyuy9omXMOKWY6oyEMFh4f4nHIzxwz4D6nEdL4X7mriLwHeez65upuj3M?purpose=inline)
+**Kết quả:** *I got home at eight yesterday.*
 
-It's light.
+### 7.2. Hội thoại ứng dụng: Hỏi đường
 
-Trời đang sáng.
+**A:** Excuse me. How can I get to the airport?  
+*Xin lỗi. Tôi có thể đến sân bay bằng cách nào?*
 
-[When Twilight Comes: The Animals and Plants That Bring Dawn and Dusk to Life by Marcie Flinchum Atkins,  Michelle Morin, Hardcover | Barnes & Noble®](https://images.openai.com/static-rsc-4/9RMxSmB9HPIyG_bqAQ9SLiSsw5VGXU7ghy3gm2kwp_XtSUoxqjAxkSjAb6ph8w9vbX8Qh_kFwl0yrmPv-5RaOZdKeqTfj8HlQs8E95eNzANN57kkoamZjhDY_A_sWPRCrBWq3SIUWtGX0PDmYnwkqH0c4QffNi-ESwThIRCo4BQ?purpose=inline)
+**B:** You can get a taxi here.  
+*Bạn có thể bắt taxi ở đây.*
 
-It's getting dark.
+**A:** Can I get there by bus?  
+*Tôi có thể đến đó bằng xe buýt không?*
 
-Trời đang tối dần.
+**B:** Yes. Get on the bus at that stop.  
+*Có. Hãy lên xe buýt ở điểm dừng kia.*
 
-[The Night Garden: Essential Tips for Creating a Moonlit Outdoor Sanctuary - Balcony Garden Paradise](https://images.openai.com/static-rsc-4/_JZOLtUbS3zmP7SjhguKhiw9x9ZzRjTOhFEpfxSXD6ja08lhsPwF_Y9-sQDSda6MhgA7i2w5xu7FfXXitSJbB0nv4lycnU1PmhxK77kxcW8gcvx8K9kV0F_jBROhUnsFSVoYwFfqI3c9MBjfSVTs-zx23-oriD4OJ9f0itZIwjk?purpose=inline)
+**A:** Thank you!  
+*Cảm ơn!*
 
-It's dark.
+Trong hội thoại có bốn cấu trúc: *get to the airport* (đến địa điểm), *get a taxi* (bắt taxi), *get there* (không dùng to), *get on* (lên phương tiện).
 
-Trời đã tối.
+### 7.3. Đoạn văn ứng dụng: A day in my life
 
-Ba câu mô tả ba giai đoạn khác nhau.
+> I wake up at six and get up at 6.15. I get to work at eight. At lunchtime, I get some coffee. In the evening, I get tired. I usually get home at six.
 
-1. It's light. — Trời đang sáng.
-2. It's getting dark. — Trời đang chuyển từ sáng sang tối.
-3. It's dark. — Trời đã tối.
+Tôi tỉnh giấc lúc sáu giờ và ra khỏi giường lúc sáu giờ mười lăm. Tôi đến nơi làm việc lúc tám giờ. Vào giờ ăn trưa, tôi lấy/mua một ít cà phê. Vào buổi tối, tôi bắt đầu thấy mệt. Tôi thường về đến nhà lúc sáu giờ.
 
-Điểm khác biệt nằm ở việc trạng thái có đang thay đổi hay không.
+Hãy đọc lại và xác định nghĩa của get trong từng câu. Đây là cách học theo cụm thay vì học thuộc một nghĩa duy nhất.
 
-### 3.3. Ví dụ: Sức khỏe đang khá lên
+## 8. Thực hành
 
-Xét tình huống một người bị bệnh và dần hồi phục:
+### 8.1. Bài A — Điền tính từ phù hợp
 
-[A sick woman in medical bed on a drip. Female patient is in hospital vector.](https://images.openai.com/static-rsc-4/CSa2jCsKsfYhWmWttGFL7ZmfY4jUaMMfpfNKUXtnAVmqZdS-VYUr05Uynszb9Nw18UoJf-iO5UK76rnaS-VFDuysrSyAIigj9QRe-JHbaIcSLms_B7qbSydYKX350QxqVHphpHY6esi7HgP4BPJuxS5BaLnkTEODurEpeElgcDqDhYoKxk0OhAb06_-MbeGx?purpose=inline)
+Dùng mỗi từ một lần: `dark` · `better` · `wet` · `cold` · `tired`.
 
-She's ill.
+1. The sun is going down. It's getting ______.
+2. The temperature is falling. It's getting ______.
+3. She's in hospital, but she's getting ______.
+4. It's raining! I'm getting ______.
+5. I've worked all day. I'm getting ______.
 
-Cô ấy bị bệnh.
+<details>
+<summary>Xem lời giải bài A</summary>
 
-[入院生活を快適にする暇つぶし方法！ スマホあり・なしで楽しめる方法や注意点を紹介 | 無料のアプリでラジオを聴こう！ | radiko news(ラジコニュース)](https://images.openai.com/static-rsc-4/MAFS6iM_0ExDno0fi1qR4B-ShZgBsgymw6cZQqhT_mTlLCxdnWSAgQ3-HXWsEDS3Oz6jPNplMFUw1_6WAyevBV95VXbF1CllpHHAOqjXHMY26k66_zEa2lZMblkt-8tkYv0Ol9b_KgmuvOnmGwXXhczFe9MhMXSDgPKQk9keErg?purpose=inline)
+1. dark — mặt trời lặn, trời tối dần.
+2. cold — nhiệt độ giảm, trời lạnh dần.
+3. better — sức khỏe đang cải thiện.
+4. wet — mưa làm người nói bị ướt.
+5. tired — làm việc cả ngày khiến người nói mệt dần.
 
-She's getting better.
+</details>
 
-Cô ấy đang khá lên.
+### 8.2. Bài B — Chia động từ Get
 
-[브런치](https://images.openai.com/static-rsc-4/Pp-4xOxnuqU7fsm2onHp3MOhdV7Vz8hVMHPlVcq8UAdi9medMW43bJaRQwRI5mQPkCDdUJX9Tb2Uz3GObTZ3ZUdKuaEBsK7EF0aD4YMcfoJpMv2CuXkc6M-JsWK3piqTbI8IwxLnM1PHb4jlU0uJ2H16AfKm3ViNgESmT936o_k?purpose=inline)
+Điền get, gets, got hoặc getting.
 
-She's better.
+1. I usually ______ up at six.
+2. Yesterday, I ______ home late.
+3. She ______ a new job last week.
+4. We ______ to school at seven every day.
+5. He's ______ married next month.
+6. My brother ______ to work by bus every day.
 
-Cô ấy đã khỏe hơn.
+<details>
+<summary>Xem lời giải bài B</summary>
 
-Ở đây:
+1. get — hiện tại đơn với I.
+2. got — yesterday là dấu hiệu quá khứ.
+3. got — last week là dấu hiệu quá khứ.
+4. get — hiện tại đơn với we.
+5. getting — He's getting = He is getting; kế hoạch tương lai.
+6. gets — my brother là ngôi thứ ba số ít.
 
-- ill mô tả tình trạng bị bệnh.
-- getting better nhấn mạnh quá trình hồi phục.
-- better mô tả trạng thái sau khi sức khỏe đã cải thiện.
+</details>
 
-### 3.4. Các cụm Get + Adjective thường gặp
-
-| Cụm từ     | Nghĩa        | Ví dụ                        |
-| ---------- | ------------ | ---------------------------- |
-| get tired  | Trở nên mệt  | I'm getting tired.           |
-| get wet    | Bị ướt       | I'm getting wet in the rain. |
-| get dark   | Trở nên tối  | It's getting dark.           |
-| get better | Khá hơn      | She's getting better.        |
-| get cold   | Trở nên lạnh | It's getting cold.           |
-| get hot    | Trở nên nóng | The weather is getting hot.  |
-| get sick   | Bị ốm        | He got sick yesterday.       |
-
-### 3.5. Phân biệt Be và Get
-
-Đây là lỗi thường gặp ở người học tiếng Anh trình độ A1–A2.
-
-| Be + adjective                | Get + adjective            |
-| ----------------------------- | -------------------------- |
-| Nhấn mạnh trạng thái hiện tại | Nhấn mạnh sự thay đổi      |
-| I'm tired.                    | I'm getting tired.         |
-| Tôi đang mệt.                 | Tôi đang dần cảm thấy mệt. |
-| It's cold.                    | It's getting cold.         |
-| Trời lạnh.                    | Trời đang trở lạnh.        |
-
-Ví dụ:
-
-I'm tired. I want to go to bed.
-
-→ Tôi mệt. Tôi muốn đi ngủ.
-
-I'm getting tired. I want to go to bed.
-
-→ Tôi bắt đầu thấy mệt rồi. Tôi muốn đi ngủ.
-
-Cả hai câu đều đúng nhưng cách nhấn mạnh khác nhau.
-
-## 4. Get + Noun — Nhận, lấy, mua hoặc kiếm được thứ gì đó
-
-### 4.1. Khái niệm
-
-Khi get đi cùng danh từ (noun), nó thường diễn đạt việc có được một thứ gì đó.
-
-Công thức:
-
-Subject + get/gets/got + noun
-
-Tùy ngữ cảnh, get có thể được dịch là:
-
-- Nhận được.
-- Lấy.
-- Mua.
-- Kiếm được.
-- Có được.
-
-Ví dụ:
-
-I want to send a postcard. I have to get a stamp.
-
-→ Tôi muốn gửi một tấm bưu thiếp. Tôi phải mua hoặc lấy một con tem.
-
-Trong trường hợp này, get a stamp thường được hiểu là mua một con tem.
-
-### 4.2. Những cụm từ thông dụng
-
-| Cụm từ          | Nghĩa          | Câu ví dụ               |
-| --------------- | -------------- | ----------------------- |
-| get a stamp     | Mua/lấy tem    | I need to get a stamp.  |
-| get a job       | Kiếm được việc | I want to get a job.    |
-| get a doctor    | Gọi/tìm bác sĩ | Please get a doctor.    |
-| get some coffee | Lấy/mua cà phê | I'll get some coffee.   |
-| get a newspaper | Mua/lấy báo    | I'll get a newspaper.   |
-| get a taxi      | Bắt taxi       | Where can I get a taxi? |
-| get some water  | Lấy nước       | Can you get some water? |
-
-### 4.3. Phân tích các tình huống
-
-Tình huống 1 — Tìm việc làm
-
-I've finished my studies. Now I want to get a job.
-
-→ Tôi đã học xong. Bây giờ tôi muốn tìm được một công việc.
-
-Trong câu này, get a job nhấn mạnh việc có được việc làm.
-
-Tình huống 2 — Người thân bị bệnh
-
-My friend is ill! Please get a doctor.
-
-→ Bạn tôi bị bệnh! Làm ơn gọi bác sĩ.
-
-Get a doctor không có nghĩa là mua bác sĩ. Trong hoàn cảnh này, nó có nghĩa là tìm hoặc gọi bác sĩ đến giúp.
-
-Tình huống 3 — Mua đồ uống
-
-Do you want a drink? I can get some coffee.
-
-→ Bạn có muốn uống gì không? Tôi có thể lấy hoặc mua một ít cà phê.
-
-Tình huống 4 — Bắt taxi
-
-Where can I get a taxi?
-
-→ Tôi có thể bắt taxi ở đâu?
-
-Như vậy, nghĩa của get được xác định bằng cả danh từ đi sau lẫn tình huống giao tiếp.
-
-### 4.4. Một số lỗi dễ nhầm
-
-| Không tự nhiên / Sai     | Cách nói đúng            | Giải thích                               |
-| ------------------------ | ------------------------ | ---------------------------------------- |
-| I want get a job.        | I want to get a job.     | Sau want cần to + V.                     |
-| She get a job yesterday. | She got a job yesterday. | Dùng quá khứ đơn.                        |
-| I need get a stamp.      | I need to get a stamp.   | Sau need dùng to + V trong cấu trúc này. |
-| Can you get doctor?      | Can you get a doctor?    | Danh từ đếm được số ít cần từ hạn định.  |
-
-## 5. Get to + Place — Đến một địa điểm
-
-### 5.1. Khái niệm
-
-Khi diễn tả việc đến một địa điểm, ta thường sử dụng:
-
-get to + place
-
-Ở đây, get gần nghĩa với arrive hoặc reach.
-
-Ví dụ:
-
-How can I get to the airport?
-
-→ Làm thế nào tôi có thể đến sân bay?
-
-When you get to New York, ring me.
-
-→ Khi bạn đến New York, hãy gọi cho tôi.
-
-### 5.2. Những cụm từ quan trọng
-
-| Cụm từ              | Nghĩa tiếng Việt |
-| ------------------- | ---------------- |
-| get to school       | Đến trường       |
-| get to work         | Đến nơi làm việc |
-| get to the airport  | Đến sân bay      |
-| get to the station  | Đến nhà ga       |
-| get to the hospital | Đến bệnh viện    |
-| get to New York     | Đến New York     |
-
-Ví dụ:
-
-- I get to school at 7 a.m. → Tôi đến trường lúc 7 giờ sáng.
-- She got to work late. → Cô ấy đến nơi làm việc muộn.
-- We got to the station at 8. → Chúng tôi đến nhà ga lúc 8 giờ.
-
-### 5.3. Hỏi cách di chuyển đến một địa điểm
-
-Cấu trúc:
-
-How + do/does + subject + get to + place?
-
-Ví dụ:
-
-How do you get to work?
-
-→ Bạn đi làm bằng cách nào?
-
-How does she get to school?
-
-→ Cô ấy đến trường bằng cách nào?
-
-Câu trả lời:
-
-- I get to work by bus. → Tôi đi làm bằng xe buýt.
-- She gets to school by bike. → Cô ấy đến trường bằng xe đạp.
-- I walk to school. → Tôi đi bộ đến trường.
-
-Lưu ý: get to thường nhấn mạnh việc đến nơi, còn go to diễn tả hành động đi đến địa điểm đó một cách tổng quát.
-
-### 5.4. Trường hợp đặc biệt: Get home và Get there
-
-Thông thường, sau get cần to khi nói đến địa điểm. Tuy nhiên, có những ngoại lệ quan trọng.
-
-| Đúng      | Sai          |
-| --------- | ------------ |
-| get home  | get to home  |
-| get there | get to there |
-| get here  | get to here  |
-
-Ví dụ:
-
-When I get home, I have my lunch.
-
-→ Khi về đến nhà, tôi ăn trưa.
-
-I get there at 6 o'clock, so please ring me at 6.30.
-
-→ Tôi đến đó lúc 6 giờ, vì vậy hãy gọi cho tôi lúc 6 giờ 30.
-
-Giải thích: home, here và there có thể đóng vai trò trạng từ chỉ nơi chốn hoặc hướng di chuyển. Khi dùng theo cách này, chúng không cần giới từ to.
-
-## 6. Other Phrases with Get — Những cụm từ khác
-
-Ngoài các cấu trúc đã học, get còn xuất hiện trong nhiều cụm từ cố định.
-
-### 6.1. Get married — Kết hôn
-
-Get married có nghĩa là kết hôn hoặc làm đám cưới.
-
-Ví dụ:
-
-Maria and David are getting married in April.
-
-→ Maria và David sẽ kết hôn vào tháng Tư.
-
-Cấu trúc:
-
-get married + thời gian
-
-Trong câu trên, are getting married là hiện tại tiếp diễn được dùng để nói về một kế hoạch đã được sắp xếp trong tương lai.
-
-### 6.2. Get back — Trở về
-
-Get back thường được dùng khi một người quay lại một nơi hoặc trở về từ một chuyến đi.
-
-Ví dụ:
-
-When you get back from Hong Kong, ring me.
-
-→ Khi bạn trở về từ Hồng Kông, hãy gọi cho tôi.
-
-Trong câu này:
-
-- get back → trở về
-- from Hong Kong → từ Hồng Kông
-- ring me → gọi điện cho tôi
-
-### 6.3. Get up — Thức dậy, ra khỏi giường
-
-Ví dụ:
-
-I get up at 6 a.m. every day.
-
-→ Tôi thức dậy và ra khỏi giường lúc 6 giờ sáng mỗi ngày.
-
-Phân biệt:
-
-| Cụm từ  | Nghĩa               |
-| ------- | ------------------- |
-| wake up | Tỉnh giấc           |
-| get up  | Dậy, ra khỏi giường |
-
-Ví dụ:
-
-I wake up at 6, but I get up at 6.15.
-
-→ Tôi tỉnh giấc lúc 6 giờ, nhưng đến 6 giờ 15 mới ra khỏi giường.
-
-### 6.4. Get on và Get off — Lên và xuống phương tiện
-
-Đây là hai cụm từ bổ trợ hữu ích khi nói về phương tiện giao thông.
-
-| Cụm từ  | Nghĩa                          | Ví dụ            |
-| ------- | ------------------------------ | ---------------- |
-| get on  | Lên xe buýt, tàu, máy bay...   | Get on the bus.  |
-| get off | Xuống xe buýt, tàu, máy bay... | Get off the bus. |
-
-Ví dụ:
-
-I get on the bus at 7 and get off at 7.30.
-
-→ Tôi lên xe buýt lúc 7 giờ và xuống xe lúc 7 giờ 30.
-
-Với ô tô hoặc taxi, ta thường dùng get in / get out of.
-
-## 7. Sơ đồ tổng hợp các cách dùng của Get
-
-\#chatgpt-mermaid-\_r_22q\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_22q\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_22q\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_22q\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_22q\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_22q\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_22q\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_22q\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_22q\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_22q\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_22q\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_22q\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_22q\_ p{margin:0;}#chatgpt-mermaid-\_r_22q\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ .cluster-label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ .cluster-label span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ .cluster-label span p{background-color:transparent;}#chatgpt-mermaid-\_r_22q\_ .label text,#chatgpt-mermaid-\_r_22q\_ span{fill:rgb(13, 13, 13);color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ .node rect,#chatgpt-mermaid-\_r_22q\_ .node circle,#chatgpt-mermaid-\_r_22q\_ .node ellipse,#chatgpt-mermaid-\_r_22q\_ .node polygon,#chatgpt-mermaid-\_r_22q\_ .node path{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .rough-node .label text,#chatgpt-mermaid-\_r_22q\_ .node .label text,#chatgpt-mermaid-\_r_22q\_ .image-shape .label,#chatgpt-mermaid-\_r_22q\_ .icon-shape .label{text-anchor:middle;}#chatgpt-mermaid-\_r_22q\_ .node .katex path{fill:#000;stroke:#000;stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .rough-node .label,#chatgpt-mermaid-\_r_22q\_ .node .label,#chatgpt-mermaid-\_r_22q\_ .image-shape .label,#chatgpt-mermaid-\_r_22q\_ .icon-shape .label{text-align:center;}#chatgpt-mermaid-\_r_22q\_ .node.clickable{cursor:pointer;}#chatgpt-mermaid-\_r_22q\_ .root .anchor path{fill:rgb(143, 143, 143)!important;stroke-width:0;stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_22q\_ .arrowheadPath{fill:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_22q\_ .edgePath .path{stroke:rgb(143, 143, 143);stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .flowchart-link{stroke:rgb(143, 143, 143);fill:none;}#chatgpt-mermaid-\_r_22q\_ .edgeLabel{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_22q\_ .edgeLabel p{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_22q\_ .edgeLabel rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_22q\_ .labelBkg{background-color:rgba(252, 252, 252, 0.5);}#chatgpt-mermaid-\_r_22q\_ .cluster rect{fill:rgb(243, 243, 243);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .cluster text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ .cluster span{color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ div.mermaidTooltip{position:absolute;text-align:center;max-width:200px;padding:2px;font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:12px;background:rgb(243, 243, 243);border:1px solid rgba(0, 0, 0, 0.1);border-radius:2px;pointer-events:none;z-index:100;}#chatgpt-mermaid-\_r_22q\_ .flowchartTitleText{text-anchor:middle;font-size:18px;fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_22q\_ rect.text{fill:none;stroke-width:0;}#chatgpt-mermaid-\_r_22q\_ .icon-shape,#chatgpt-mermaid-\_r_22q\_ .image-shape{background-color:rgb(252, 252, 252);text-align:center;}#chatgpt-mermaid-\_r_22q\_ .icon-shape p,#chatgpt-mermaid-\_r_22q\_ .image-shape p{background-color:rgb(252, 252, 252);padding:2px;}#chatgpt-mermaid-\_r_22q\_ .icon-shape .label rect,#chatgpt-mermaid-\_r_22q\_ .image-shape .label rect{opacity:0.5;background-color:rgb(252, 252, 252);fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_22q\_ .label-icon{display:inline-block;height:1em;overflow:visible;vertical-align:-0.125em;}#chatgpt-mermaid-\_r_22q\_ .node .label-icon path{fill:currentColor;stroke:revert;stroke-width:revert;}#chatgpt-mermaid-\_r_22q\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_22q\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_22q\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_22q\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_22q\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_22q\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_22q\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_22q\_ .node text{font-size:14px;font-weight:600;letter-spacing:normal;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_22q\_ .edgeLabels text{font-size:13px;font-weight:600;letter-spacing:-0.08px;fill:rgb(0, 79, 153);}#chatgpt-mermaid-\_r_22q\_ .node tspan[font-weight="normal"],#chatgpt-mermaid-\_r_22q\_ .edgeLabels tspan[font-weight="normal"]{font-weight:600;}#chatgpt-mermaid-\_r_22q\_ .edgeLabel .label rect{opacity:1;rx:13px;ry:13px;fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .node rect,#chatgpt-mermaid-\_r_22q\_ .node circle,#chatgpt-mermaid-\_r_22q\_ .node ellipse,#chatgpt-mermaid-\_r_22q\_ .node polygon,#chatgpt-mermaid-\_r_22q\_ .node path{fill:rgb(229, 243, 255);stroke:rgba(0, 0, 0, 0.1);stroke-width:1px;}#chatgpt-mermaid-\_r_22q\_ .node rect{rx:16px;ry:16px;}#chatgpt-mermaid-\_r_22q\_ .node.mermaid-decision .label-container{fill:rgb(245, 250, 255);stroke:rgb(206, 219, 229);stroke-dasharray:2,2;}#chatgpt-mermaid-\_r_22q\_ .edgePaths .flowchart-link{stroke:rgb(143, 143, 143);stroke-width:1px;stroke-linecap:round;stroke-linejoin:round;}#chatgpt-mermaid-\_r_22q\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_22q\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}GETGet + AdjectiveGet + NounGet to + PlaceFixed phrasesget tired / wet / dark / betterget a job / stamp / taxiget to school / airportget married / back / up
-
-Cách sử dụng sơ đồ:
-
-- Khi gặp get + tính từ, hãy nghĩ đến sự thay đổi trạng thái.
-- Khi gặp get + danh từ, hãy xét xem người nói đang nhận, mua, lấy hay kiếm thứ gì.
-- Khi gặp get to + địa điểm, hãy nghĩ đến việc đến nơi.
-- Khi gặp các cụm cố định, hãy ghi nhớ ý nghĩa của toàn bộ cụm thay vì dịch từng từ.
-
-## 8. Những lỗi phổ biến cần tránh
-
-| Lỗi thường gặp             | Câu đúng                     | Nguyên nhân                                  |
-| -------------------------- | ---------------------------- | -------------------------------------------- |
-| It's getting darkness.     | It's getting dark.           | Sau get cần tính từ khi mô tả trạng thái.    |
-| I got to home late.        | I got home late.             | Không dùng to trước home trong cấu trúc này. |
-| She get married last year. | She got married last year.   | Quá khứ của get là got.                      |
-| I'm get tired.             | I'm getting tired.           | Hiện tại tiếp diễn dùng V-ing.               |
-| How do I get airport?      | How do I get to the airport? | Địa điểm thông thường cần to.                |
-| He get a new job.          | He gets a new job.           | Hiện tại đơn với he cần thêm -s.             |
-
-Một mẹo kiểm tra câu là nhìn vào từ ngay sau get. Từ đó thường cho biết bạn đang sử dụng nhóm nghĩa nào.
-
-## 9. Luyện tập ứng dụng
-
-### Bài A — Điền từ vào chỗ trống
-
-Sử dụng các từ sau:
-
-`dark` · `better` · `wet` · `cold` · `tired`
-
-1. The sun is going down. It's getting \_\_\_\_\_\_.
-2. When the sun comes out, it gets less \_\_\_\_\_\_.
-3. She's in hospital, but she's getting \_\_\_\_\_\_.
-4. It's raining! I'm getting \_\_\_\_\_\_.
-5. I've worked all day. I'm getting \_\_\_\_\_\_.
-
-### Bài B — Chọn Get hoặc Got
-
-Điền dạng thích hợp của get.
-
-1. I usually \_\_\_\_\_\_ up at 6 a.m.
-2. Yesterday, I \_\_\_\_\_\_ home late.
-3. She \_\_\_\_\_\_ a new job last week.
-4. We \_\_\_\_\_\_ to school at 7 every day.
-5. He's \_\_\_\_\_\_ married next month. (Dùng hiện tại tiếp diễn.)
-
-### Bài C — Dịch câu sang tiếng Anh
+### 8.3. Bài C — Dịch sang tiếng Anh
 
 1. Trời đang tối dần.
-2. Tôi đang cảm thấy mệt.
+2. Tôi đang bắt đầu cảm thấy mệt.
 3. Cô ấy đang khỏe lên.
-4. Tôi muốn tìm được một công việc.
+4. Tôi muốn kiếm được một công việc.
 5. Tôi có thể bắt taxi ở đâu?
-6. Bạn đi đến sân bay bằng cách nào?
-7. Tôi về đến nhà lúc 6 giờ.
-8. Họ sẽ kết hôn vào tháng Tư.
+6. Bạn đến sân bay bằng cách nào?
+7. Tôi về đến nhà lúc sáu giờ mỗi ngày.
+8. Họ sẽ kết hôn vào tháng Tư (kế hoạch đã sắp xếp).
 
-### Bài D — Thực hành tình huống
+<details>
+<summary>Xem đáp án gợi ý bài C</summary>
 
-Hãy trả lời bằng tiếng Anh.
+1. It's getting dark.
+2. I'm getting tired.
+3. She's getting better.
+4. I want to get a job.
+5. Where can I get a taxi?
+6. How do you get to the airport?
+7. I get home at six every day.
+8. They're getting married in April.
 
-Tình huống 1: Bạn muốn gửi một bức thư. Bạn cần mua gì?
+Các cách diễn đạt tự nhiên tương đương cũng được chấp nhận nếu đúng ý và ngữ pháp.
 
-Gợi ý: get a ...
+</details>
 
-Tình huống 2: Một người bạn bị bệnh. Bạn cần gọi ai?
+### 8.4. Bài D — Phản xạ theo tình huống
 
-Gợi ý: get a ...
+Trả lời bằng một câu tiếng Anh có sử dụng get.
 
-Tình huống 3: Bạn muốn biết tin tức hôm nay. Bạn cần mua gì?
+| Tình huống | Gợi ý |
+|---|---|
+| Bạn muốn gửi một lá thư, cần mua gì? | get a ... |
+| Một người bạn bị bệnh, cần gọi ai? | get a ... |
+| Bạn muốn đọc tin tức trên báo giấy, cần mua gì? | get a ... |
+| Bạn không biết đường tới sân bay. Hãy hỏi đường. | How can I get ...? |
 
-Gợi ý: get a ...
+<details>
+<summary>Xem đáp án gợi ý bài D</summary>
 
-Tình huống 4: Bạn cần đến sân bay nhưng chưa biết đường. Hãy đặt một câu hỏi.
+1. I need to get a stamp.
+2. We need to get a doctor.
+3. I need to get a newspaper.
+4. How can I get to the airport?
 
-Gợi ý: How can I get ...?
+</details>
 
-### Bài E — Exercises 10.1–10.5
+### 8.5. Luyện tập theo giáo trình — Exercises 10.1–10.5
 
-Sử dụng trang bài tập bên phải của hình ở đầu bài để hoàn thành năm nhóm sau.
+| Bài tập | Trọng tâm ôn tập |
+|---|---|
+| 10.1 | Phân biệt get hot, get tired, get sick. |
+| 10.2 | Điền get và tính từ phù hợp ngữ cảnh. |
+| 10.3 | Xác định người hoặc vật cần tìm, lấy hay nhận. |
+| 10.4 | Sử dụng get to với địa điểm. |
+| 10.5 | Trả lời câu hỏi cá nhân về get married, get home và các cụm liên quan. |
 
-| Bài tập | Kỹ năng cần vận dụng                                                    |
-| ------- | ----------------------------------------------------------------------- |
-| 10.1    | Phân biệt get hot, get tired, get sick.                                 |
-| 10.2    | Điền get và tính từ phù hợp với ngữ cảnh.                               |
-| 10.3    | Xác định thứ hoặc người cần tìm, lấy hay nhận.                          |
-| 10.4    | Sử dụng get to với địa điểm.                                            |
-| 10.5    | Trả lời câu hỏi cá nhân với get married, get home và các cụm liên quan. |
+Đối chiếu các bài trên với trang 25 của giáo trình. Các bài A–D là bài luyện bổ sung độc lập, không phải bản sao nguyên văn của Exercises 10.1–10.5.
 
-Đối với bài 10.5, câu trả lời có thể khác nhau tùy vào cuộc sống và thói quen của mỗi người.
+## 9. Những lỗi thường gặp
 
-## 10. Câu hỏi ôn tập trắc nghiệm
+| Câu sai | Câu đúng | Nguyên nhân |
+|---|---|---|
+| It's getting darkness. | It's getting dark. | Dùng tính từ dark, không dùng danh từ darkness trong cấu trúc này. |
+| I got to home late. | I got home late. | Home là trạng từ chỉ hướng ở đây. |
+| She get married last year. | She got married last year. | Dùng got ở quá khứ. |
+| I'm get tired. | I'm getting tired. | Sau am trong hiện tại tiếp diễn dùng V-ing. |
+| How do I get airport? | How do I get to the airport? | Dùng to và mạo từ the trong câu này. |
+| He get a new job. | He gets a new job. | Hiện tại đơn với he cần gets. |
+| I want get a job. | I want to get a job. | Want + to + V. |
+| I need get a stamp. | I need to get a stamp. | Need + to + V trong cấu trúc này. |
+| Can you get doctor? | Can you get a doctor? | Doctor là danh từ đếm được số ít, cần từ hạn định. |
+| I get off the taxi. | I get out of the taxi. | Dùng get out of với taxi thông thường. |
 
-Chọn đáp án phù hợp nhất cho mỗi câu hỏi.
+> [!WARNING] Cẩn thận với giới từ
+> Nói *get to school* nhưng *get home*. Không áp dụng quy tắc bỏ to cho mọi cụm có từ home; chẳng hạn *get to my friend's home* vẫn đúng vì đó là cụm danh từ chỉ địa điểm.
 
-Bài kiểm tra — 5 câu
+## 10. Giải thích bằng lời của bạn
 
-0/5 đã chọn
+Không nhìn lại bài, hãy thử trả lời hoặc ghi vào phần ghi chú cá nhân:
 
-1\. Câu nào nhấn mạnh rằng thời tiết đang chuyển từ sáng sang tối?
+- Bốn nhóm nghĩa của get là gì? Mỗi nhóm cho một ví dụ mới.
+- Vì sao *It's getting cold* không hoàn toàn giống *It's cold*?
+- Vì sao *get home* không có to nhưng *get to work* lại có?
+- Hãy kể ba việc bạn làm mỗi ngày bằng get.
+- Ghi lại một lỗi bạn thường mắc và cách tự kiểm tra.
 
-A. It's dark.
+## 11. Câu hỏi ôn tập
 
-B. It's getting dark.
+Chọn đáp án tốt nhất. Câu 1–12 chọn một đáp án; câu 13–15 chọn nhiều; câu 16–23 là đúng/sai. Câu 24–25 tự đối chiếu đáp án mẫu.
 
-C. It's light.
+### Câu 1
 
-D. It gets a newspaper.
+Mặt trời đang lặn. Câu nào nhấn mạnh sự thay đổi từ sáng sang tối?
 
-2\. Bạn muốn nói “Tôi kiếm được một công việc vào tháng trước”. Câu nào đúng?
+A. It's dark.  
+B. It's getting dark.  
+C. It's light.  
+D. It's getting cold.  
 
-A. I got a job last month.
+**Đáp án:** B. **Giải thích:** Getting dark mô tả quá trình tối dần. A và C chỉ trạng thái, D nói về nhiệt độ.
 
-B. I get a job last month.
+### Câu 2
 
-C. I got to a job last month.
+Câu nào diễn đạt đúng “Tôi kiếm được việc vào tháng trước”?
 
-D. I'm get a job last month.
+A. I got a job last month.  
+B. I get a job last month.  
+C. I got to a job last month.  
+D. I'm get a job last month.  
 
-3\. Chọn câu đúng để nói “Tôi về đến nhà lúc 6 giờ”.
+**Đáp án:** A. **Giải thích:** Last month yêu cầu quá khứ đơn got. B sai thì, C sai cấu trúc nghĩa, D sai cách chia.
 
-A. I get to home at six.
+### Câu 3
 
-B. I get on home at six.
+Chọn câu đúng để nói “Tôi thường về đến nhà lúc sáu giờ”.
 
-C. I getting home at six.
+A. I usually get to home at six.  
+B. I usually get on home at six.  
+C. I usually getting home at six.  
+D. I usually get home at six.  
 
-D. I get home at six.
+**Đáp án:** D. **Giải thích:** Home là trạng từ chỉ hướng nên không cần to. B sai cụm từ và C thiếu động từ hữu hạn.
 
-4\. Trong câu “She's getting better”, cụm từ getting better có nghĩa gì?
+### Câu 4
 
-A. Cô ấy đang tìm việc.
+Trong câu “She's getting better”, người nói muốn diễn đạt điều gì?
 
-B. Cô ấy đang kết hôn.
+A. Cô ấy đang tìm việc.  
+B. Cô ấy đã khỏi bệnh hoàn toàn.  
+C. Cô ấy đang dần khỏe lên.  
+D. Cô ấy đang đến bệnh viện.  
 
-C. Cô ấy đang dần khỏe lên.
+**Đáp án:** C. **Giải thích:** Getting better chỉ sự cải thiện, không khẳng định khỏi hoàn toàn như B; A và D không liên quan đến nghĩa của cụm.
 
-D. Cô ấy đang đến bệnh viện.
+### Câu 5
 
-5\. Một người hỏi “How can I get to the airport?”. Người đó muốn biết điều gì?
+“How can I get to the airport?” là câu hỏi về điều gì?
 
-A. Sân bay mở cửa lúc mấy giờ?
+A. Cách mua vé máy bay.  
+B. Cách đến sân bay.  
+C. Giờ mở cửa sân bay.  
+D. Thời tiết tại sân bay.  
 
-B. Làm thế nào để đến sân bay?
+**Đáp án:** B. **Giải thích:** Get to + địa điểm diễn tả đến nơi; how can I hỏi cách thực hiện. Các lựa chọn còn lại hỏi thông tin khác.
 
-C. Làm thế nào để mua vé máy bay?
+### Câu 6
 
-D. Làm thế nào để đặt taxi về nhà?
+Một người cần bác sĩ đến giúp. Câu nào phù hợp nhất?
 
-Kiểm tra đáp án Làm lại
+A. Please get a doctor.  
+B. Please get to a doctor.  
+C. Please get a job.  
+D. Please get better.  
 
-## 11. Tổng kết bài học
+**Đáp án:** A. **Giải thích:** Get a doctor là tìm/gọi bác sĩ. B hướng đến việc đi tới bác sĩ, C kiếm việc và D nói về cải thiện sức khỏe.
 
-Get là động từ đa nghĩa. Muốn dùng chính xác, cần xác định từ đi kèm và tình huống giao tiếp.
+### Câu 7
 
-| Cấu trúc         | Ý nghĩa chính        | Ví dụ                       |
-| ---------------- | -------------------- | --------------------------- |
-| Get + adjective  | Thay đổi trạng thái  | It's getting dark.          |
-| Get + noun       | Nhận, lấy, mua, kiếm | I got a job.                |
-| Get to + place   | Đến địa điểm         | I get to school at 7.       |
-| Get married      | Kết hôn              | They're getting married.    |
-| Get back         | Trở về               | When you get back, call me. |
-| Get up           | Thức dậy             | I get up at 6.              |
-| Get home / there | Về nhà / đến đó      | I get home at 6.            |
+Chọn từ phù hợp: “My sister ______ up at seven every day.”
 
-Ba nguyên tắc cần nhớ:
+A. got  
+B. getting  
+C. get  
+D. gets  
 
-1. Học theo cụm: Ghi nhớ get better, get a job, get to work thay vì chỉ ghi get.
-2. Chú ý sự thay đổi: I'm tired và I'm getting tired có sắc thái khác nhau.
-3. Kiểm tra giới từ: Dùng get to school nhưng get home và get there.
+**Đáp án:** D. **Giải thích:** Every day mô tả thói quen; my sister là ngôi thứ ba số ít nên dùng gets. A là quá khứ, B thiếu trợ động từ, C thiếu -s.
 
-### Checklist hoàn thành
+### Câu 8
 
-Tiến độ học tập
+Bạn tỉnh giấc lúc sáu giờ nhưng chưa rời khỏi giường. Cụm từ nào diễn tả chính xác việc tỉnh giấc?
 
-0/6
+A. get back  
+B. get off  
+C. wake up  
+D. get to  
 
-Tôi phân biệt được get, got, got và getting.
+**Đáp án:** C. **Giải thích:** Wake up là tỉnh giấc; get back là trở về, get off là xuống phương tiện và get to là đến nơi.
 
-Tôi giải thích được bốn nhóm nghĩa của get.
+### Câu 9
 
-Tôi phân biệt được be + adjective và get + adjective.
+Chọn cụm từ diễn tả việc lên xe buýt.
 
-Tôi sử dụng đúng get to school và get home.
+A. get on the bus  
+B. get off the bus  
+C. get out of the bus  
+D. get home  
 
-Tôi đã hoàn thành các bài luyện tập A, B, C và D.
+**Đáp án:** A. **Giải thích:** Get on là lên xe buýt; B và C nói về rời phương tiện, D là về đến nhà.
 
-Tôi đã thực hành Exercises 10.1–10.5 và bài trắc nghiệm.
+### Câu 10
 
-Gợi ý ôn tập: Sau 1–3 ngày, hãy thử tự nói năm câu tiếng Anh có sử dụng get ở ít nhất ba nhóm nghĩa khác nhau, không nhìn lại bảng từ vựng.
+Bạn đã đến nơi rồi và cần ra khỏi taxi. Cách nói thông thường là gì?
 
-[← Unit 09: Phân biệt Bring và Take](https://09-bring-brought-brought.md?utm_source=chatgpt.com) · [Unit 11: Phrasal Verbs →](https://11-phrasal-verbs.md?utm_source=chatgpt.com)
+A. Get on the taxi.  
+B. Get back the taxi.  
+C. Get to the taxi.  
+D. Get out of the taxi.  
 
-↑ Trở về mục lục khóa học
+**Đáp án:** D. **Giải thích:** Với taxi, get out of diễn tả việc ra khỏi xe. A không phải cách nói thông thường để xuống taxi; B sai cụm, C là đến chỗ taxi.
+
+### Câu 11
+
+Chọn câu nói về kế hoạch kết hôn đã được sắp xếp cho tháng tới.
+
+A. They getting married next month.  
+B. They're getting married next month.  
+C. They got married last month.  
+D. They get to married next month.  
+
+**Đáp án:** B. **Giải thích:** Are getting married dùng hiện tại tiếp diễn cho kế hoạch tương lai. A thiếu are, C diễn tả quá khứ, D sai cấu trúc.
+
+### Câu 12
+
+Bạn cần mua tem để gửi thư. Câu nào đúng ngữ pháp và đúng nghĩa?
+
+A. I need get a stamp.  
+B. I need to get to a stamp.  
+C. I need to get a stamp.  
+D. I need getting a stamp.  
+
+**Đáp án:** C. **Giải thích:** Need to + động từ nguyên mẫu; get a stamp là mua/lấy tem. A thiếu to, B thừa to sau get, D không phù hợp cấu trúc này.
+
+### Câu 13
+
+Những cụm nào diễn tả thay đổi trạng thái? (Chọn nhiều)
+
+A. get wet  
+B. get a taxi  
+C. get better  
+D. get to work  
+
+**Đáp án:** A, C. **Giải thích:** Wet và better là tính từ mô tả trạng thái. B là bắt taxi, D là đến nơi làm việc.
+
+### Câu 14
+
+Những cụm nào đúng khi home, here và there là trạng từ chỉ hướng? (Chọn nhiều)
+
+A. get to there  
+B. get home  
+C. get to here  
+D. get here  
+
+**Đáp án:** B, D. **Giải thích:** Home, here, there trong cách dùng này không cần to. A và C thừa giới từ.
+
+### Câu 15
+
+Những câu nào sử dụng đúng quá khứ đơn của get? (Chọn nhiều)
+
+A. She got a job last week.  
+B. I get home late yesterday.  
+C. We got to school at eight yesterday.  
+D. He gets sick yesterday.  
+
+**Đáp án:** A, C. **Giải thích:** Got là dạng quá khứ cho mọi chủ ngữ. B và D dùng dạng hiện tại với thời gian quá khứ.
+
+### Câu 16
+
+Phát biểu: “I'm tired” và “I'm getting tired” đều nhấn mạnh quá trình trở nên mệt.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** I'm tired mô tả trạng thái; I'm getting tired nhấn mạnh sự thay đổi.
+
+### Câu 17
+
+Phát biểu: Trong tiếng Anh Anh, ba dạng cơ bản của get là get – got – got.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Get là nguyên mẫu, got là quá khứ và cũng là dạng quá khứ phân từ thông dụng trong Anh Anh.
+
+### Câu 18
+
+Phát biểu: Get a doctor luôn có nghĩa là mua một bác sĩ.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Trong tình huống cần trợ giúp, cụm này có nghĩa tìm/gọi bác sĩ.
+
+### Câu 19
+
+Phát biểu: “She gets to work by bus” là câu đúng khi nói về thói quen đi làm.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** She dùng gets; get to work là đến chỗ làm và by bus chỉ phương tiện.
+
+### Câu 20
+
+Phát biểu: Khi nói về đến nhà, cần dùng “get to home”.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Trong cách nói thông thường này, home là trạng từ chỉ hướng; dùng get home.
+
+### Câu 21
+
+Phát biểu: Get up có nghĩa là ra khỏi giường và có thể xảy ra sau wake up.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Có thể tỉnh giấc trước rồi mới dậy khỏi giường sau.
+
+### Câu 22
+
+Phát biểu: Sau am/is/are trong cấu trúc hiện tại tiếp diễn với get, dùng dạng get thay vì getting.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Hiện tại tiếp diễn có dạng am/is/are + getting.
+
+### Câu 23
+
+Phát biểu: Trong câu “Call me when you get back”, get back có nghĩa là trở về.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Get back là trở về; cả câu nghĩa là hãy gọi tôi khi bạn trở về.
+
+### Câu 24
+
+Giải thích sự khác nhau giữa “It's cold” và “It's getting cold”, sau đó đặt một cặp câu tương tự với tired.
+
+**Đáp án:** It's cold mô tả trạng thái trời lạnh; It's getting cold diễn tả trời đang trở lạnh. Ví dụ: I'm tired (tôi mệt) và I'm getting tired (tôi đang bắt đầu thấy mệt).
+
+### Câu 25
+
+Hãy sửa câu “Yesterday, she get to home at seven” và giải thích hai lỗi.
+
+**Đáp án:** Yesterday, she got home at seven. Dùng got vì sự việc xảy ra hôm qua, và bỏ to vì home là trạng từ chỉ hướng trong câu này.
+
+## 12. Luyện thêm
+
+Khối quiz sau sử dụng cú pháp YAML tích hợp của CourseFlow. Các bài điền trống kiểm tra đúng dạng từ và cách dùng giới từ; bài ghép cặp và sắp xếp củng cố khả năng truy hồi.
+
+```quiz
+title: "Luyện thêm — Get/got/got"
+questions:
+  - type: fill_blank
+    prompt: "The sun is going down. It's getting ___."
+    blanks: [["dark"]]
+    explanation: "Mặt trời đang lặn, nên dùng get dark."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "Yesterday, we ___ home late."
+    blanks: [["got"]]
+    explanation: "Yesterday yêu cầu quá khứ đơn got."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "How can I get ___ the airport?"
+    blanks: [["to"]]
+    explanation: "Dùng get to + địa điểm thông thường."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "She is ___ better after her illness."
+    blanks: [["getting"]]
+    explanation: "Hiện tại tiếp diễn: is getting + adjective."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "My father ___ to work by bus every day."
+    blanks: [["gets"]]
+    explanation: "Ngôi thứ ba số ít trong hiện tại đơn dùng gets."
+    difficulty: medium
+  - type: matching
+    prompt: "Ghép cụm từ với nghĩa phù hợp."
+    pairs:
+      - { left: "get a job", right: "kiếm được việc" }
+      - { left: "get wet", right: "bị ướt" }
+      - { left: "get to the station", right: "đến nhà ga" }
+      - { left: "get back", right: "trở về" }
+      - { left: "get married", right: "kết hôn" }
+  - type: matching
+    prompt: "Ghép hành động với cụm từ tiếng Anh."
+    pairs:
+      - { left: "wake up", right: "tỉnh giấc" }
+      - { left: "get up", right: "ra khỏi giường" }
+      - { left: "get on the bus", right: "lên xe buýt" }
+      - { left: "get off the bus", right: "xuống xe buýt" }
+      - { left: "get out of the taxi", right: "ra khỏi taxi" }
+  - type: ordering
+    prompt: "Sắp xếp ba giai đoạn khi mặt trời lặn, từ sáng đến tối."
+    items: ["It's light.", "It's getting dark.", "It's dark."]
+  - type: ordering
+    prompt: "Sắp xếp các hoạt động theo giờ từ sớm đến muộn."
+    items: ["I wake up at 6.00.", "I get up at 6.15.", "I get on the bus at 7.00.", "I get to work at 7.30."]
+  - type: fill_blank
+    prompt: "Điền một từ: Can you get ___ doctor?"
+    blanks: [["a"]]
+    explanation: "Doctor là danh từ đếm được số ít; a doctor phù hợp trong ngữ cảnh này."
+    difficulty: medium
+```
+
+## 13. Tóm tắt kiến thức
+
+| Cấu trúc | Ý nghĩa | Ví dụ cần nhớ |
+|---|---|---|
+| get + adjective | trở nên | It's getting dark. |
+| get + noun | nhận, lấy, mua, kiếm | I got a job. |
+| get to + place | đến nơi | I get to school at seven. |
+| get home / here / there | về nhà / đến đây / đến đó | I get home at six. |
+| get married | kết hôn | They're getting married. |
+| get back | trở về | Call me when you get back. |
+| get up | ra khỏi giường | I get up at six. |
+| get on / off | lên / xuống phương tiện | Get on the bus. |
+
+> [!TIP] Ba quy tắc cần nhớ
+> 1. Học get theo cụm, không học một nghĩa duy nhất.
+> 2. Be nói về trạng thái; get + adjective nhấn mạnh thay đổi.
+> 3. Kiểm tra thì, chủ ngữ và giới từ trước khi hoàn thành câu.
+
+**Checklist hoàn thành**
+
+- [ ] Tôi nhớ được get – got – got và cách viết getting.
+- [ ] Tôi giải thích được bốn nhóm nghĩa và cho ví dụ riêng.
+- [ ] Tôi phân biệt được be và get, go to và get to.
+- [ ] Tôi không còn nhầm get home với get to home.
+- [ ] Tôi hoàn thành bài A–D và tự đối chiếu lời giải.
+- [ ] Tôi đạt ít nhất 19/23 câu khách quan đúng ở phần ôn tập (xấp xỉ 83%).
+- [ ] Tôi có thể kể lịch sinh hoạt bằng ít nhất năm cụm với get.
+
+Gợi ý ôn tập: Ngày hôm sau, làm lại các câu đã sai mà không nhìn đáp án. Sau ba ngày, tự nói năm câu có get thuộc ít nhất ba nhóm nghĩa. Sau một tuần, làm lại bài quiz.
+
+## 14. Tài liệu tham khảo
+
+- English Vocabulary in Use — Elementary, Unit 10, trang 24–25: phạm vi kiến thức chính của bài học.
+- [Cambridge Dictionary — Get](https://dictionary.cambridge.org/dictionary/english/get): nghe phát âm, xem các nghĩa và ví dụ.
+- [Cambridge English Grammar Today — Get](https://dictionary.cambridge.org/grammar/british-grammar/get): tham khảo cách dùng với tính từ, danh từ và các cấu trúc khác.
+- [Cambridge English Grammar Today — Get or go?](https://dictionary.cambridge.org/grammar/british-grammar/get-or-go): phân biệt get và go.
+- [Cambridge Dictionary — Get up](https://dictionary.cambridge.org/dictionary/english/get-up): tra cứu cụm động từ get up.
+- Ảnh minh họa: Wikimedia Commons; đường dẫn nguồn, tác giả và giấy phép đặt ngay dưới từng ảnh.
+
+## 15. Bài học tiếp theo
+
+[← Unit 09 — Bring/brought/brought](./09-bring-brought-brought.md) · [Unit 11 — Phrasal Verbs →](./11-phrasal-verbs.md)
+
+Sau khi nắm được các nhóm nghĩa của get, hãy tiếp tục luyện cách học phrasal verbs theo toàn bộ cụm từ và ngữ cảnh.

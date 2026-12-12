@@ -1,487 +1,518 @@
-﻿# Unit 05 — Do/did/done: Sử dụng "do" trong câu hỏi và công việc
+---
+id: english-unit-05-do-did-done
+title: "Unit 05 — Do / Did / Done: Câu hỏi và công việc hằng ngày"
+description: "Phân biệt do, does, did, done; đặt câu hỏi, phủ định, hỏi nghề nghiệp và sử dụng các cụm từ với do trong giao tiếp."
+order: 5
+difficulty: beginner
+language: vi
+tags: [english, grammar, vocabulary, do-does-did-done, daily-routines]
+objectives:
+  - Phân biệt được vai trò trợ động từ và động từ chính của do.
+  - Sử dụng đúng do, does, did và done trong các ngữ cảnh cơ bản.
+  - Đặt và trả lời được câu hỏi ở hiện tại đơn và quá khứ đơn.
+  - Phân biệt được câu hỏi về nghề nghiệp với câu hỏi về hoạt động đang diễn ra.
+  - Sử dụng đúng các cụm do homework, do the washing-up, do business và do your best.
+assessment: true
+---
 
+# Unit 05 — Do / Did / Done: Câu hỏi và công việc hằng ngày
+
+> [!SUMMARY] Tóm tắt bài học
+> Từ **do** vừa có thể giúp tạo câu hỏi, câu phủ định (*Do you like tennis?*), vừa có thể là động từ chính mang nghĩa **làm, thực hiện** (*I do my homework*). Bài học giúp bạn nhận biết hai vai trò này, dùng đúng **do / does / did / done** và nói về thói quen, nghề nghiệp, việc nhà, công việc trong quá khứ.
 
 ## 1. Tổng quan và mục tiêu học tập
 
-Trong tiếng Anh, do là một động từ rất phổ biến nhưng cũng dễ gây nhầm lẫn. Đôi khi, do được sử dụng để đặt câu hỏi hoặc tạo câu phủ định. Trong những trường hợp khác, nó mang nghĩa làm, thực hiện một công việc hoặc hoạt động.
+Hãy đọc hai câu tiếng Anh sau:
 
-Hãy quan sát hai câu:
+- **Do** you like tennis? — Bạn có thích quần vợt không?
+- I **do** my homework every evening. — Tôi làm bài tập về nhà mỗi tối.
 
-- Do you like tennis? — Bạn có thích quần vợt không?
-- I do my homework every evening. — Tôi làm bài tập về nhà mỗi tối.
-
-Ở câu thứ nhất, do là trợ động từ (auxiliary verb). Ở câu thứ hai, do là động từ chính (main verb).
-
-Phân biệt hai vai trò này sẽ giúp bạn đặt câu hỏi, diễn đạt hoạt động hằng ngày và sử dụng đúng các cụm từ đi với do.
+Cùng viết là **do** nhưng ý nghĩa ngữ pháp khác nhau. Trong câu thứ nhất, **do** giúp hình thành câu hỏi; trong câu thứ hai, **do** thể hiện hành động *làm bài tập*. Nếu không nhận ra sự khác biệt, người học dễ mắc những lỗi như *Does she likes...* hoặc *Did you did...*.
 
 Sau bài học, bạn có thể:
 
-1. Phân biệt ba dạng do – did – done và cách sử dụng chúng.
-2. Sử dụng do, does, did để đặt câu hỏi, tạo câu phủ định và trả lời ngắn.
-3. Phân biệt What do you do? với What are you doing?
-4. Ghi nhớ và sử dụng các cụm từ như do homework, do the washing-up, do business, do your best.
-5. Đặt câu hỏi về nghề nghiệp, hoạt động hiện tại và những việc đã làm trong quá khứ.
+- [ ] Phân biệt **trợ động từ** (*auxiliary verb*) và **động từ chính** (*main verb*).
+- [ ] Chọn đúng **do / does / did / done** dựa vào chủ ngữ, thời điểm và cấu trúc.
+- [ ] Viết câu hỏi, phủ định, câu trả lời ngắn ở **hiện tại đơn** và **quá khứ đơn**.
+- [ ] Hỏi về nghề nghiệp bằng **What do you do?** và hỏi việc đang làm bằng **What are you doing?**.
+- [ ] Dùng chính xác các **collocations** với *do* trong giao tiếp thực tế.
+- [ ] Tự sửa những lỗi phổ biến và hoàn thành bài kiểm tra cuối bài.
 
-## 2. Ba dạng của động từ Do
+### 1.1. Thử đoán trước
 
-### 2.1. Do – Did – Done
+Không cần xem công thức, hãy thử chọn câu đúng:
 
-Giống như nhiều động từ bất quy tắc khác, do có ba dạng cơ bản.
+1. *Does Anna do her homework?* hay *Does Anna does her homework?*
+2. *I did my homework yesterday* hay *I done my homework yesterday*?
+3. Khi muốn hỏi bạn mới quen làm nghề gì, bạn sẽ nói *What do you do?* hay *What are you doing?*
 
-| Dạng                 | Động từ | Cách sử dụng                                            |
-| -------------------- | ------- | ------------------------------------------------------- |
-| V1 – Nguyên mẫu      | do      | Hiện tại đơn, sau động từ khuyết thiếu, sau trợ động từ |
-| V2 – Quá khứ đơn     | did     | Diễn tả hành động trong quá khứ                         |
-| V3 – Quá khứ phân từ | done    | Dùng với have/has/had hoặc trong cấu trúc bị động       |
+Giữ lại câu trả lời của mình và đối chiếu sau khi học xong.
 
-Ví dụ:
+### 1.2. Sơ đồ tổng quan: Một từ, hai vai trò
 
-Hiện tại — Do
+```mermaid
+flowchart TD
+    ROOT["DO trong tiếng Anh"]
+    ROOT --> AUX["TRỢ ĐỘNG TỪ<br/>Auxiliary verb"]
+    ROOT --> MAIN["ĐỘNG TỪ CHÍNH<br/>Main verb"]
+    AUX --> Q["Câu hỏi<br/>Do you like music?"]
+    AUX --> NEG["Phủ định<br/>She doesn't work here."]
+    AUX --> SHORT["Trả lời ngắn<br/>Yes, I do."]
+    MAIN --> TASK["Công việc / hoạt động<br/>I do my homework."]
+    MAIN --> PAST["Hành động đã làm<br/>I did the washing."]
+    MAIN --> PERFECT["Kết quả / hoàn thành<br/>I have done my homework."]
+    classDef core fill:#173B67,color:#ffffff,stroke:#173B67,stroke-width:2px;
+    classDef group fill:#DBECFF,color:#153653,stroke:#6698D0,stroke-width:1.5px;
+    classDef example fill:#F4F8FC,color:#202D3A,stroke:#BCD2E5;
+    class ROOT core;
+    class AUX,MAIN group;
+    class Q,NEG,SHORT,TASK,PAST,PERFECT example;
+```
 
-> I do my homework every day.
+**Cách đọc sơ đồ:** Nếu *do* chỉ giúp tạo cấu trúc ngữ pháp, nó là **trợ động từ**. Nếu nó mang nội dung *làm việc gì đó*, nó là **động từ chính**. Hai vai trò có thể xuất hiện **trong cùng một câu**: *Did you do your homework?*
 
-Tôi làm bài tập về nhà mỗi ngày.
+## 2. Nhận diện các dạng Do — Does — Did — Done
 
-Quá khứ — Did
+### 2.1. Ba dạng cơ bản: V1, V2, V3
 
-> I did my homework yesterday.
+*Do* là một động từ bất quy tắc. Ba dạng chính của nó là **do – did – done**.
 
-Tôi đã làm bài tập về nhà hôm qua.
+| Dạng | Tên ngữ pháp | Ví dụ | Nghĩa |
+|---|---|---|---|
+| **do** | V1 — động từ nguyên mẫu | I **do** my homework every day. | Tôi làm bài tập mỗi ngày. |
+| **did** | V2 — quá khứ đơn | I **did** my homework yesterday. | Hôm qua tôi đã làm bài tập. |
+| **done** | V3 — quá khứ phân từ | I **have done** my homework. | Tôi đã làm xong bài tập. |
 
-Hiện tại hoàn thành — Done
+**Phân tích theo từng bước:**
 
-> I have done my homework.
+1. **Every day** diễn tả thói quen, vì vậy dùng *do* trong hiện tại đơn.
+2. **Yesterday** chỉ quá khứ, vì vậy *do* chuyển thành *did* ở câu khẳng định.
+3. Trong **have done**, *have* là trợ động từ của thì hiện tại hoàn thành; **done** là V3, không tự mình làm nhiệm vụ của một động từ quá khứ đơn.
 
-Tôi đã làm xong bài tập về nhà.
+> [!WARNING] Không thay *did* bằng *done*
+> ✅ *I did my homework yesterday.*  
+> ❌ *I done my homework yesterday.*  
+> ✅ *I have done my homework.*
+>
+> Trong tiếng Anh chuẩn, **done** thường đi sau *have / has / had* trong các thì hoàn thành, hoặc xuất hiện trong cấu trúc bị động.
 
-Điểm quan trọng: did là dạng quá khứ đơn, còn done là quá khứ phân từ. Không dùng done một mình thay cho did trong câu quá khứ đơn chuẩn.
+### 2.2. Does: Dạng hiện tại đơn cho ngôi thứ ba số ít
 
-### 2.2. Do và Does trong hiện tại đơn
+| Chủ ngữ | Dạng của *do* khi là động từ chính | Ví dụ |
+|---|---|---|
+| I / You / We / They | **do** | They **do** their homework. |
+| He / She / It | **does** | She **does** the washing. |
+| Tất cả các chủ ngữ ở quá khứ đơn | **did** | We **did** the washing yesterday. |
 
-Ở thì hiện tại đơn, động từ do thay đổi theo chủ ngữ.
+Hãy nhớ: **does không phải V3**, mà là dạng **hiện tại đơn ngôi thứ ba số ít** của *do*.
 
-| Chủ ngữ             | Dạng sử dụng | Ví dụ                  |
-| ------------------- | ------------ | ---------------------- |
-| I / You / We / They | do           | I do my homework.      |
-| He / She / It       | does         | She does her homework. |
+Một điểm thường bị bỏ qua: khi **does** đứng đầu câu với tư cách **trợ động từ**, động từ chính vẫn giữ dạng nguyên mẫu:
 
-Does là dạng chia ở ngôi thứ ba số ít của do.
+- ✅ **Does** she **do** the housework?
+- ❌ **Does** she **does** the housework?
 
-Ví dụ:
+### 2.3. Dòng thời gian: thói quen, quá khứ, kết quả hiện tại
 
-- I do the washing. — Tôi giặt giũ.
-- She does the washing. — Cô ấy giặt giũ.
-- They do their homework. — Họ làm bài tập về nhà.
+```mermaid
+flowchart LR
+    A["Thói quen hiện tại<br/>I do my homework every day."] --> B["Hành động quá khứ<br/>I did my homework yesterday."]
+    B --> C["Nhấn mạnh kết quả<br/>I have done my homework."]
+    classDef time fill:#E8F4FF,color:#143C68,stroke:#4E8FC8,stroke-width:1.5px;
+    class A,B,C time;
+```
 
-Ở thì quá khứ đơn, tất cả các chủ ngữ đều sử dụng did khi do là động từ cần chia.
+Đây là **sơ đồ so sánh cách diễn đạt**, không phải các hành động nhất thiết phải diễn ra liên tiếp. *Present perfect* (*have done*) có thể liên hệ hành động trước đó với kết quả ở hiện tại.
 
-## 3. Do làm trợ động từ — Do as an auxiliary
+## 3. Do làm trợ động từ — Auxiliary Do
 
-Trợ động từ (auxiliary verb) là động từ giúp tạo câu hỏi hoặc câu phủ định. Trong trường hợp này, do thường không mang nghĩa độc lập là "làm".
+### 3.1. Câu hỏi hiện tại đơn: Do / Does + S + V?
 
-### 3.1. Sử dụng Do/Does để đặt câu hỏi
+Khi hỏi về thói quen, sở thích, hoạt động thường xuyên, chúng ta dùng:
 
-Trong thì hiện tại đơn, câu hỏi Yes/No thường có cấu trúc:
+**Công thức:**
 
-CÔNG THỨC
+`Do / Does + chủ ngữ + động từ nguyên mẫu + ...?`
+
+| Chủ ngữ | Câu hỏi | Dịch nghĩa |
+|---|---|---|
+| You | **Do** you like tennis? | Bạn có thích quần vợt không? |
+| She | **Does** she play tennis? | Cô ấy có chơi quần vợt không? |
+| They | **Do** they speak English? | Họ có nói tiếng Anh không? |
+| Your father | **Does** your father work here? | Bố bạn có làm việc ở đây không? |
+
+**Tại sao không viết *Does she plays tennis?*** Trong câu hỏi, thông tin ngôi thứ ba số ít đã được thể hiện bằng **does**, nên động từ chính phải trở về dạng nguyên mẫu **play**.
+
+```mermaid
+flowchart LR
+    D["Does"] --> S["she"] --> V["play"] --> O["tennis?"]
+    D -. "mang thông tin thì và ngôi" .-> V
+    classDef aux fill:#225E96,color:#fff,stroke:#1B4772;
+    classDef main fill:#D9EDFF,color:#163756,stroke:#619BD2;
+    class D aux;
+    class S,V,O main;
+```
 
-Do / Does
+**Ví dụ tự chuyển đổi:**
 
-Chủ ngữ
+- Khẳng định: *She works in a hospital.*
+- Hỏi: **Does** she **work** in a hospital?
+- Phủ định: She **doesn't work** in a hospital.
 
-V nguyên mẫu
+### 3.2. Câu hỏi quá khứ đơn: Did + S + V?
 
-?
+**Công thức:**
 
-Ví dụ:
+`Did + chủ ngữ + động từ nguyên mẫu + ...?`
 
-Do you like tennis?
+- **Did** you **do** your homework? — Bạn đã làm bài tập về nhà chưa?
+- **Did** they **like** the film? — Họ đã thích bộ phim đó chứ?
+- **Did** she **go** to school yesterday? — Hôm qua cô ấy có đến trường không?
 
-Bạn có thích quần vợt không?
+Trong câu **Did you do your homework?**, hai từ có nhiệm vụ khác nhau:
 
-Does she play tennis?
+| Từ | Chức năng |
+|---|---|
+| **Did** | Trợ động từ: đánh dấu câu hỏi ở quá khứ đơn. |
+| **Do** | Động từ chính: thực hiện việc làm bài tập. |
 
-Cô ấy có chơi quần vợt không?
+> [!TIP] Quy tắc một lần chia thì
+> Một khi **did** đã thể hiện thì quá khứ trong câu hỏi hoặc câu phủ định, **động từ chính không chia quá khứ thêm lần nữa**.
+>
+> ✅ *Did she do the washing?*  
+> ❌ *Did she did the washing?*
 
-Do they speak English?
+### 3.3. Câu phủ định với Don't / Doesn't / Didn't
 
-Họ có nói tiếng Anh không?
+Để nói **không làm / không thích / không thường thực hiện**, dùng **do not, does not, did not** (hoặc dạng viết tắt):
 
-Sau does, động từ chính phải ở dạng nguyên mẫu.
+| Thì | Cấu trúc | Ví dụ |
+|---|---|---|
+| Hiện tại đơn: I / you / we / they | **don't + V** | I **don't like** coffee. |
+| Hiện tại đơn: he / she / it | **doesn't + V** | He **doesn't play** tennis. |
+| Quá khứ đơn: mọi chủ ngữ | **didn't + V** | She **didn't go** home yesterday. |
 
-| Đúng                  | Sai                    |
-| --------------------- | ---------------------- |
-| Does she play tennis? | Does she plays tennis? |
-| Does he work here?    | Does he works here?    |
-| Do they like music?   | Do they likes music?   |
+**Đổi một câu qua ba dạng:**
 
-### 3.2. Câu hỏi quá khứ với Did
+| Khẳng định | Câu hỏi | Phủ định |
+|---|---|---|
+| You like music. | **Do** you **like** music? | You **don't like** music. |
+| She likes music. | **Does** she **like** music? | She **doesn't like** music. |
+| They liked music. | **Did** they **like** music? | They **didn't like** music. |
 
-Khi hỏi một hành động đã xảy ra trong quá khứ đơn, sử dụng did.
+### 3.4. Trả lời ngắn — Short answers
 
-Cấu trúc:
+Bạn không cần lặp lại cả động từ và tân ngữ trong câu trả lời:
 
-`Did + Chủ ngữ + V nguyên mẫu + ...?`
+| Câu hỏi | Khẳng định | Phủ định |
+|---|---|---|
+| Do you like English? | **Yes, I do.** | **No, I don't.** |
+| Does she work here? | **Yes, she does.** | **No, she doesn't.** |
+| Did they enjoy the film? | **Yes, they did.** | **No, they didn't.** |
 
-Ví dụ:
+**Hội thoại mẫu:**
 
-- Did they like the film? — Họ có thích bộ phim đó không?
-- Did you do your homework? — Bạn đã làm bài tập về nhà chưa?
-- Did she go to school yesterday? — Hôm qua cô ấy có đến trường không?
+> **A:** Do you like English?  
+> **B:** Yes, I do.  
+> **A:** Did you study English yesterday?  
+> **B:** No, I didn't. I was busy.
 
-Trong câu Did you do your homework?, hai từ did và do có hai nhiệm vụ khác nhau:
+Dịch: A hỏi B có thích tiếng Anh và hôm qua có học không. B trả lời có thích, nhưng hôm qua bận nên không học.
 
-- Did: Trợ động từ dùng để tạo câu hỏi quá khứ.
-- Do: Động từ chính mang nghĩa "làm".
+### 3.5. Sơ đồ quyết định: Khi nào dùng Do, Does, Did?
 
-Không nói Did you did your homework? vì động từ chính phải trở về nguyên mẫu sau did.
+```mermaid
+flowchart TD
+    START["Muốn hỏi hoặc phủ định một hành động?"] --> TENSE{"Hành động thuộc thì nào?"}
+    TENSE -->|"Quá khứ đơn"| DID["Dùng DID / DIDN'T"]
+    TENSE -->|"Hiện tại đơn"| PERSON{"Chủ ngữ là he, she, it<br/>hoặc danh từ số ít?"}
+    PERSON -->|"Có"| DOES["Dùng DOES / DOESN'T"]
+    PERSON -->|"Không"| DO["Dùng DO / DON'T"]
+    DID --> BASE["Động từ chính ở V nguyên mẫu"]
+    DOES --> BASE
+    DO --> BASE
+    classDef root fill:#173B67,color:#fff,stroke:#173B67;
+    classDef decision fill:#FFF0CF,color:#593D0A,stroke:#DFAC4C;
+    classDef action fill:#E3F5EE,color:#175841,stroke:#6DB89A;
+    class START root;
+    class TENSE,PERSON decision;
+    class DID,DOES,DO,BASE action;
+```
 
-### 3.3. Câu trả lời ngắn — Short answers
+**Giới hạn quan trọng:** Sơ đồ này áp dụng cho dạng câu hỏi và phủ định thông thường của các **động từ thường** ở hiện tại đơn, quá khứ đơn. Với **be** hoặc khi đã có trợ động từ khác như *can*, *will*, chúng ta không tự động thêm *do*: *Is she ready?*, *Can you swim?* — không nói *Does she is ready?* hay *Do you can swim?*.
 
-Khi trả lời câu hỏi Yes/No với do, không cần lặp lại toàn bộ động từ chính.
+## 4. Do làm động từ chính — Main Verb Do
 
-| Câu hỏi                 | Trả lời khẳng định | Trả lời phủ định |
-| ----------------------- | ------------------ | ---------------- |
-| Do you like tennis?     | Yes, I do.         | No, I don't.     |
-| Does she work here?     | Yes, she does.     | No, she doesn't. |
-| Did they like the film? | Yes, they did.     | No, they didn't. |
+### 4.1. Hỏi về việc làm, thói quen
 
-Ví dụ hội thoại:
+Khi là **động từ chính**, *do* diễn tả hoạt động hoặc nhiệm vụ:
 
-A: Do you like English?
+- **What do you do after school?** — Sau giờ học bạn thường làm gì?  
+  **I do my homework.** — Tôi làm bài tập về nhà.
+- **What do you do to relax?** — Bạn làm gì để thư giãn?  
+  **I listen to music.** — Tôi nghe nhạc.
+- **What do you do at weekends?** — Bạn thường làm gì vào cuối tuần?  
+  **I do some gardening.** — Tôi làm vườn.
 
-B: Yes, I do.
+Ở những câu hỏi này, **do đầu tiên** là trợ động từ, còn **do thứ hai** là động từ chính:
 
-A: Did you study English yesterday?
+> **What** [**do** — trợ động từ] **you** [**do** — động từ chính] **after school?**
 
-B: No, I didn't.
+### 4.2. What do you do? khác What are you doing? như thế nào?
 
-Dịch nghĩa:
+Đây là hai câu dễ nhầm nhất trong giao tiếp.
 
-- A: Bạn có thích tiếng Anh không?
-- B: Có.
-- A: Hôm qua bạn có học tiếng Anh không?
-- B: Không.
+| | **What do you do?** | **What are you doing?** |
+|---|---|---|
+| Ý nghĩa thường gặp | Bạn làm **nghề gì**? | Bạn **đang làm gì**? |
+| Ngữ pháp | Hiện tại đơn (*present simple*) | Hiện tại tiếp diễn (*present continuous*) |
+| Câu trả lời tự nhiên | I'm a teacher. | I'm studying English. |
+| Trọng tâm | Nghề nghiệp hoặc việc thường làm | Hoạt động đang diễn ra |
 
-### 3.4. Câu phủ định — Negatives
+**Tình huống A — Trong buổi gặp mặt:**
 
-Để tạo câu phủ định ở hiện tại đơn hoặc quá khứ đơn, sử dụng don't, doesn't, didn't trước động từ chính.
+> **Mai:** What do you do?  
+> **Tom:** I'm an engineer.
 
-| Thì                             | Cấu trúc    | Ví dụ                 |
-| ------------------------------- | ----------- | --------------------- |
-| Hiện tại đơn                    | don't + V   | I don't like coffee.  |
-| Hiện tại đơn, ngôi thứ ba số ít | doesn't + V | He doesn't play well. |
-| Quá khứ đơn                     | didn't + V  | Jo didn't see it.     |
+Mai hỏi **nghề nghiệp**; Tom là một kỹ sư.
 
-Các lỗi thường gặp:
+**Tình huống B — Cuộc gọi điện thoại:**
 
-- Sai: He doesn't plays well.
-- Đúng: He doesn't play well.
+> **Mai:** What are you doing?  
+> **Tom:** I'm doing my homework.
 
-* Sai: She didn't went home.
-* Đúng: She didn't go home.
+Mai hỏi **hành động hiện tại**; Tom đang làm bài tập.
 
-- Sai: I don't did my homework.
-- Đúng: I didn't do my homework.
+> [!NOTE] Một ngoại lệ về ngữ cảnh
+> *What do you do?* cũng có thể có nghĩa "Bạn thường làm gì?" nếu ngữ cảnh đã xác định rõ hoạt động, chẳng hạn *What do you do when you're stressed?* Tuy nhiên, khi hỏi **độc lập** trong cuộc trò chuyện làm quen, câu này thường dùng để hỏi **nghề nghiệp**.
 
-Sau don't, doesn't, didn't, động từ chính luôn trở về dạng nguyên mẫu.
+### 4.3. Hỏi nghề nghiệp của người khác
 
-## 4. Do làm động từ chính — Do as a general verb
+**Công thức:** `What + do / does + chủ ngữ + do?`
 
-Khi đóng vai trò động từ chính, do có thể mang nghĩa làm, thực hiện hoặc tiến hành một hoạt động.
+| Câu hỏi | Câu trả lời |
+|---|---|
+| What **does** your father **do**? | He's an engineer. |
+| What **does** your wife **do**? | She's a doctor. |
+| What **does** Lee Atkins **do**? | He's a teacher. |
+| What **do** your parents **do**? | They're teachers. |
 
-### 4.1. Hỏi về hoạt động thường ngày
+*Your father, your wife, Lee Atkins* đều là chủ ngữ ngôi thứ ba số ít nên dùng **does**. *Your parents* là số nhiều nên dùng **do**.
 
-What do you do to relax?
+## 5. Collocations: Những công việc thường đi với Do
 
-Bạn làm gì để thư giãn?
+Một **collocation** là sự kết hợp từ được người bản ngữ dùng tự nhiên. Với *do*, bạn nên ghi nhớ **nguyên cụm**, thay vì dịch rời rạc từng từ tiếng Việt.
 
-I listen to music.
+### 5.1. Học tập — Do homework / Do exercises
 
-Tôi nghe nhạc.
+![Học sinh làm bài tập tại bàn học](https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Homework_%284015200817%29.jpg/960px-Homework_%284015200817%29.jpg "Do homework — làm bài tập về nhà")
 
-Câu hỏi này không hỏi về một hành động đang xảy ra ngay lúc nói. Nó hỏi về thói quen hoặc cách thức thực hiện một hoạt động.
+*Hình 1. Do homework — làm bài tập về nhà. Ảnh: Casey Fleser, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Homework_(4015200817).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/).*
 
-Một số ví dụ khác:
+| Cụm từ | Nghĩa | Ví dụ |
+|---|---|---|
+| **do homework / do your homework** | Làm bài tập về nhà | I do my homework after school. |
+| **do some exercises** | Làm một số bài tập / bài vận động (tùy ngữ cảnh) | We do some English exercises every day. |
 
-| Câu hỏi                        | Câu trả lời          |
-| ------------------------------ | -------------------- |
-| What do you do after school?   | I do my homework.    |
-| What do you do in the evening? | I listen to music.   |
-| What do you do at weekends?    | I do some gardening. |
+**Lưu ý:** *Homework* thường là danh từ **không đếm được**; hãy nói *do my homework*, không phải *do my homeworks* khi nói chung về bài tập về nhà.
 
-### 4.2. What do you do? và What are you doing?
+### 5.2. Việc nhà — Do the housework / Washing / Washing-up
 
-Hai câu hỏi này trông khá giống nhau nhưng mang ý nghĩa khác biệt.
+| Cụm từ | Nghĩa chính xác | Ví dụ |
+|---|---|---|
+| **do the housework** | Làm việc nhà | I do the housework every Saturday. |
+| **do the washing** | Giặt quần áo | She does the washing on Sundays. |
+| **do the washing-up** | Rửa bát đĩa | I do the washing-up after dinner. |
+| **do the gardening** | Làm vườn | My father does the gardening at weekends. |
 
-What do you do?
+![Rửa bát tại bồn rửa trong nhà bếp](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Hand_wash_dishes.jpeg/960px-Hand_wash_dishes.jpeg "Do the washing-up — rửa bát")
 
-Bạn làm nghề gì?
+*Hình 2. Do the washing-up — rửa bát đĩa. Ảnh: Quadell, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hand_wash_dishes.jpeg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).*
 
-I'm a teacher.
+**Phân biệt nhanh:**
 
-Tôi là giáo viên.
+- **do the washing** → giặt **quần áo**.
+- **do the washing-up** → rửa **bát, đĩa, dụng cụ ăn uống** (*washing-up* là cách nói phổ biến trong tiếng Anh Anh; tiếng Anh Mỹ thường nói *do the dishes*).
 
-What are you doing?
+![Không gian cây xanh gợi liên tưởng đến công việc chăm sóc vườn](https://upload.wikimedia.org/wikipedia/commons/0/07/Gardening_01.jpg "Do the gardening — làm vườn")
 
-Bạn đang làm gì?
-
-I'm studying English.
-
-Tôi đang học tiếng Anh.
-
-Câu thứ nhất sử dụng thì hiện tại đơn, thường được dùng để hỏi về nghề nghiệp. Câu thứ hai sử dụng thì hiện tại tiếp diễn, tập trung vào hoạt động đang diễn ra.
-
-| Tiêu chí           | What do you do?   | What are you doing?        |
-| ------------------ | ----------------- | -------------------------- |
-| Thì                | Hiện tại đơn      | Hiện tại tiếp diễn         |
-| Ý nghĩa thường gặp | Hỏi nghề nghiệp   | Hỏi hành động đang diễn ra |
-| Câu trả lời        | I'm a student.    | I'm reading a book.        |
-| Dấu hiệu           | do + V nguyên mẫu | am/is/are + V-ing          |
-
-Lưu ý: Trong một ngữ cảnh cụ thể, What do you do? cũng có thể hỏi về việc bạn thường làm. Tuy nhiên, khi dùng độc lập trong giao tiếp, nó thường được hiểu là câu hỏi về nghề nghiệp.
-
-### 4.3. What does he/she do? — Hỏi nghề nghiệp người khác
-
-Khi hỏi nghề nghiệp của người thứ ba, sử dụng does.
-
-What does your wife do?
-
-Vợ bạn làm nghề gì?
-
-She's a doctor.
-
-Cô ấy là bác sĩ.
-
-Một số cách trả lời:
-
-- He's a student. — Anh ấy là sinh viên.
-- She's a secretary. — Cô ấy là thư ký.
-- He's an engineer. — Anh ấy là kỹ sư.
-- She's a mechanic. — Cô ấy là thợ cơ khí.
-
-Có thể sử dụng cấu trúc:
-
-`What + do/does + Chủ ngữ + do?`
-
-Ví dụ:
-
-What does your father do?
-
-Bố bạn làm nghề gì?
-
-He's an engineer.
-
-Ông ấy là kỹ sư.
-
-## 5. Do + Task — Những cụm từ chỉ công việc
-
-Đây là một trong những phần quan trọng nhất của Unit 05.
-
-Trong tiếng Anh, do thường đi với tên công việc, nhiệm vụ hoặc hoạt động. Những cách kết hợp từ như vậy được gọi là collocations.
-
-### 5.1. Công việc nhà — Housework
-
-| Cụm từ            | Nghĩa tiếng Việt       |
-| ----------------- | ---------------------- |
-| do the housework  | làm việc nhà           |
-| do the washing    | giặt giũ, giặt quần áo |
-| do the washing-up | rửa bát đĩa            |
-| do the gardening  | làm vườn               |
-
-Do the housework
-
-> I do the housework every Saturday.
-
-Tôi làm việc nhà vào mỗi thứ Bảy.
-
-Do the washing
-
-> My mother does the washing in the morning.
-
-Mẹ tôi giặt quần áo vào buổi sáng.
-
-Do the washing-up
-
-> I do the washing-up after dinner.
-
-Tôi rửa bát sau bữa tối.
-
-Do the gardening
-
-> My father does the gardening at weekends.
-
-Bố tôi làm vườn vào cuối tuần.
-
-Đừng nhầm do the washing (giặt quần áo) với do the washing-up (rửa bát đĩa). Đây là hai công việc khác nhau.
-
-### 5.2. Học tập và hoạt động cá nhân
-
-| Cụm từ            | Nghĩa tiếng Việt                                   |
-| ----------------- | -------------------------------------------------- |
-| do your homework  | làm bài tập về nhà                                 |
-| do some exercises | làm một số bài tập hoặc thực hiện các bài vận động |
-| do your best      | cố gắng hết sức                                    |
-
-Do your homework
-
-> I do my homework after school.
-
-Tôi làm bài tập về nhà sau giờ học.
-
-Do some exercises
-
-> We do some English exercises every day.
-
-Chúng tôi làm một số bài tập tiếng Anh mỗi ngày.
-
-Do your best
-
-> The exam is difficult, but do your best!
-
-Bài kiểm tra rất khó, nhưng hãy cố gắng hết sức!
+*Hình 3. Gardening — chăm sóc vườn và cây cối. Ảnh: Saranyanithi1194, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gardening_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).*
 
 ### 5.3. Công việc và kinh doanh
 
-| Cụm từ               | Nghĩa tiếng Việt                     |
-| -------------------- | ------------------------------------ |
-| do business          | kinh doanh, giao dịch kinh doanh     |
-| do a job             | làm một công việc                    |
-| do a lot of business | thực hiện nhiều hoạt động kinh doanh |
+| Cụm từ | Nghĩa | Ví dụ |
+|---|---|---|
+| **do business** | Kinh doanh, giao dịch | Our company does business with US partners. |
+| **do a job** | Làm một công việc | He does his job very well. |
+| **do a lot of business** | Thực hiện nhiều giao dịch / hoạt động kinh doanh | They do a lot of business overseas. |
 
-Ví dụ:
+**Điểm dễ nhớ:** *Business* trong cụm *do business* chỉ **hoạt động kinh doanh**, không có nghĩa đơn giản là làm ra một vật gì cụ thể.
 
-Our company does a lot of business with the USA.
+### 5.4. Nỗ lực — Do your best
 
-Công ty chúng tôi có nhiều hoạt động kinh doanh với Hoa Kỳ.
+**Do your best** = **cố gắng hết sức**.
 
-He does his job very well.
+> **The exam is difficult, but do your best!**  
+> Bài kiểm tra khó, nhưng hãy cố gắng hết sức!
 
-Anh ấy làm công việc của mình rất tốt.
+Đây không chỉ là lời nói về công việc; nó còn dùng để **động viên** ai đó trong học tập, thi cử, thể thao và đời sống.
 
-### 5.4. Hệ thống hóa các cụm từ với Do
+### 5.5. Sơ đồ tư duy: Nhớ Do theo nhóm
 
-## DO
+```mermaid
+mindmap
+  root((DO + TASK))
+    Học tập
+      do homework
+      do exercises
+    Việc nhà
+      do the housework
+      do the washing
+      do the washing-up
+      do the gardening
+    Công việc
+      do business
+      do a job
+    Nỗ lực
+      do your best
+```
 
-Công việc · Hoạt động · Nhiệm vụ
+**Cách ôn:** Nhìn từng nhánh, che các cụm tiếng Anh và tự đọc thành tiếng. Sau đó tạo một câu riêng cho từng nhóm, ví dụ *I do my homework after dinner*, *My brother does the washing-up*.
 
-Việc nhà
+## 6. Phân biệt Do và Make
 
-do the housework          do the washing          do the washing-up          do the gardening
+Cả *do* và *make* thường được dịch là "làm", nhưng **không thể dùng thay thế tùy ý**. Trong phạm vi bài này, hãy so sánh:
 
-Học tập
+| Dùng **do** | Không dùng | Dùng **make** |
+|---|---|---|
+| do homework | ~~make homework~~ | make a cake — làm bánh |
+| do housework | ~~make housework~~ | make a mistake — mắc lỗi |
+| do the washing | ~~make the washing~~ | make a decision — đưa ra quyết định |
+| do business | ~~make business~~ | — |
+| do your best | ~~make your best~~ | — |
 
-do homework          do exercises
+Có thể ghi nhớ khái quát: **do** thường gắn với **nhiệm vụ, hoạt động, công việc**; **make** thường xuất hiện trong các cụm liên quan đến **tạo ra thứ gì đó, quyết định hoặc kết quả**. Đây chỉ là mẹo định hướng; để nói tự nhiên, bạn vẫn phải học theo **collocation cụ thể**.
 
-Công việc
+```mermaid
+graph LR
+    A["Định nói 'làm' trong tiếng Anh"] --> B{"Cụm từ quen thuộc là gì?"}
+    B --> C["DO<br/>homework · housework<br/>washing-up · business · your best"]
+    B --> D["MAKE<br/>a cake · a mistake<br/>a decision"]
+    classDef question fill:#FFF0D7,color:#5A3D08,stroke:#D4A755;
+    classDef do fill:#E4F1FF,color:#153C67,stroke:#6CA5DF;
+    classDef make fill:#E5F6ED,color:#195640,stroke:#70B594;
+    class B question;
+    class A,C do;
+    class D make;
+```
 
-do business          do a job
+## 7. Những lỗi thường gặp và cách sửa
 
-Nỗ lực
+| Lỗi sai | Câu đúng | Giải thích |
+|---|---|---|
+| Does she **plays** tennis? | Does she **play** tennis? | Sau *does* dùng V nguyên mẫu. |
+| She **don't** like coffee. | She **doesn't** like coffee. | *She* là ngôi thứ ba số ít. |
+| She **didn't went** home. | She **didn't go** home. | *Didn’t* đã mang thì quá khứ. |
+| Did you **did** the washing? | Did you **do** the washing? | Không chia động từ chính hai lần. |
+| What **do** your father do? | What **does** your father do? | *Your father* là số ít. |
+| I **done** my homework yesterday. | I **did** my homework yesterday. | Quá khứ đơn dùng *did*. |
+| I **make** my homework. | I **do** my homework. | Collocation đúng là *do homework*. |
+| I **don't did** my homework. | I **didn't do** my homework. | Phủ định quá khứ dùng *didn't + V*. |
 
-do your best
+> [!TIP] Bài kiểm tra ba bước khi viết câu
+> **Bước 1:** Xác định **hiện tại** hay **quá khứ**.  
+> **Bước 2:** Xác định chủ ngữ: **he/she/it** hay chủ ngữ khác.  
+> **Bước 3:** Sau **do/does/did** làm trợ động từ, giữ **động từ chính ở nguyên mẫu**.
 
-Mẹo ghi nhớ: Thay vì học riêng từ do, hãy học nguyên cụm do the washing-up, do your homework, do your best.
+## 8. Ví dụ ứng dụng có giải thích
 
-## 6. Những lỗi thường gặp
+### 8.1. Từ câu khẳng định sang câu hỏi và phủ định
 
-### 6.1. Nhầm Do với Make
+**Đề bài:** Viết câu hỏi và câu phủ định từ *She does the washing every Sunday.*
 
-Cả hai động từ đều có thể được dịch là "làm" trong tiếng Việt, nhưng không thể thay thế tùy ý.
+**Bước 1 — Xác định thì:** Cụm *every Sunday* biểu thị thói quen → hiện tại đơn.
 
-| Cách dùng đúng | Cách dùng sai    |
-| -------------- | ---------------- |
-| do homework    | make homework    |
-| do housework   | make housework   |
-| do the washing | make the washing |
-| do business    | make business    |
-| do your best   | make your best   |
+**Bước 2 — Xác định chủ ngữ:** *She* → dùng trợ động từ **does**.
 
-Một số cụm sử dụng make thay vì do:
+**Bước 3 — Trả động từ chính về nguyên mẫu:** *does the washing* trở thành **do the washing** sau trợ động từ.
 
-- make a cake — làm bánh
-- make a mistake — mắc lỗi
-- make a decision — đưa ra quyết định
+- **Câu hỏi:** Does she do the washing every Sunday?
+- **Phủ định:** She doesn't do the washing every Sunday.
 
-Đây là phần đối chiếu ngắn; các cách kết hợp với make sẽ được học kỹ hơn ở Unit 06.
+### 8.2. Cùng một hoạt động ở quá khứ
 
-### 6.2. Nhầm Does với Do
+**Đề bài:** Hỏi "Hôm qua bạn có rửa bát không?" và cho một câu trả lời phủ định.
 
-Sai:
+1. *Yesterday* → quá khứ đơn → **did**.
+2. Chủ ngữ *you* → **Did you... ?**
+3. *Rửa bát* → **do the washing-up**.
 
-What do your father do?
+**Kết quả:**
 
-Đúng:
+> **A:** Did you do the washing-up yesterday?  
+> **B:** No, I didn't. I did the gardening instead.
 
-What does your father do?
+*Thay vào đó tôi đã làm vườn.*
 
-Vì your father là chủ ngữ số ít ngôi thứ ba, câu hỏi cần sử dụng does.
+### 8.3. Hỏi về nghề nghiệp và hỏi hành động
 
-### 6.3. Chia động từ hai lần
+Bạn gặp một người ở buổi giao lưu:
 
-Sai:
+> **A:** What do you do?  
+> **B:** I'm a doctor.
 
-Did she did the washing?
+Một lúc sau, bạn gọi điện và muốn biết họ đang làm gì:
 
-Đúng:
+> **A:** What are you doing?  
+> **B:** I'm doing some paperwork.
 
-Did she do the washing?
+Hai câu hỏi dùng trong **hai tình huống khác nhau**: nghề nghiệp lâu dài và hành động ngay lúc nói.
 
-Chỉ cần sử dụng did để thể hiện quá khứ; động từ chính giữ nguyên mẫu.
+## 9. Bài tập thực hành
 
-### 6.4. Nhầm câu hỏi về nghề nghiệp với hành động
+### 9.1. Bài A — Điền dạng phù hợp
 
-What do you do?
+Điền **do, does, did, don't, doesn't** hoặc **didn't** (mỗi câu một từ).
 
-→ Bạn làm nghề gì?
+1. _____ you like English?
+2. What _____ your father do?
+3. I _____ my homework every evening.
+4. She _____ the washing on Sundays.
+5. _____ they go to school yesterday?
+6. He _____ play tennis because he doesn't like it.
+7. We _____ watch the film last night.
+8. What _____ you do yesterday?
 
-What are you doing?
+<details>
+<summary>Đáp án bài A và giải thích</summary>
 
-→ Bạn đang làm gì?
+1. **Do** — chủ ngữ *you*, hiện tại đơn.
+2. **does** — *your father* là số ít.
+3. **do** — động từ chính, chủ ngữ *I*, thói quen.
+4. **does** — động từ chính, chủ ngữ *she*.
+5. **Did** — *yesterday* chỉ quá khứ.
+6. **doesn't** — *he* số ít, phủ định hiện tại.
+7. **didn't** — *last night* chỉ quá khứ, phủ định.
+8. **did** — *yesterday* chỉ quá khứ.
 
-Hai câu không thể dùng thay thế cho nhau trong mọi tình huống.
+</details>
 
-## 7. Luyện tập ứng dụng
+### 9.2. Bài B — Hoàn thành cụm từ
 
-### Bài A — Điền từ phù hợp
+1. do your _____ — làm bài tập về nhà.
+2. do the _____ — giặt quần áo.
+3. do the washing-_____ — rửa bát.
+4. do your _____ — cố gắng hết sức.
+5. do _____ — kinh doanh.
+6. do the _____ — làm vườn.
 
-Điền do, does, did, don't, doesn't hoặc didn't vào chỗ trống.
+<details>
+<summary>Đáp án bài B</summary>
 
-1. \_\_\_\_\_\_ you like English?
-2. What \_\_\_\_\_\_ your father do?
-3. I \_\_\_\_\_\_ my homework every evening.
-4. She \_\_\_\_\_\_ the washing on Sundays.
-5. \_\_\_\_\_\_ they go to school yesterday?
-6. He \_\_\_\_\_\_ play tennis because he doesn't like it.
-7. We \_\_\_\_\_\_ watch the film last night.
-8. What \_\_\_\_\_\_ you do yesterday?
+1. **homework**; 2. **washing**; 3. **up**; 4. **best**; 5. **business**; 6. **gardening**.
 
-### Bài B — Hoàn thành cụm từ
+</details>
 
-Điền một từ thích hợp vào mỗi chỗ trống.
-
-1. do your \_\_\_\_\_\_ — làm bài tập về nhà.
-2. do the \_\_\_\_\_\_ — giặt giũ.
-3. do the washing-\_\_\_\_\_\_ — rửa bát.
-4. do your \_\_\_\_\_\_ — cố gắng hết sức.
-5. do \_\_\_\_\_\_ — kinh doanh.
-6. do the \_\_\_\_\_\_ — làm vườn.
-
-### Bài C — Chọn câu đúng
-
-1\. Hỏi nghề nghiệp của một người:
-
-A. What are you doing? B. What do you do? C. What did you doing? D. Do what you do?
-
-2\. Hỏi một người đã làm gì sáng nay:
-
-A. What did you do this morning? B. What do you did this morning? C. What does you do this morning? D. What are you do this morning?
-
-3\. Câu nào đúng?
-
-A. She don't like English. B. She doesn't likes English. C. She doesn't like English. D. She didn't likes English yesterday.
-
-### Bài D — Dịch câu sang tiếng Anh
+### 9.3. Bài C — Dịch câu sang tiếng Anh
 
 1. Bạn có thích quần vợt không?
 2. Hôm qua bạn đã làm bài tập về nhà chưa?
@@ -490,188 +521,324 @@ A. She don't like English. B. She doesn't likes English. C. She doesn't like Eng
 5. Cô ấy đang làm gì?
 6. Tôi sẽ cố gắng hết sức.
 
-### Bài E — Viết về bản thân
+<details>
+<summary>Đáp án tham khảo bài C</summary>
 
-Viết ít nhất năm câu để giới thiệu thói quen hoặc hoạt động của bản thân. Sử dụng các cấu trúc:
+1. **Do you like tennis?**
+2. **Did you do your homework yesterday?**
+3. **What does your father do?**
+4. **I usually do the washing-up after dinner.**
+5. **What is she doing?**
+6. **I will do my best.**
 
-- I usually do...
-- I don't...
-- Yesterday, I did...
-- I have done...
-- I always do my best...
+Một câu có thể có cách diễn đạt đúng khác; ưu tiên kiểm tra cấu trúc và ý nghĩa.
 
-Ví dụ:
+</details>
 
-> I usually do my homework in the evening. I don't do the gardening, but I sometimes do the washing-up.
+### 9.4. Bài D — Luyện nói và viết về bản thân
 
-Tôi thường làm bài tập về nhà vào buổi tối. Tôi không làm vườn nhưng đôi khi rửa bát.
+Viết **ít nhất 5 câu** có dùng các khung sau:
 
-## 8. Thực hành theo sách — Exercises 5.1–5.5
+- *I usually do...*
+- *I don't...*
+- *Yesterday, I did...*
+- *I have done...*
+- *I always do my best...*
 
-Quan sát hình minh họa ở trang bên phải và hoàn thành các bài tập.
+**Đoạn mẫu:**
 
-| Bài | Nội dung                                             | Kiến thức áp dụng                |
-| --- | ---------------------------------------------------- | -------------------------------- |
-| 5.1 | Đặt câu hỏi và trả lời về hoạt động của các nhân vật | What is/are ... doing?           |
-| 5.2 | Hỏi nghề nghiệp của các nhân vật                     | What does ... do?                |
-| 5.3 | Hỏi những việc các nhân vật đã làm sáng nay          | What did ... do?                 |
-| 5.4 | Viết câu về hoạt động của bản thân và gia đình       | Do + task                        |
-| 5.5 | Sửa lỗi trong đoạn hội thoại                         | Do/Does/Did + động từ nguyên mẫu |
+> I usually do my homework after dinner. I don't do the gardening very often. Yesterday, I did the washing-up. I have done all my English exercises. I always do my best at school.
 
-### Hướng dẫn Exercise 5.1
+*Lưu ý:* Nếu dùng *have done*, hãy đảm bảo ý định nói về việc đã hoàn thành hoặc kết quả còn liên quan hiện tại.
 
-Sử dụng thì hiện tại tiếp diễn để hỏi hoạt động đang xảy ra trong tranh.
+### 9.5. Luyện theo nhóm bài Exercises 5.1–5.5
 
-Công thức:
+Năm dạng thực hành sau giúp vận dụng từng cấu trúc vào đúng ngữ cảnh:
 
-`What + am/is/are + Chủ ngữ + doing?`
+| Dạng | Nhiệm vụ | Mẫu cấu trúc |
+|---|---|---|
+| **5.1** | Hỏi một người đang làm gì ở thời điểm quan sát | What is/are ... doing? |
+| **5.2** | Hỏi nghề nghiệp | What does ... do? |
+| **5.3** | Hỏi việc một người đã làm sáng nay | What did ... do this morning? |
+| **5.4** | Viết về việc nhà của bản thân và gia đình | I do... / She does... |
+| **5.5** | Phát hiện và sửa lỗi trong hội thoại | Do / Does / Did + V nguyên mẫu |
 
-Ví dụ:
+**Tình huống tự luyện:**
 
-What is the boy doing?
+1. Bạn nhìn thấy một bạn nam đang ăn kem. Hỏi: **What is the boy doing?** — *He's eating an ice cream.*
+2. Bạn biết Lee Atkins là giáo viên. Hỏi: **What does Lee Atkins do?** — *He's a teacher.*
+3. Sáng nay Lee Atkins đã dạy ba tiết. Hỏi: **What did Lee Atkins do this morning?** — *He taught three lessons.*
+4. Nói về bản thân: *I do a lot of housework, but I never do the gardening.*
+5. Sửa câu *Did she did the washing?* thành *Did she do the washing?*
 
-He's eating an ice cream.
+## 10. Bộ câu hỏi ôn tập trắc nghiệm
 
-Cậu bé đang ăn kem.
+**Hướng dẫn:** Phần này gồm **12 câu chọn một đáp án** và **8 câu đúng/sai**. Mỗi câu có đáp án cùng lời giải để tự chấm. Khi học trên CourseFlow, cú pháp đáp án giúp hệ thống nhận dạng và hiển thị câu hỏi theo chức năng ôn tập.
 
-### Hướng dẫn Exercise 5.2
+**Mẹo làm bài:** Trước khi xem đáp án, hãy tự giải thích tại sao **ba phương án còn lại sai**. Mục tiêu là hiểu cấu trúc chứ không chỉ nhớ đáp án.
 
-Sử dụng câu hỏi về nghề nghiệp.
+### Câu 1
 
-Ví dụ:
+Trong câu *Do you like tennis?*, từ **do** có vai trò nào?
 
-What does Lee Atkins do?
+A. Động từ chính chỉ hành động làm.  
+B. Trợ động từ tạo câu hỏi hiện tại đơn.  
+C. Quá khứ phân từ.  
+D. Danh từ chỉ công việc.
 
-He's a teacher.
+**Đáp án:** B. **Giải thích:** *Like* mới là động từ chính; *do* đứng trước chủ ngữ để hình thành câu hỏi hiện tại đơn.
 
-Lee Atkins là giáo viên.
+### Câu 2
 
-### Hướng dẫn Exercise 5.3
+Câu nào diễn đạt đúng "Hôm qua tôi đã làm bài tập về nhà"?
 
-Sử dụng câu hỏi quá khứ đơn.
+A. I did my homework yesterday.  
+B. I done my homework yesterday.  
+C. I do my homework yesterday.  
+D. I have did my homework yesterday.
 
-Ví dụ:
+**Đáp án:** A. **Giải thích:** Trong câu quá khứ đơn có *yesterday*, động từ chính *do* chuyển thành **did**; *done* là V3, không phải V2.
 
-What did Lee Atkins do this morning?
+### Câu 3
 
-He taught three lessons.
+Chọn câu hỏi đúng khi chủ ngữ là *she*.
 
-Sáng nay ông ấy đã dạy ba tiết học.
+A. Do she likes music?  
+B. Does she likes music?  
+C. Does she like music?  
+D. Did she liked music?
 
-### Hướng dẫn Exercise 5.4
+**Đáp án:** C. **Giải thích:** Chủ ngữ *she* cần **does** ở hiện tại đơn, và động từ chính vẫn là **like**. Phương án D sai vì sau *did* không dùng *liked*.
 
-Viết câu về chính bạn hoặc gia đình, sử dụng các cụm từ thuộc nhóm Do + task.
+### Câu 4
 
-Ví dụ:
+Chọn câu hỏi quá khứ đúng về việc rửa bát.
 
-I do a lot of housework, but I never do the gardening.
+A. Did you did the washing-up?  
+B. Do you did the washing-up?  
+C. Did you done the washing-up?  
+D. Did you do the washing-up?
 
-Tôi làm nhiều việc nhà nhưng không bao giờ làm vườn.
+**Đáp án:** D. **Giải thích:** **Did** là trợ động từ quá khứ, còn **do** là động từ chính ở nguyên mẫu.
 
-### Hướng dẫn Exercise 5.5
+### Câu 5
 
-Tìm và sửa lỗi trong đoạn hội thoại, đặc biệt chú ý:
+Một người vừa gặp bạn ở buổi giao lưu và muốn biết nghề nghiệp của bạn. Câu tự nhiên nhất là gì?
 
-- Sau did, dùng động từ nguyên mẫu.
-- Chủ ngữ ngôi thứ ba số ít dùng does/doesn't.
-- Câu trả lời ngắn phải phù hợp với chủ ngữ và thì.
+A. What are you doing?  
+B. What do you do?  
+C. What did you do yesterday?  
+D. Do you do now?
 
-## 9. Câu hỏi ôn tập trắc nghiệm
+**Đáp án:** B. **Giải thích:** *What do you do?* khi hỏi độc lập trong ngữ cảnh làm quen thường hỏi về nghề nghiệp; *What are you doing?* hỏi hành động đang diễn ra.
 
-Chọn một đáp án phù hợp nhất cho mỗi câu. Sau khi trả lời, mở phần đáp án để tự kiểm tra.
+### Câu 6
 
-Kiểm tra kiến thức Unit 05
+Chọn cụm diễn tả **rửa bát đĩa**.
 
-0/5 câu đã chọn
+A. do the washing-up  
+B. do the washing  
+C. do the gardening  
+D. do business
 
-Câu 1. Trong câu “Do you like tennis?”, từ “do” đóng vai trò gì?
+**Đáp án:** A. **Giải thích:** *The washing-up* chỉ bát đĩa; *the washing* thường chỉ quần áo.
 
-A. Động từ chính mang nghĩa làm
+### Câu 7
 
-B. Trợ động từ tạo câu hỏi
+Chọn câu phủ định đúng ở quá khứ đơn.
 
-C. Động từ ở thì quá khứ
+A. She don't go home yesterday.  
+B. She doesn't went home yesterday.  
+C. She didn't went home yesterday.  
+D. She didn't go home yesterday.
 
-D. Danh từ chỉ công việc
+**Đáp án:** D. **Giải thích:** **Didn't + go** là cấu trúc phủ định quá khứ; *went* chỉ dùng khi động từ chính được chia quá khứ trong câu khẳng định tương ứng.
 
-Câu 2. Chọn câu hỏi đúng ở thì quá khứ đơn.
+### Câu 8
 
-A. Did you did the washing?
+Chọn cách nói đúng của "Cố gắng hết sức!".
 
-B. Do you did the washing?
+A. Make your best!  
+B. Does your best!  
+C. Do your best!  
+D. Did your best!
 
-C. Did you done the washing?
+**Đáp án:** C. **Giải thích:** Collocation chính xác là **do your best**. Dạng mệnh lệnh dùng nguyên mẫu **do**.
 
-D. Did you do the washing?
+### Câu 9
 
-Câu 3. Câu “What do you do?” thường được dùng để hỏi điều gì?
+Đâu là câu đúng khi hỏi nghề nghiệp của bố bạn?
 
-A. Nghề nghiệp
+A. What does your father do?  
+B. What do your father do?  
+C. What did your father does?  
+D. What is your father doing yesterday?
 
-B. Hành động đang diễn ra
+**Đáp án:** A. **Giải thích:** *Your father* là số ít, vì vậy dùng **does**, còn *do* cuối câu là động từ chính ở nguyên mẫu.
 
-C. Một hành động đã hoàn thành
+### Câu 10
 
-D. Thời tiết
+Câu nào sử dụng **done** đúng?
 
-Câu 4. Cụm từ nào có nghĩa là “rửa bát”?
+A. He done his homework yesterday.  
+B. He does done his homework every day.  
+C. He did done his homework yesterday.  
+D. He has done his homework.
 
-A. do the washing
+**Đáp án:** D. **Giải thích:** **Has + done** là cấu trúc hiện tại hoàn thành: *has* + quá khứ phân từ V3.
 
-B. do business
+### Câu 11
 
-C. do the washing-up
+Câu nào diễn tả đúng việc **đang học tiếng Anh lúc nói**?
 
-D. do the gardening
+A. I do studying English.  
+B. I'm studying English.  
+C. I did studying English.  
+D. I have study English now.
 
-Câu 5. Câu nào sử dụng đúng dạng của do?
+**Đáp án:** B. **Giải thích:** Hiện tại tiếp diễn dùng **am/is/are + V-ing**, nên dùng *I'm studying*.
 
-A. She do her homework every day.
+### Câu 12
 
-B. She does her homework every day.
+Một người hỏi *Do they speak English?* Bạn muốn trả lời phủ định ngắn. Chọn câu đúng.
 
-C. She doing her homework every day.
+A. No, they doesn't.  
+B. No, they didn't.  
+C. No, they don't.  
+D. No, they aren't.
 
-D. She did her homework every day tomorrow.
+**Đáp án:** C. **Giải thích:** Câu hỏi bắt đầu bằng **Do** với chủ ngữ *they* ở hiện tại đơn nên trả lời **No, they don't.**
 
-Chấm điểmLàm lại
+### Câu 13
 
-## 10. Tổng kết bài học
+**Đúng hay sai?** Trong câu *Did you do your homework?*, cả *did* và *do* đều là trợ động từ.
 
-Unit 05 tập trung vào hai vai trò quan trọng của do: trợ động từ trong câu hỏi, câu phủ định và động từ chính diễn đạt công việc, hoạt động.
+A. Đúng  
+B. Sai
 
-| Nội dung               | Ghi nhớ                  | Ví dụ                    |
-| ---------------------- | ------------------------ | ------------------------ |
-| Trợ động từ hiện tại   | do/does + V nguyên mẫu   | Do you like music?       |
-| Trợ động từ quá khứ    | did + V nguyên mẫu       | Did you do it?           |
-| Phủ định               | don't/doesn't/didn't + V | He doesn't play well.    |
-| Hành động đang diễn ra | be + V-ing               | What are you doing?      |
-| Hỏi nghề nghiệp        | What do/does ... do?     | What does she do?        |
-| Công việc, nhiệm vụ    | do + task                | do the housework         |
-| Quá khứ phân từ        | have/has/had + done      | I have done my homework. |
+**Đáp án:** B. **Giải thích:** **Did** là trợ động từ; **do** là động từ chính mang nghĩa "làm".
 
-Ba điều cần nhớ nhất:
+### Câu 14
 
-1. Do không phải lúc nào cũng mang nghĩa "làm"; nó còn có thể là trợ động từ.
-2. Sau does và did trong câu hỏi, động từ chính trở về nguyên mẫu.
-3. Học các cụm với do theo cả cụm, không dịch từng từ riêng lẻ.
+**Đúng hay sai?** Sau *does* và *did* làm trợ động từ, động từ chính thông thường phải ở dạng nguyên mẫu.
 
-### Kiểm tra hoàn thành
+A. Đúng  
+B. Sai
 
-Tiến độ học tập
+**Đáp án:** A. **Giải thích:** *Does she work?* và *Did she work?* đều dùng **work**, không dùng *works* hay *worked*.
 
-0/5
+### Câu 15
 
-Tôi phân biệt được do, does, did và done.
+**Đúng hay sai?** *Do the washing* và *do the washing-up* luôn có cùng nghĩa.
 
-Tôi biết đặt câu hỏi và câu phủ định với do/does/did.
+A. Đúng  
+B. Sai
 
-Tôi phân biệt được What do you do? và What are you doing?
+**Đáp án:** B. **Giải thích:** *Do the washing* thường là giặt quần áo; *do the washing-up* là rửa bát đĩa.
 
-Tôi ghi nhớ các cụm do homework, do the washing-up và do your best.
+### Câu 16
 
-Tôi đã hoàn thành Exercises 5.1–5.5 và phần trắc nghiệm.
+**Đúng hay sai?** *What are you doing?* dùng để hỏi hoạt động đang diễn ra.
 
-[← Unit 04: Go/went/gone](https://04-go-went-gone.md?utm_source=chatgpt.com) · [Unit 06: Make/made/made →](https://06-make-made-made.md?utm_source=chatgpt.com)
+A. Đúng  
+B. Sai
 
-↑ Trở về mục lục khóa học
+**Đáp án:** A. **Giải thích:** Câu dùng hiện tại tiếp diễn **are + doing** để hỏi người nghe đang làm gì.
+
+### Câu 17
+
+**Đúng hay sai?** *She doesn't plays tennis* là câu phủ định đúng vì chủ ngữ *she* cần thêm *-s* vào động từ *play*.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Dấu hiệu ngôi thứ ba số ít đã nằm ở **doesn't**; phải nói **She doesn't play tennis.**
+
+### Câu 18
+
+**Đúng hay sai?** Trong hiện tại đơn, *they* dùng *do* và *she* dùng *does* khi đóng vai trò trợ động từ.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** *Do they work?* nhưng *Does she work?*.
+
+### Câu 19
+
+**Đúng hay sai?** *I have done my homework* có cấu trúc **have + V3**.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** **Done** là V3 của *do* và theo sau trợ động từ **have** ở thì hiện tại hoàn thành.
+
+### Câu 20
+
+**Đúng hay sai?** Vì *do* được dùng để tạo câu hỏi, câu *Do you can swim?* là cách hỏi đúng.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Khi đã có động từ khuyết thiếu **can**, ta đảo **can** lên trước chủ ngữ: **Can you swim?**, không thêm **do**.
+
+## 11. Tự đánh giá và kế hoạch ôn tập
+
+### 11.1. Thang tự đánh giá
+
+Mỗi câu trắc nghiệm đúng tính **1 điểm**, tối đa **20 điểm**:
+
+| Điểm | Gợi ý ôn tập |
+|---|---|
+| **18–20** | Nắm vững kiến thức; luyện nói và viết câu tự tạo. |
+| **15–17** | Ôn lại những cấu trúc hoặc collocation mình chọn sai. |
+| **11–14** | Làm lại sơ đồ quyết định ở mục 3.5 và bài tập 9.1–9.3. |
+| **0–10** | Học lại từ mục 2 và luyện chuyển khẳng định → hỏi → phủ định. |
+
+### 11.2. Ôn theo phương pháp nhớ lại chủ động
+
+- [ ] **Lượt 1:** Không nhìn tài liệu, viết lại ba dạng **do – did – done** và dạng **does**.
+- [ ] **Lượt 2:** Tự đặt 3 câu hỏi dùng **do**, **does**, **did**.
+- [ ] **Lượt 3:** Nói 4 cụm liên quan **housework, homework, business, best**.
+- [ ] **Lượt 4:** Giải thích vì sao *Did you did...?* sai.
+- [ ] **Lượt 5:** Làm lại các câu đã sai mà không xem đáp án.
+
+**Gợi ý:** Ôn lại sau một ngày, vài ngày, rồi một tuần; mỗi lần tập trung vào **tự nhớ lại** thay vì đọc lại toàn bộ một cách thụ động.
+
+## 12. Tổng kết kiến thức
+
+| Chủ điểm | Công thức / ghi nhớ | Ví dụ đúng |
+|---|---|---|
+| Trợ động từ hiện tại | **do / does + S + V...?** | Does she like music? |
+| Trợ động từ quá khứ | **did + S + V...?** | Did you do it? |
+| Phủ định hiện tại | **don't / doesn't + V** | He doesn't work here. |
+| Phủ định quá khứ | **didn't + V** | I didn't go out. |
+| Trả lời ngắn | **Yes/No + S + do/does/did** | Yes, she does. |
+| Động từ chính | **do + công việc / nhiệm vụ** | I do the housework. |
+| Hỏi nghề nghiệp | **What do/does + S + do?** | What does she do? |
+| Hỏi đang làm gì | **What + be + S + doing?** | What are you doing? |
+| Quá khứ đơn của do | **did** | I did my homework. |
+| Quá khứ phân từ của do | **done** | I have done my homework. |
+
+**Ba quy tắc cần nhớ nhất:**
+
+1. **Do có hai vai trò:** trợ động từ và động từ chính.
+2. **Không chia động từ chính hai lần** sau *does* hoặc *did* làm trợ động từ.
+3. **Học từ theo cụm tự nhiên:** *do homework*, *do the washing-up*, *do business*, *do your best*.
+
+## 13. Tài liệu và ảnh tham khảo
+
+**Ngữ pháp và cách dùng:**
+
+1. [Cambridge Dictionary — Do (Grammar)](https://dictionary.cambridge.org/grammar/british-grammar/do): Các dạng *do/did/done*; vai trò trợ động từ và động từ chính.
+2. [British Council — Questions and negatives](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/questions-negatives): Cách tạo câu hỏi, câu phủ định ở hiện tại đơn và quá khứ đơn.
+3. [British Council — Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple): Bài giải thích và bài luyện hiện tại đơn.
+4. [Cambridge Dictionary — Do (English meaning)](https://dictionary.cambridge.org/dictionary/english/do): Nghĩa, dạng chia và ví dụ thực tế.
+
+**Nguồn ảnh minh họa và giấy phép:**
+
+1. [Homework (4015200817).jpg — Casey Fleser](https://commons.wikimedia.org/wiki/File:Homework_(4015200817).jpg), CC BY 2.0.
+2. [Hand wash dishes.jpeg — Quadell](https://commons.wikimedia.org/wiki/File:Hand_wash_dishes.jpeg), CC BY-SA 3.0.
+3. [Gardening 01.jpg — Saranyanithi1194](https://commons.wikimedia.org/wiki/File:Gardening_01.jpg), CC BY-SA 4.0.
+
+> [!NOTE] Lưu ý khi dùng ngoại tuyến
+> Bài học chỉ gồm **một file Markdown**. Sơ đồ được viết trực tiếp bằng **Mermaid** nên không cần tạo ảnh bằng Python; các ảnh minh họa là **URL công khai**, vì vậy khi mở ngoại tuyến cần có kết nối mạng hoặc thay URL bằng file ảnh đã tải hợp pháp về máy. Trình đọc Markdown cần hỗ trợ Mermaid để hiển thị sơ đồ.

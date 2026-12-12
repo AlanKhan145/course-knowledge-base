@@ -1,946 +1,1077 @@
-﻿# Unit 04 — Go / went / gone: Động từ go và cách diễn đạt sự di chuyển
+---
+id: unit-04-go-went-gone
+title: "Unit 04 — Go / went / gone: Di chuyển, hoạt động và dự định"
+description: "Sử dụng chính xác go, goes, went, gone; diễn đạt điểm đến, phương tiện, hướng di chuyển, hoạt động giải trí và kế hoạch với be going to."
+order: 4
+difficulty: beginner
+language: vi
+tags: [english, grammar, verbs, go, travel, future-plans]
+objectives:
+  - Chia đúng go, goes, went, gone trong các ngữ cảnh cơ bản.
+  - Phân biệt go to + địa điểm, go home và go + V-ing.
+  - Diễn đạt phương tiện và hướng di chuyển bằng những cụm từ thông dụng.
+  - Viết câu khẳng định, phủ định và nghi vấn với be going to.
+  - Vận dụng kiến thức vào hội thoại và bài tập trắc nghiệm.
+prerequisites:
+  - Nhận biết chủ ngữ I, you, we, they, he, she, it.
+  - Biết khái niệm hiện tại đơn và quá khứ đơn ở mức cơ bản.
+assessment: true
+---
+
+# Unit 04 — Go / went / gone: Động từ *go* và cách diễn đạt sự di chuyển
+
+> [!SUMMARY] Tóm tắt bài học
+> **Go** không chỉ có nghĩa là “đi”. Tùy cấu trúc phía sau, từ này giúp ta nói **đi đâu**, **đi bằng gì**, **đi theo hướng nào**, **đi làm hoạt động gì** hoặc **dự định làm gì**. Trọng tâm của bài là nhận ra mẫu câu cần dùng, không học thuộc từng từ riêng lẻ.
+
+## 1. Tổng quan: Một động từ, nhiều cách sử dụng
+
+So sánh năm câu dưới đây:
+
+| Câu tiếng Anh | Nghĩa tiếng Việt | Chức năng |
+|---|---|---|
+| I **go to school** every day. | Tôi đi học mỗi ngày. | Địa điểm / thói quen |
+| I **go to work by bus**. | Tôi đi làm bằng xe buýt. | Phương tiện |
+| Please **go out**. | Làm ơn đi ra ngoài. | Hướng di chuyển |
+| We **go swimming** on Sundays. | Chủ nhật chúng tôi đi bơi. | Hoạt động |
+| I **am going to study** tonight. | Tối nay tôi định học bài. | Dự định tương lai |
+
+Các câu đều có *go* hoặc *going*, nhưng ý nghĩa không giống nhau. Để sử dụng đúng, hãy nhìn **cả cụm từ** chứ không chỉ nhìn động từ *go*.
+
+```mermaid
+flowchart TD
+    A["Gặp động từ GO"] --> B{"Muốn diễn đạt điều gì?"}
+    B -->|"Địa điểm"| C["go to school / go home"]
+    B -->|"Phương tiện"| D["go by bus / on foot"]
+    B -->|"Hướng"| E["go in / out / up / down"]
+    B -->|"Hoạt động"| F["go swimming / shopping"]
+    B -->|"Dự định"| G["be going to + V"]
+    classDef start fill:#dbeafe,stroke:#2563eb,color:#1e3a8a,stroke-width:2px
+    classDef focus fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef outcome fill:#ecfdf5,stroke:#059669,color:#065f46
+    class A start
+    class B focus
+    class C,D,E,F,G outcome
+```
+
+**Cách đọc sơ đồ:** Trước tiên xác định ý định diễn đạt; sau đó chọn cấu trúc phù hợp. Ví dụ, muốn nói “đi bơi”, ta dùng **go swimming**, không dùng **go to swimming**.
+
+## 2. Mục tiêu học tập
+
+Sau khi hoàn thành bài, bạn có thể tự đánh dấu những năng lực đã đạt:
+
+- [ ] Đọc và sử dụng đúng **go – went – gone**, kể cả **goes** và **going**.
+- [ ] Chia *go* phù hợp với chủ ngữ và thời gian.
+- [ ] Diễn đạt điểm đến bằng **go to** và nhận ra ngoại lệ **go home**.
+- [ ] Nói về phương tiện với **by + phương tiện** hoặc **on foot**.
+- [ ] Phân biệt **go in / into**, **go out / out of**, **go up / down**, **go away / back**.
+- [ ] Sử dụng ít nhất sáu hoạt động theo mẫu **go + V-ing**.
+- [ ] Viết kế hoạch tương lai bằng **am/is/are going to + V**.
+- [ ] Hoàn thành bài tự luyện và giải thích được lựa chọn trong bộ câu hỏi cuối bài.
+
+## 3. Kiến thức cần chuẩn bị
 
+Bạn chỉ cần nhớ ba khái niệm nhỏ:
 
-## 1. Tổng quan và mục tiêu học tập
+1. **Chủ ngữ (subject):** người hoặc vật thực hiện hành động, ví dụ *I*, *she*, *the bus*.
+2. **Động từ nguyên thể (base form):** dạng chưa chia, ví dụ *go*, *visit*, *study*.
+3. **V-ing:** dạng thêm *-ing* vào động từ, ví dụ *go → going*, *swim → swimming*, *shop → shopping*.
+
+> [!NOTE] Cách học
+> Khi đọc ví dụ, hãy xác định **ai thực hiện**, **khi nào**, và **sau go có gì**. Ba thông tin này thường đủ để lựa chọn cấu trúc đúng.
+
+## 4. Thử đoán trước khi học
+
+Chưa cần tra đáp án, hãy tự chọn câu hợp lý hơn:
+
+1. “Cô ấy đi làm hằng ngày”: **She go to work** hay **She goes to work**?
+2. “Tôi về nhà”: **I go home** hay **I go to home**?
+3. “Đi bộ”: **by foot** hay **on foot**?
+4. “Đi câu cá”: **go fishing** hay **go to fishing**?
+5. Trong **I'm going to watch a film**, người nói đang di chuyển hay đang kể một dự định?
+
+Bạn sẽ kiểm tra được cả năm câu sau khi học các phần dưới đây.
+
+## 5. Go / went / gone — Các dạng của động từ *go*
+
+### 5.1. Ba dạng bất quy tắc
 
-### 1.1. Tại sao cần học động từ go?
+*Go* là một **động từ bất quy tắc** (*irregular verb*). Quá khứ của nó không tạo thành bằng cách thêm *-ed*.
 
-Trong tiếng Anh, go là một trong những động từ được sử dụng thường xuyên nhất để diễn đạt sự di chuyển từ địa điểm này sang địa điểm khác.
+| Dạng | Từ | Chức năng | Ví dụ |
+|---|---|---|---|
+| V1 — nguyên thể | **go** | Hiện tại đơn hoặc sau trợ động từ | I **go** to school. |
+| V2 — quá khứ đơn | **went** | Hành động trong quá khứ | I **went** to school yesterday. |
+| V3 — quá khứ phân từ | **gone** | Đi cùng *have/has/had* trong thì hoàn thành | She has **gone** to school. |
 
-Ví dụ:
+**So sánh theo mốc thời gian:**
 
-- I go to school every day. — Tôi đi học mỗi ngày.
-- She goes to work by car. — Cô ấy đi làm bằng ô tô.
-- We went to Paris last summer. — Chúng tôi đã đến Paris vào mùa hè năm ngoái.
+```mermaid
+flowchart LR
+    P["Quá khứ<br/>Yesterday"] --> N["Hiện tại<br/>Every day"] --> F["Tương lai<br/>Tomorrow"]
+    P --- V2["went<br/>I went to school yesterday."]
+    N --- V1["go / goes<br/>I go to school every day."]
+    F --- FP["am/is/are going to + V<br/>I'm going to study tomorrow."]
+    classDef past fill:#fee2e2,stroke:#e11d48,color:#881337
+    classDef now fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    classDef future fill:#dcfce7,stroke:#16a34a,color:#14532d
+    class P,V2 past
+    class N,V1 now
+    class F,FP future
+```
 
-Tuy nhiên, go không chỉ có nghĩa là "đi". Động từ này còn được sử dụng để nói về hoạt động giải trí, hướng di chuyển và kế hoạch tương lai.
+Sơ đồ minh họa ba cách diễn đạt theo thời gian. **Gone** không được đặt vào cùng vị trí với *went*: *gone* là phân từ, thường cần trợ động từ như *has* hoặc *have*.
 
-| Câu tiếng Anh                 | Nghĩa tiếng Việt         |
-| ----------------------------- | ------------------------ |
-| I go to work by bike.         | Tôi đi làm bằng xe đạp.  |
-| Please go out.                | Làm ơn đi ra ngoài.      |
-| I usually go swimming.        | Tôi thường đi bơi.       |
-| We are going to stay at home. | Chúng tôi dự định ở nhà. |
+- **I go to school every morning.** — Sáng nào tôi cũng đi học.
+- **I went to school yesterday.** — Hôm qua tôi đã đi học.
+- **She has gone to school.** — Cô ấy đã đi học rồi (và theo ngữ cảnh có thể vẫn chưa trở về).
 
-Điểm quan trọng là cấu trúc đứng sau go quyết định cách diễn đạt của cả câu.
+> [!TIP] Mẹo phân biệt *went* và *gone*
+> **Went** có thể là động từ chính trong câu quá khứ: *She went home*. **Gone** thường không đứng một mình để thay thế *went*: nói *She has gone home*, không nói *She gone home*.
 
-Ví dụ, go to school cần giới từ to, nhưng go home không cần. Tương tự, chúng ta nói go swimming chứ không nói go to swimming khi muốn diễn đạt hoạt động đi bơi.
+### 5.2. Chia *go* ở hiện tại đơn
 
-### 1.2. Mục tiêu học tập
+| Chủ ngữ | Dạng hiện tại | Ví dụ |
+|---|---|---|
+| I / you / we / they | **go** | They **go** to the park. |
+| He / she / it | **goes** | She **goes** to work. |
+| Danh từ số ít | **goes** | This train **goes** to London. |
+| Danh từ số nhiều | **go** | These buses **go** to the city centre. |
 
-Sau khi hoàn thành bài học, bạn có thể:
+Trong câu khẳng định ở hiện tại đơn, **he/she/it + goes**. Ở quá khứ đơn, tất cả chủ ngữ đều dùng **went**.
 
-1. Nhận diện ba dạng bất quy tắc go – went – gone và chia động từ phù hợp với chủ ngữ.
-2. Diễn đạt sự di chuyển giữa các địa điểm bằng go, go to và những phương tiện thông dụng.
-3. Phân biệt các cách diễn đạt hướng di chuyển như go in, go out, go up và go down.
-4. Sử dụng cấu trúc go + V-ing với những hoạt động giải trí phổ biến.
-5. Áp dụng cấu trúc be going to + động từ nguyên thể để nói về kế hoạch tương lai.
-6. Hoàn thành Exercises 4.1–4.6 và tự viết câu về thói quen, chuyến đi và dự định cá nhân.
+- **My brother goes to work by car.** — Anh trai tôi đi làm bằng ô tô.
+- **We went to Paris last summer.** — Mùa hè năm ngoái chúng tôi đến Paris.
 
-## 2. Go — Diễn đạt sự di chuyển
+**Chú ý với câu hỏi và phủ định:** Sau *do/does/did*, động từ chính trở lại dạng **go**.
 
-### 2.1. Go / went / gone
+| Loại câu | Ví dụ đúng |
+|---|---|
+| Câu hỏi hiện tại | **Does she go** to school every day? |
+| Phủ định hiện tại | She **doesn't go** to school on Sundays. |
+| Câu hỏi quá khứ | **Did they go** to Paris last year? |
+| Phủ định quá khứ | They **didn't go** to Paris last year. |
 
-Go là một động từ bất quy tắc (irregular verb).
+Không viết *Does she goes...?* hoặc *Did they went...?* vì *does* và *did* đã thể hiện thông tin ngữ pháp cần thiết.
 
-| Dạng                 | Động từ | Ví dụ                     |
-| -------------------- | ------- | ------------------------- |
-| Nguyên thể (V1)      | go      | I go to work every day.   |
-| Quá khứ đơn (V2)     | went    | I went to work yesterday. |
-| Quá khứ phân từ (V3) | gone    | She has gone to work.     |
+### 5.3. Khi nào cần dạng *going*?
 
-Trong đó:
+**Going** là dạng *V-ing* của *go*, xuất hiện trong những trường hợp khác nhau:
 
-- go được dùng ở dạng nguyên thể hoặc hiện tại đơn với các chủ ngữ phù hợp.
-- went diễn đạt hành động đã xảy ra trong quá khứ.
-- gone là quá khứ phân từ, thường xuất hiện trong các cấu trúc hoàn thành.
+- **I'm going home now.** — Tôi đang về nhà (hành động di chuyển đang diễn ra).
+- **She's going swimming.** — Cô ấy đang đi bơi / chuẩn bị đi bơi tùy ngữ cảnh.
+- **I'm going to study tonight.** — Tôi định học bài tối nay (cấu trúc dự định).
 
-Ví dụ:
+Cùng là từ *going*, nhưng phải đọc toàn bộ cụm để hiểu ý nghĩa.
 
-I go to school every morning.
+## 6. Go to + địa điểm và trường hợp đặc biệt *go home*
 
-→ Tôi đi học mỗi sáng.
+### 6.1. Go to + nơi chốn
 
-I went to school yesterday.
+Khi muốn diễn đạt việc **đi đến một địa điểm**, cấu trúc thường dùng là:
 
-→ Hôm qua tôi đã đi học.
+**Chủ ngữ + go / goes / went + to + địa điểm**
 
-She has gone to school.
+| Cụm từ | Nghĩa |
+|---|---|
+| go to school | đi học / đến trường |
+| go to work | đi làm |
+| go to the cinema | đi đến rạp chiếu phim |
+| go to the swimming pool | đi đến bể bơi |
+| go to the park | đi đến công viên |
+| go to the zoo | đi đến sở thú |
+| go to the shopping centre | đi đến trung tâm mua sắm |
+| go to London / Paris | đi đến London / Paris |
 
-→ Cô ấy đã đi đến trường.
+**Ví dụ trong hội thoại:**
 
-### 2.2. Cách chia go ở hiện tại đơn
+> **A:** Where do you go after work?  
+> **B:** I usually go to the gym, and then I go home.  
+> **A:** Do you go there by bus?  
+> **B:** No, I walk.
 
-| Chủ ngữ | Động từ | Ví dụ                      |
-| ------- | ------- | -------------------------- |
-| I       | go      | I go to work.              |
-| You     | go      | You go to school.          |
-| We      | go      | We go to the park.         |
-| They    | go      | They go to the cinema.     |
-| He      | goes    | He goes to work.           |
-| She     | goes    | She goes to school.        |
-| It      | goes    | This train goes to London. |
+*Dịch:* Sau giờ làm, người B thường đến phòng tập rồi về nhà; người ấy đi bộ chứ không đi xe buýt.
 
-Quy tắc cần nhớ:
+**Địa điểm có hoặc không có *the*:** Trong cách nói thông dụng, ta dùng *go to school*, *go to work*; nhưng *go to the park*, *go to the zoo*, *go to the cinema*. Tên thành phố như *London* và *Paris* không cần *the* trong các ví dụ này.
 
-- I / You / We / They + go
-- He / She / It + goes
-- Ở quá khứ đơn, mọi chủ ngữ đều dùng went.
+### 6.2. Go home — Vì sao không có *to*?
 
-Ví dụ:
+Khi **home** mang nghĩa “về nhà”, nó hoạt động như một trạng từ chỉ hướng; vì vậy không thêm *to* ở phía trước.
 
-My brother goes to work by car.
+| Đúng | Sai |
+|---|---|
+| **go home** | ~~go to home~~ |
+| **go back home** | ~~go back to home~~ |
+| **come home** | ~~come to home~~ |
 
-→ Anh trai tôi đi làm bằng ô tô.
+- **I'm going home now.** — Bây giờ tôi đang về nhà.
+- **She went home after school.** — Cô ấy đã về nhà sau giờ học.
+- **We're going back home this evening.** — Tối nay chúng tôi sẽ quay về nhà.
 
-We went to Paris last summer.
+Đừng nhầm **go home** với **go to my house**. Cụm thứ hai vẫn đúng vì **my house** là một cụm danh từ chỉ địa điểm.
 
-→ Chúng tôi đã đến Paris vào mùa hè năm ngoái.
+> [!NOTE] Phân biệt nghĩa
+> **Go home** tập trung vào việc trở về nhà; **be at home / stay at home** mô tả vị trí hoặc việc ở nhà, không phải hành động di chuyển.
 
-Lỗi thường gặp:
+## 7. Go by + phương tiện và *on foot*
 
-Sai: She go to school every day.
+### 7.1. Di chuyển bằng phương tiện
 
-Đúng: She goes to school every day.
+Để nói “đi bằng phương tiện gì”, sử dụng:
 
-Khi chủ ngữ là he, she hoặc it, động từ go phải đổi thành goes trong câu khẳng định ở hiện tại đơn.
+**go + by + phương tiện**
 
-### 2.3. Go to + địa điểm
+| Cụm từ | Nghĩa | Ví dụ |
+|---|---|---|
+| by bike | bằng xe đạp | I go to school **by bike**. |
+| by car | bằng ô tô | She goes to work **by car**. |
+| by bus | bằng xe buýt | They go to town **by bus**. |
+| by train | bằng tàu hỏa | We went to Paris **by train**. |
+| by plane | bằng máy bay | We went there **by plane**. |
+| by taxi | bằng taxi | He went home **by taxi**. |
 
-Khi diễn đạt việc di chuyển đến một nơi, cấu trúc thông dụng là:
+![Xe buýt tại một trạm, minh họa cụm từ go by bus](https://commons.wikimedia.org/wiki/Special:FilePath/City_Bus_stopped_at_Station.JPG?width=960 "Minh họa: go by bus")
 
-Chủ ngữ + go/goes/went + to + địa điểm
+*Ảnh minh họa:* [City Bus stopped at Station — Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:City_Bus_stopped_at_Station.JPG).
 
-| Cụm từ                    | Nghĩa                           |
-| ------------------------- | ------------------------------- |
-| go to school              | đi học, đến trường              |
-| go to work                | đi làm                          |
-| go to the cinema          | đi xem phim, đến rạp chiếu phim |
-| go to the swimming pool   | đi đến hồ bơi                   |
-| go to the park            | đi đến công viên                |
-| go to the zoo             | đi đến sở thú                   |
-| go to the shopping centre | đi đến trung tâm mua sắm        |
-| go to London              | đi đến London                   |
+**Quy tắc:** Khi nói chung về phương tiện, thường **không có a/the** sau *by*:
 
-Ví dụ:
+- Đúng: **I go by bus.**
+- Sai trong nghĩa “đi xe buýt nói chung”: ~~I go by a bus.~~
 
-I go to work every day.
+### 7.2. Đi bộ: *on foot* hoặc *walk*
 
-→ Tôi đi làm mỗi ngày.
+Đi bộ là trường hợp riêng: nói **on foot** hoặc dùng động từ **walk**.
 
-Shall we go to the swimming pool today?
+- **I go to school on foot.** — Tôi đi bộ đến trường.
+- **I walk to school.** — Tôi đi bộ đến trường.
+- **We're walking to work this morning.** — Sáng nay chúng tôi đi bộ đến chỗ làm.
 
-→ Hôm nay chúng ta đi đến hồ bơi nhé?
+Không dùng *by foot* trong kiểu câu thông dụng của bài này.
 
-They went to London last week.
+| Cách diễn đạt | Nội dung nhấn mạnh |
+|---|---|
+| go to school **by bus** | Đến trường bằng xe buýt |
+| go to school **by bike** | Đến trường bằng xe đạp |
+| go to school **on foot** | Đến trường bằng cách đi bộ |
+| **walk** to school | Hành động đi bộ |
 
-→ Tuần trước họ đã đến London.
+### 7.3. Khi chủ ngữ là phương tiện hoặc tuyến đường
 
-We're going to the cinema tonight.
+*Go* không bắt buộc phải có chủ ngữ là người:
 
-→ Tối nay chúng tôi sẽ đi xem phim.
+- **Does this bus go to the city centre?** — Xe buýt này có chạy đến trung tâm thành phố không?
+- **Is this train going to Granada?** — Tàu này có đi đến Granada không?
+- **Where does this road go?** — Con đường này dẫn đến đâu?
 
-Lưu ý: Một số địa điểm cần mạo từ the như the cinema, the park, the zoo. Trong khi đó, tên thành phố như London hoặc Paris thường không cần the.
+Trong những câu này, *go* mô tả **tuyến đường hoặc điểm đến**, chứ không có nghĩa xe buýt hay con đường là người thực hiện hành động.
 
-### 2.4. Go home — Về nhà
+## 8. Go + từ chỉ hướng di chuyển
 
-Home là một trường hợp đặc biệt.
+### 8.1. Các cụm từ cốt lõi
 
-Khi home mang nghĩa hướng trở về nhà, chúng ta không sử dụng giới từ to sau go.
+| Cụm từ | Ý nghĩa | Ví dụ |
+|---|---|---|
+| **go in** | đi vào | Please go in. |
+| **go into** | đi vào bên trong nơi cụ thể | She went into the shop. |
+| **go out** | đi ra ngoài | Let's go out tonight. |
+| **go out of** | đi ra khỏi một nơi cụ thể | He went out of the room. |
+| **go up** | đi lên | Go up the stairs. |
+| **go down** | đi xuống | Go down the stairs. |
+| **go away** | rời đi, đi chỗ khác | Please go away. |
+| **go back** | quay lại | We went back to the hotel. |
 
-| Đúng         | Sai             |
-| ------------ | --------------- |
-| go home      | go to home      |
-| go back home | go back to home |
-| come home    | come to home    |
+### 8.2. Sơ đồ hướng di chuyển
 
-Ví dụ:
+```mermaid
+flowchart TB
+    TOP["TẦNG TRÊN"]
+    MID["VỊ TRÍ HIỆN TẠI"]
+    BOTTOM["TẦNG DƯỚI"]
+    INSIDE["BÊN TRONG PHÒNG"]
+    OUTSIDE["BÊN NGOÀI PHÒNG"]
+    BACK["VỊ TRÍ TRƯỚC ĐÓ"]
+    AWAY["NƠI KHÁC"]
+    MID -->|"go up"| TOP
+    MID -->|"go down"| BOTTOM
+    OUTSIDE -->|"go into"| INSIDE
+    INSIDE -->|"go out of"| OUTSIDE
+    MID -->|"go back"| BACK
+    MID -->|"go away"| AWAY
+    classDef current fill:#dbeafe,stroke:#2563eb,stroke-width:3px,color:#1e40af
+    classDef place fill:#f1f5f9,stroke:#64748b,color:#334155
+    class MID current
+    class TOP,BOTTOM,INSIDE,OUTSIDE,BACK,AWAY place
+```
 
-I'm going home now.
+**Cách đọc:** *Up/down* nói về chiều cao; *into/out of* nói về việc vượt qua ranh giới bên trong–bên ngoài; *back* nói về quay về vị trí trước đó; *away* nói về rời xa vị trí hiện tại.
 
-→ Bây giờ tôi đang về nhà.
+### 8.3. Phân biệt theo tình huống
 
-She went home after school.
+**Đi vào / đi ra:**
 
-→ Cô ấy về nhà sau giờ học.
+- **Kim went into his room and shut the door.** — Kim bước vào phòng rồi đóng cửa.
+- **Please go in.** — Mời vào.
+- **He went out of the house.** — Anh ấy đi ra khỏi nhà.
+- **Let's go out tonight.** — Tối nay chúng ta ra ngoài chơi nhé.
 
-I'm going back home this evening.
+**Đi lên / đi xuống:**
 
-→ Tối nay tôi sẽ quay về nhà.
+- **Rani went up the stairs slowly.** — Rani đi lên cầu thang chậm rãi.
+- **She went down the stairs quickly.** — Cô ấy đi xuống cầu thang nhanh chóng.
 
-Tuy nhiên, go to my house lại là cấu trúc đúng khi nói đến việc đi đến ngôi nhà của mình.
+![Một người đi xuống cầu thang, minh họa cụm từ go down the stairs](https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Walking_Down_Stairs_%28Unsplash%29.jpg/1365px-Walking_Down_Stairs_%28Unsplash%29.jpg "Minh họa: go down the stairs")
 
-- go home — về nhà.
-- go to my house — đi đến nhà tôi.
+*Ảnh minh họa:* [Walking Down Stairs — Adam Birkett, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Walking_Down_Stairs_(Unsplash).jpg).
 
-## 3. Go và các phương tiện di chuyển
+**Rời đi / quay lại:**
 
-### 3.1. Go by + phương tiện
+- **Please go away. I'm busy.** — Làm ơn đi chỗ khác. Tôi đang bận.
+- **We went back to the hotel.** — Chúng tôi quay lại khách sạn.
+- **I'm going back home this evening.** — Tối nay tôi sẽ quay về nhà.
 
-Để nói về phương tiện sử dụng khi di chuyển, chúng ta thường dùng:
+> [!TIP] Chọn giới từ theo ranh giới
+> **Go in / go out** có thể đứng riêng; nếu cần nêu rõ nơi đi vào hoặc đi ra, dùng **go into the room / go out of the room**.
 
-go + by + phương tiện giao thông
+## 9. Go + V-ing — Những hoạt động thường ngày và giải trí
 
-| Cụm từ      | Nghĩa           |
-| ----------- | --------------- |
-| go by bike  | đi bằng xe đạp  |
-| go by car   | đi bằng ô tô    |
-| go by bus   | đi bằng xe buýt |
-| go by train | đi bằng tàu hỏa |
-| go by plane | đi bằng máy bay |
-| go by taxi  | đi bằng taxi    |
+### 9.1. Cấu trúc và cách sử dụng
 
-Ví dụ:
+Khi nói về những hoạt động như bơi lội, mua sắm, câu cá hoặc tham quan, dùng:
 
-I go to work by bike.
+**go / goes / went + V-ing**
 
-→ Tôi đi làm bằng xe đạp.
+| Hoạt động | Nghĩa | Ví dụ |
+|---|---|---|
+| **go swimming** | đi bơi | I go swimming on Sundays. |
+| **go shopping** | đi mua sắm | She goes shopping on Saturdays. |
+| **go skiing** | đi trượt tuyết | We went skiing last winter. |
+| **go dancing** | đi nhảy / khiêu vũ | Let's go dancing. |
+| **go sightseeing** | đi tham quan | They go sightseeing on holiday. |
+| **go fishing** | đi câu cá | Bob is going fishing today. |
 
-My brother goes by car.
+![Một bể bơi, minh họa sự khác nhau giữa go to the swimming pool và go swimming](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/An_swimming_pool.jpg/960px-An_swimming_pool.jpg "Minh họa: go to the swimming pool / go swimming")
 
-→ Anh trai tôi đi bằng ô tô.
+*Ảnh minh họa:* [An swimming pool — Knites, Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:An_swimming_pool.jpg).
 
-We went to Paris by train.
+### 9.2. Go to + địa điểm khác gì go + V-ing?
 
-→ Chúng tôi đã đến Paris bằng tàu hỏa.
+So sánh hai câu:
 
-Khi nói về phương tiện nói chung, sau by thường không sử dụng a hoặc the.
+- **I go to the swimming pool every Sunday.** — Mỗi Chủ nhật tôi đến bể bơi. (**Địa điểm**)
+- **I go swimming every Sunday.** — Mỗi Chủ nhật tôi đi bơi. (**Hoạt động**)
 
-- Đúng: by bus
-- Sai: by a bus
+Hai câu có thể cùng nói về một thói quen nhưng trọng tâm khác nhau.
 
-### 3.2. On foot — Đi bộ
+```mermaid
+flowchart LR
+    GO["go / goes / went"] --> TO["to + địa điểm"]
+    GO --> ING["V-ing + hoạt động"]
+    TO --> POOL["go to the swimming pool"]
+    TO --> SHOP["go to the shopping centre"]
+    ING --> SWIM["go swimming"]
+    ING --> BUY["go shopping"]
+    classDef root fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    classDef category fill:#fef3c7,stroke:#d97706,color:#78350f
+    classDef sample fill:#f0fdf4,stroke:#16a34a,color:#166534
+    class GO root
+    class TO,ING category
+    class POOL,SHOP,SWIM,BUY sample
+```
 
-Khi di chuyển bằng cách đi bộ, chúng ta thường dùng:
+**Lỗi dễ gặp:**
 
-on foot hoặc walk
+| Sai | Đúng | Lý do |
+|---|---|---|
+| ~~Let's go to fishing.~~ | **Let's go fishing.** | *Fishing* là hoạt động. |
+| ~~I go to shopping.~~ | **I go shopping.** | Dùng *go + V-ing*. |
+| ~~She goes swim.~~ | **She goes swimming.** | Sau *goes*, hoạt động cần dạng *-ing*. |
 
-Ví dụ:
+### 9.3. Luyện biến đổi câu theo hoạt động
 
-I go to school on foot.
+Từ câu gốc **I go swimming on Sunday**, thay lần lượt:
 
-→ Tôi đi bộ đến trường.
+- Chủ ngữ: **She goes swimming on Sunday.**
+- Thời gian: **She went swimming last Sunday.**
+- Hoạt động: **She went shopping last Sunday.**
+- Câu hỏi: **Did she go shopping last Sunday?**
 
-We're walking to work this morning.
+Nhờ thay đổi một thành phần mỗi lần, bạn luyện được cả **chia động từ**, **từ vựng hoạt động** và **câu hỏi quá khứ**.
 
-→ Sáng nay chúng tôi đang đi bộ đến chỗ làm.
+## 10. Be going to + động từ nguyên thể — Dự định tương lai
 
-So sánh:
+### 10.1. Ý nghĩa
 
-| Cách diễn đạt        | Nghĩa               |
-| -------------------- | ------------------- |
-| go to school by bus  | đi học bằng xe buýt |
-| go to school by bike | đi học bằng xe đạp  |
-| go to school on foot | đi bộ đến trường    |
-| walk to school       | đi bộ đến trường    |
+Dùng **be going to + V** khi nói về một kế hoạch hoặc ý định đã được hình thành. Ngoài ra, cấu trúc này còn có thể dùng để dự đoán dựa trên dấu hiệu hiện tại; trọng tâm luyện tập của bài là **kế hoạch**.
 
-Lưu ý: Không dùng by foot trong cách diễn đạt thông thường. Hãy dùng on foot.
+- **I'm going to visit my aunt on Saturday.** — Tôi dự định đến thăm dì vào thứ Bảy.
+- **We're going to stay at home on Sunday.** — Chủ nhật chúng tôi định ở nhà.
+- **I'm going to meet Sam at the restaurant.** — Tôi định gặp Sam ở nhà hàng.
 
-### 3.3. Nói về tuyến đường và điểm đến
+Trong các câu trên, *going to* không nói rằng người kể **đang đi đến một địa điểm**. Nó tạo thành một cấu trúc chỉ **dự định thực hiện động từ tiếp theo** (*visit, stay, meet*).
 
-Go còn được dùng khi muốn hỏi phương tiện, con đường hoặc tuyến giao thông đi đến đâu.
+### 10.2. Câu khẳng định, phủ định và nghi vấn
 
-Ví dụ:
+| Kiểu câu | Cấu trúc | Ví dụ |
+|---|---|---|
+| Khẳng định | S + am/is/are + going to + V | **She is going to watch** a film. |
+| Phủ định | S + am/is/are + not + going to + V | **She isn't going to watch** a film. |
+| Nghi vấn | Am/Is/Are + S + going to + V? | **Is she going to watch** a film? |
 
-Is this train going to Granada?
+**Lưu ý về động từ *be*:**
 
-→ Tàu này có đi đến Granada không?
+- **I am** going to study.
+- **You / we / they are** going to study.
+- **He / she / it is** going to study.
 
-Where does this road go?
+**Hội thoại ví dụ:**
 
-→ Con đường này dẫn đến đâu?
+> **A:** Are you going to visit your grandparents this weekend?  
+> **B:** Yes, I am. I'm going to go there by train.  
+> **A:** Is your sister going to come with you?  
+> **B:** No, she isn't. She's going to stay at home.
 
-Does this bus go to the city centre?
+### 10.3. Cách phân biệt hai kiểu *going to*
 
-→ Xe buýt này có đi đến trung tâm thành phố không?
+| Câu | Nghĩa | Cách nhận diện |
+|---|---|---|
+| **I'm going to school now.** | Tôi đang đi đến trường. | Sau *to* là địa điểm *school*. |
+| **I'm going to study tonight.** | Tôi định học tối nay. | Sau *to* là động từ *study*. |
+| **I'm going to go shopping.** | Tôi định đi mua sắm. | *going to* chỉ dự định; *go shopping* là hoạt động dự định làm. |
+| **We're going to the cinema tonight.** | Tối nay chúng tôi đi xem phim. | Hình thức hiện tại tiếp diễn có thể dùng cho kế hoạch đã sắp xếp; sau *to* là địa điểm. |
 
-Trong các câu trên, chủ ngữ không nhất thiết phải là con người. Train, bus hoặc road cũng có thể đi cùng động từ go để nói về tuyến đường hoặc điểm đến.
+```mermaid
+flowchart TD
+    A["Đọc câu có am/is/are going to..."] --> B{"Ngay sau to là gì?"}
+    B -->|"Danh từ / địa điểm"| C["Di chuyển / đi đến nơi đó<br/>I'm going to school."]
+    B -->|"Động từ nguyên thể"| D["Dự định thực hiện hành động<br/>I'm going to study."]
+    D --> E["Có thể là go<br/>I'm going to go shopping."]
+    classDef main fill:#dbeafe,stroke:#2563eb,color:#1d4ed8,stroke-width:2px
+    classDef question fill:#fef3c7,stroke:#d97706,color:#92400e
+    classDef result fill:#ecfdf5,stroke:#059669,color:#065f46
+    class A main
+    class B question
+    class C,D,E result
+```
 
-## 4. Go + giới từ chỉ hướng di chuyển
+**Đây là mẹo nhận diện cho các ví dụ cơ bản**, không phải quy tắc tuyệt đối cho mọi câu tiếng Anh. Ngữ cảnh giúp xác định một câu hiện tại tiếp diễn đang tả hành động ngay bây giờ hay kế hoạch đã sắp xếp.
 
-Khi kết hợp với các từ chỉ hướng, go có thể diễn đạt nhiều kiểu chuyển động khác nhau.
+### 10.4. Lịch kế hoạch tuần của Alison
 
-### 4.1. Những cụm từ chỉ hướng quan trọng
+Giả sử Alison có những dự định sau:
 
-| Cụm từ       | Nghĩa                    |
-| ------------ | ------------------------ |
-| go in        | đi vào                   |
-| go into      | đi vào bên trong một nơi |
-| go out       | đi ra ngoài              |
-| go out of    | đi ra khỏi một nơi       |
-| go up        | đi lên                   |
-| go down      | đi xuống                 |
-| go away      | rời đi, đi chỗ khác      |
-| go back      | quay trở lại             |
-| go back home | quay về nhà              |
+| Ngày | Ghi chú trong lịch | Câu hoàn chỉnh |
+|---|---|---|
+| Monday | play tennis with Rose | On Monday, Alison **is going to play** tennis with Rose. |
+| Tuesday | write to Juan | On Tuesday, she **is going to write** to Juan. |
+| Wednesday | watch the World Cup on TV | On Wednesday, she **is going to watch** the World Cup on TV. |
+| Thursday | have a tennis lesson | On Thursday, she **is going to have** a tennis lesson. |
+| Friday | go to the cinema | On Friday, she **is going to go** to the cinema. |
 
-### 4.2. Go in / go into — Đi vào
+**Sơ đồ lịch tuần:**
 
-Go in diễn đạt hành động đi vào bên trong.
+```mermaid
+flowchart LR
+    M["Mon<br/>Play tennis"] --> T["Tue<br/>Write to Juan"]
+    T --> W["Wed<br/>Watch TV"]
+    W --> TH["Thu<br/>Tennis lesson"]
+    TH --> F["Fri<br/>Go to the cinema"]
+    classDef day fill:#eff6ff,stroke:#3b82f6,color:#1e40af
+    class M,T,W,TH,F day
+```
 
-Ví dụ:
+Từ lịch ghi chú, chọn chủ ngữ **Alison/she**, thêm **is going to**, rồi giữ động từ hành động ở **dạng nguyên thể**.
 
-Kim went into his room and shut the door.
+## 11. Đọc đồ thị để luyện nói bằng *go*
 
-→ Kim đi vào phòng của mình và đóng cửa lại.
+Đồ thị sau dùng **số liệu minh họa giả định** về số lần Minh tham gia các hoạt động trong một tháng. Mục đích là luyện mẫu câu **go + V-ing**, không phải thể hiện dữ liệu khảo sát thực tế.
 
-Please go in.
+```mermaid
+xychart-beta
+    title "Minh's activities in one month — example"
+    x-axis [Swimming, Shopping, Fishing, Dancing, Sightseeing]
+    y-axis "Number of times" 0 --> 6
+    bar [6, 4, 1, 2, 1]
+```
 
-→ Mời bạn vào.
+Từ đồ thị, ta viết được:
 
-Khi muốn chỉ rõ địa điểm được đi vào, ta thường dùng go into + địa điểm.
+1. **Minh goes swimming six times a month.** — Minh đi bơi sáu lần mỗi tháng.
+2. **He goes shopping four times a month.** — Anh ấy đi mua sắm bốn lần mỗi tháng.
+3. **He goes fishing once a month.** — Anh ấy đi câu cá một lần mỗi tháng.
+4. **He goes dancing twice a month.** — Anh ấy đi nhảy hai lần mỗi tháng.
 
-Ví dụ:
+**Câu hỏi đọc đồ thị:** *Which activity does Minh do most often?* — Trả lời: *He goes swimming most often.*
 
-She went into the shop.
+> [!NOTE] Khả năng hiển thị
+> Sơ đồ và đồ thị được viết trực tiếp bằng khối **Mermaid trong Markdown**; không có ảnh sơ đồ sinh bằng Python. Trình xem Markdown cần bật hỗ trợ Mermaid (bao gồm `xychart-beta`) để hiện biểu đồ. Nếu trình xem chưa hỗ trợ `xychart-beta`, các số liệu vẫn được mô tả bằng câu văn ngay bên dưới.
 
-→ Cô ấy đã đi vào cửa hàng.
+## 12. Những lỗi dễ nhầm và cách tự sửa
 
-### 4.3. Go out / go out of — Đi ra ngoài
+| Câu sai | Câu đúng | Vì sao? |
+|---|---|---|
+| ~~She go to school.~~ | **She goes to school.** | Chủ ngữ số ít ngôi ba dùng *goes*. |
+| ~~Does he goes to school?~~ | **Does he go to school?** | Sau *does* dùng *go*. |
+| ~~Did they went home?~~ | **Did they go home?** | Sau *did* dùng *go*. |
+| ~~I go to home.~~ | **I go home.** | *Home* chỉ hướng không cần *to*. |
+| ~~We go by foot.~~ | **We go on foot.** | Cách nói thông dụng là *on foot*. |
+| ~~Let's go to swimming.~~ | **Let's go swimming.** | Hoạt động sử dụng *go + V-ing*. |
+| ~~He went to fishing.~~ | **He went fishing.** | Không thêm *to* trước *fishing*. |
+| ~~She went down to the top of the hill.~~ | **She went up to the top of the hill.** | Đi lên đỉnh dùng *up*. |
+| ~~I'm going visit my aunt.~~ | **I'm going to visit my aunt.** | Dự định cần *going to + V*. |
+| ~~They going to travel.~~ | **They are going to travel.** | Không được thiếu *be*. |
 
-Go out có nghĩa là đi ra ngoài hoặc ra khỏi một không gian.
+**Quy trình tự sửa:**
 
-Ví dụ:
+```mermaid
+flowchart TD
+    A["Viết một câu có go"] --> B{"Thời gian nào?"}
+    B -->|"Thói quen"| C["go / goes"]
+    B -->|"Quá khứ"| D["went; sau did dùng go"]
+    B -->|"Dự định"| E["am/is/are going to + V"]
+    C --> F{"Sau go là gì?"}
+    D --> F
+    E --> G["Kiểm tra am/is/are và động từ nguyên thể"]
+    F -->|"Địa điểm"| H["go to + nơi; riêng go home"]
+    F -->|"Hoạt động"| I["go + V-ing"]
+    F -->|"Phương tiện"| J["by bus / on foot"]
+    F -->|"Hướng"| K["in, out, up, down, back..."]
+    classDef action fill:#e0f2fe,stroke:#0284c7,color:#075985
+    classDef decision fill:#fef3c7,stroke:#d97706,color:#78350f
+    class A,C,D,E,G,H,I,J,K action
+    class B,F decision
+```
 
-Let's go out tonight.
+## 13. Luyện tập có hướng dẫn
 
-→ Tối nay chúng ta ra ngoài chơi nhé.
+### 13.1. Bài A — Chia đúng dạng động từ
 
-He went out of the house.
+Điền **go**, **goes** hoặc **went**:
 
-→ Anh ấy đã đi ra khỏi ngôi nhà.
+1. I usually ______ to school by bike.
+2. She ______ shopping every Sunday.
+3. We ______ to Paris last summer.
+4. My father ______ to work by car.
+5. They ______ skiing last winter.
+6. He ______ home early yesterday.
 
-So sánh:
+### 13.2. Bài B — Điền từ chỉ địa điểm, phương tiện, hướng
 
-- go out — đi ra ngoài.
-- go out of the room — đi ra khỏi căn phòng.
+Điền **to**, **into**, **out of**, **up**, **down** hoặc **by** (mỗi từ một lần):
 
-### 4.4. Go up / go down — Đi lên và đi xuống
+1. I go ______ work every morning.
+2. She went ______ her room and closed the door.
+3. We go to school ______ bus.
+4. The boy went ______ the stairs to his bedroom upstairs.
+5. He went ______ the shop and walked home.
+6. She went ______ the stairs to the ground floor.
 
-Hai cụm từ này được sử dụng để diễn đạt hướng di chuyển theo chiều cao hoặc độ dốc.
+### 13.3. Bài C — Hoạt động với *go + V-ing*
 
-| Cụm từ           | Nghĩa        | Ví dụ                    |
-| ---------------- | ------------ | ------------------------ |
-| go up            | đi lên       | go up the stairs         |
-| go down          | đi xuống     | go down the stairs       |
-| go up the hill   | đi lên đồi   | We went up the hill.     |
-| go down the hill | đi xuống đồi | They went down the hill. |
+Điền **shopping**, **swimming**, **sightseeing**, **skiing**, **fishing**:
 
-Ví dụ:
+1. We usually go ______ at the shopping centre.
+2. I love going ______ in the pool.
+3. They went ______ in the mountains last winter.
+4. My father enjoys going ______ at the lake.
+5. We often go ______ when we visit a new city.
 
-Rani was tired. He went up the stairs slowly.
+### 13.4. Bài D — Viết kế hoạch tương lai
 
-→ Rani mệt nên anh ấy đi lên cầu thang chậm rãi.
+Dùng **be going to** viết câu đầy đủ:
 
-The phone was ringing. She went down the stairs quickly.
+1. She / watch / a film / tonight.
+2. We / play / tennis / tomorrow.
+3. They / go / shopping / Saturday.
+4. He / visit / his aunt / next week.
+5. I / stay / at home / Sunday.
 
-→ Điện thoại đang reo nên cô ấy đi xuống cầu thang rất nhanh.
+**Ví dụ mẫu:** *I / visit / my grandparents / Sunday* → **I'm going to visit my grandparents on Sunday.**
 
-Mẹo ghi nhớ:
-
-- up → hướng lên trên.
-- down → hướng xuống dưới.
-
-### 4.5. Go away / go back — Rời đi và quay lại
-
-Go away thường diễn đạt việc rời khỏi một địa điểm hoặc đi chỗ khác.
-
-Ví dụ:
-
-Please go away. I'm busy.
-
-→ Làm ơn đi chỗ khác. Tôi đang bận.
-
-Go back có nghĩa là quay trở lại một địa điểm hoặc vị trí trước đó.
-
-Ví dụ:
-
-I'm going back home this evening.
-
-→ Tối nay tôi sẽ quay về nhà.
-
-We went back to the hotel.
-
-→ Chúng tôi đã quay lại khách sạn.
-
-### 4.6. Sơ đồ ghi nhớ hướng di chuyển
-
-Bốn hướng di chuyển thường gặp với động từ go.
-
-Trong giao tiếp thực tế, hãy quan sát hướng chuyển động để chọn cụm từ chính xác. Ví dụ, khi bước vào cửa hàng, sử dụng go into the shop; khi rời cửa hàng, sử dụng go out of the shop.
-
-## 5. Go + V-ing — Hoạt động giải trí
-
-### 5.1. Cấu trúc go + V-ing
-
-Trong tiếng Anh, go thường kết hợp với động từ thêm đuôi -ing để nói về những hoạt động giải trí, thể thao hoặc du lịch.
-
-Cấu trúc:
-
-go / goes / went + V-ing
-
-Ví dụ:
-
-I go swimming every morning.
-
-→ Tôi đi bơi mỗi sáng.
-
-She goes shopping on Sunday.
-
-→ Cô ấy đi mua sắm vào Chủ nhật.
-
-We went skiing last winter.
-
-→ Mùa đông năm ngoái chúng tôi đã đi trượt tuyết.
-
-### 5.2. Các hoạt động thông dụng
-
-[Kinder Shopping Illustrationen – Kostenloser Download in SVG, PNG](https://images.openai.com/static-rsc-4/CBJHVZtpjQ5NQg4Pla3FaIaU4rsYBRou1Dv2AxxlSiD2DjXsck0qTDfTyIEAs1qELRGUxm6GKNQBNiBXXGP-5Z3F_E1cCaU6hTpt9W4N2NWl3irjY7SDltabD5mYSP-7IyO4ZNruh--xhwhanDstN2WJhOUd6B0qIBOpsS1q0tI?purpose=inline)
-
-Go shopping
-
-Đi mua sắm
-
-[Vector Illustration Of Kid Swimming](https://images.openai.com/static-rsc-4/K6yIAiLV1_2DYenfmgAMhQWpmIfTIB4hfH_bvE8gzsQ3g-HlrJOunDB96f0cGfB7DsuhKpqFa8DtNZ6_2dVlR2h88_mYsikXlQv4AQqQBFepgdd0Ghm1KEqKpj6t7huoSvnqWAZYFhhKviL0jOV74keRBHUrWHxno8M1k9HPbt8aiN5lLdrtXWyj30ACAf8y?purpose=inline)
-
-Go swimming
-
-Đi bơi
-
-[What Makes Beginner Skis Forgiving? Understanding Ski Design](https://images.openai.com/static-rsc-4/vLma7iVrabJVba8Ia_Ozmos2lDlY9xocX8yQAR9ADO0cTRMh6aFmuANDOykrIxujyn3di1srJ225J7iY3JSgg7p8RV-JBeexRmkRzx9RYYM4yXS5lFiqrvcj6EIxAMx2dehJGQbtGfDJ6pBkKLvcopvkzIFGtanL7A0gIS1Dixs?purpose=inline)
-
-Go skiing
-
-Đi trượt tuyết
-
-[Буги-вуги - танцевальная песня, слушать онлайн](https://images.openai.com/static-rsc-4/FzgZwdrM9n1E1D4f3Beh8U8GUa8MKDtdFVaKQf6Zsg5gDjRQ4n793ijU96_mxDgNRFsjjC1vH2jSQYEsrUOCqvG6nD36F2WNDd6kw7OU8ffGvD8D-0VpDjVa09XYWqlyY3mUTKCMesJm3RXkhCZ7cqKhKNjF6DXGQxZnQU4pyd4?purpose=inline)
-
-Go dancing
-
-Đi khiêu vũ, đi nhảy
-
-[Tourist taking photo and discovering Paris color 2d vector graphic](https://images.openai.com/static-rsc-4/f3c849AqdN8UrpHMqG38scqxKpamO7JVDr8ncdh_cbjDsGvSeKz-F5DiDv44IfePI6qn2TamstlCTCXPY3JIQRhV-UVP0I1hYNZJov6a-9wk0vNIqT0wOvjRdQIlzzxvsSHlRpi2LKgN-NHVJy1h37qSoeNU6F4Co8mqXG9U-kuSyuLHhvdpIxtL8rFmS-iG?purpose=inline)
-
-Go sightseeing
-
-Đi tham quan
-
-[Kids Fishing Derby | Kids Out and About Dallas](https://images.openai.com/static-rsc-4/aM50f7jbMHPLvvwUr0dNtkLCXZtUJs3NKnIklCPpAQzADwrrlycQtzEsci4jqIEiNXVBCRf4PgnqPeAe0kn3OtkVXEf4n40iGtEVGA9ffNjzE2ps003kTYE9q53dWpCe2akp9oZ3dcxmRUZJqsAGf6xif2KKN7Udl2EBa29UKV0?purpose=inline)
-
-Go fishing
-
-Đi câu cá
-
-### 5.3. Ví dụ trong đời sống
-
-I hate going shopping.
-
-→ Tôi ghét đi mua sắm.
-
-I usually go swimming in the morning.
-
-→ Tôi thường đi bơi vào buổi sáng.
-
-Let's go dancing.
-
-→ Chúng ta đi nhảy nhé.
-
-Do you like going sightseeing when you are on holiday?
-
-→ Bạn có thích đi tham quan khi đi nghỉ không?
-
-Hans goes skiing every winter.
-
-→ Hans đi trượt tuyết mỗi mùa đông.
-
-Bob is going fishing today.
-
-→ Hôm nay Bob sẽ đi câu cá.
-
-### 5.4. Phân biệt go to và go + V-ing
-
-| Cấu trúc         | Cách dùng                      | Ví dụ                     |
-| ---------------- | ------------------------------ | ------------------------- |
-| go to + địa điểm | Di chuyển đến một nơi          | go to the swimming pool   |
-| go + V-ing       | Tham gia một hoạt động         | go swimming               |
-| go to + địa điểm | Đến nơi để thực hiện hoạt động | go to the shopping centre |
-| go + V-ing       | Nói trực tiếp về hoạt động     | go shopping               |
-
-Ví dụ:
-
-I go to the swimming pool every Sunday.
-
-→ Tôi đến hồ bơi mỗi Chủ nhật.
-
-I go swimming every Sunday.
-
-→ Tôi đi bơi mỗi Chủ nhật.
-
-Hai câu có thể mô tả cùng một thói quen, nhưng câu thứ nhất nhấn mạnh địa điểm, còn câu thứ hai nhấn mạnh hoạt động.
-
-Những lỗi thường gặp:
-
-- Sai: Let's go to fishing.
-- Đúng: Let's go fishing.
-
-* Sai: I go to shopping on Sunday.
-* Đúng: I go shopping on Sunday.
-
-- Sai: She goes swim every morning.
-- Đúng: She goes swimming every morning.
-
-## 6. Be going to — Diễn đạt kế hoạch tương lai
-
-### 6.1. Be going to nghĩa là gì?
-
-Khi muốn nói về một kế hoạch hoặc dự định trong tương lai, chúng ta có thể sử dụng cấu trúc be going to.
-
-Ví dụ:
-
-I'm going to visit my aunt on Saturday.
-
-→ Tôi dự định đến thăm dì vào thứ Bảy.
-
-We're going to stay at home on Sunday.
-
-→ Chủ nhật chúng tôi dự định ở nhà.
-
-I'm going to meet Sam at the restaurant on Monday.
-
-→ Tôi dự định gặp Sam tại nhà hàng vào thứ Hai.
-
-Điểm cần chú ý: trong những câu trên, going to không đơn thuần mang nghĩa di chuyển. Toàn bộ cấu trúc diễn đạt ý định hoặc kế hoạch sẽ thực hiện một hành động.
-
-### 6.2. Cấu trúc khẳng định
-
-Chủ ngữ + am/is/are + going to + động từ nguyên thể
-
-| Chủ ngữ | Cấu trúc     | Ví dụ                           |
-| ------- | ------------ | ------------------------------- |
-| I       | am going to  | I'm going to study.             |
-| You     | are going to | You're going to travel.         |
-| We      | are going to | We're going to stay home.       |
-| They    | are going to | They're going to play football. |
-| He      | is going to  | He's going to visit his aunt.   |
-| She     | is going to  | She's going to watch TV.        |
-
-Ví dụ:
-
-She is going to watch a film tonight.
-
-→ Tối nay cô ấy dự định xem một bộ phim.
-
-They are going to play tennis tomorrow.
-
-→ Ngày mai họ dự định chơi quần vợt.
-
-### 6.3. Cấu trúc phủ định
-
-Chủ ngữ + am/is/are + not + going to + động từ nguyên thể
-
-Ví dụ:
-
-I'm not going to work tomorrow.
-
-→ Ngày mai tôi không định đi làm.
-
-She isn't going to travel next week.
-
-→ Tuần sau cô ấy không định đi du lịch.
-
-We aren't going to stay at home.
-
-→ Chúng tôi không định ở nhà.
-
-### 6.4. Cấu trúc nghi vấn
-
-Am/Is/Are + chủ ngữ + going to + động từ nguyên thể?
-
-Ví dụ:
-
-Are you going to visit your grandparents?
-
-→ Bạn có dự định đến thăm ông bà không?
-
-Is she going to play tennis tomorrow?
-
-→ Ngày mai cô ấy có định chơi quần vợt không?
-
-Are they going to go shopping?
-
-→ Họ có định đi mua sắm không?
-
-Cách trả lời ngắn:
-
-- Yes, I am. — Có.
-- No, I'm not. — Không.
-- Yes, she is. — Có.
-- No, she isn't. — Không.
-
-### 6.5. Phân biệt go chỉ di chuyển và be going to chỉ dự định
-
-| Câu                                       | Ý nghĩa                              |
-| ----------------------------------------- | ------------------------------------ |
-| I go to school every day.                 | Tôi đi học mỗi ngày.                 |
-| I'm going to school now.                  | Bây giờ tôi đang đi đến trường.      |
-| I'm going to study tonight.               | Tối nay tôi dự định học bài.         |
-| I'm going to go to school early tomorrow. | Ngày mai tôi dự định đến trường sớm. |
-
-Trong câu I'm going to school now, going là động từ chỉ sự di chuyển ở thì hiện tại tiếp diễn.
-
-Trong câu I'm going to study tonight, be going to là cấu trúc diễn đạt dự định tương lai, còn study là hành động sẽ thực hiện.
-
-Hãy quan sát phần đứng sau going to:
-
-- going to + địa điểm → thường nói về di chuyển.
-- going to + động từ nguyên thể → diễn đạt kế hoạch hoặc dự định tương lai.
-
-## 7. Những lỗi dễ nhầm khi sử dụng go
-
-| Cách diễn đạt sai                     | Cách diễn đạt đúng                  | Giải thích                                 |
-| ------------------------------------- | ----------------------------------- | ------------------------------------------ |
-| She go to school.                     | She goes to school.                 | Chủ ngữ she dùng goes.                     |
-| I go to home.                         | I go home.                          | Không thêm to trước home khi nói "về nhà". |
-| We go by foot.                        | We go on foot.                      | Đi bộ dùng on foot.                        |
-| Let's go to swimming.                 | Let's go swimming.                  | Hoạt động sử dụng go + V-ing.              |
-| He went to fishing.                   | He went fishing.                    | Không cần to trước fishing.                |
-| She went down to the top of the hill. | She went up to the top of the hill. | Đi lên đỉnh đồi dùng up.                   |
-| I'm going visit my aunt.              | I'm going to visit my aunt.         | Kế hoạch tương lai cần be going to + V.    |
-| They going to travel.                 | They are going to travel.           | Cần động từ be trước going to.             |
-
-Phương pháp tự kiểm tra:
-
-Khi viết một câu có go, hãy xác định ba thông tin:
-
-1. Ai thực hiện? — Để chia go, goes hoặc went.
-2. Đi đâu hay làm hoạt động gì? — Để chọn go to + địa điểm hoặc go + V-ing.
-3. Câu nói về thời điểm nào? — Để sử dụng hiện tại, quá khứ hoặc cấu trúc tương lai cho phù hợp.
-
-## 8. Luyện tập ứng dụng
-
-### 8.1. Bài A — Chia động từ
-
-Điền go, goes hoặc went vào chỗ trống.
-
-1. I usually \_\_\_\_\_\_ to school by bike.
-2. She \_\_\_\_\_\_ shopping every Sunday.
-3. We \_\_\_\_\_\_ to Paris last summer.
-4. My father \_\_\_\_\_\_ to work by car.
-5. They \_\_\_\_\_\_ skiing last winter.
-6. He \_\_\_\_\_\_ home early yesterday.
-
-### 8.2. Bài B — Điền giới từ thích hợp
-
-Điền to, into, out of, up, down hoặc by.
-
-1. I go \_\_\_\_\_\_ work every morning.
-2. She went \_\_\_\_\_\_ her room and closed the door.
-3. We go to school \_\_\_\_\_\_ bus.
-4. The boy went \_\_\_\_\_\_ the stairs to his bedroom upstairs.
-5. He went \_\_\_\_\_\_ the shop and walked home.
-6. She went \_\_\_\_\_\_ the stairs to the ground floor.
-
-### 8.3. Bài C — Hoàn thành hoạt động
-
-Dùng những từ sau:
-
-shopping · swimming · sightseeing · skiing · fishing
-
-1. We usually go \_\_\_\_\_\_ at the shopping centre.
-2. I love going \_\_\_\_\_\_ in the pool.
-3. They went \_\_\_\_\_\_ in the mountains last winter.
-4. My father enjoys going \_\_\_\_\_\_ at the lake.
-5. We often go \_\_\_\_\_\_ when we visit a new city.
-
-### 8.4. Bài D — Viết kế hoạch tương lai
-
-Sử dụng be going to để viết câu theo gợi ý.
-
-Ví dụ:
-
-I / visit / my grandparents / Sunday
-
-→ I'm going to visit my grandparents on Sunday.
-
-Bài tập:
-
-1. She / watch / a film / tonight
-2. We / play / tennis / tomorrow
-3. They / go / shopping / Saturday
-4. He / visit / his aunt / next week
-5. I / stay / at home / Sunday
-
-### 8.5. Bài E — Dịch Việt–Anh
-
-Dịch các câu sau sang tiếng Anh.
+### 13.5. Bài E — Dịch Việt–Anh
 
 1. Tôi đi làm bằng xe đạp.
 2. Cô ấy thường đi bơi vào buổi sáng.
 3. Hôm qua chúng tôi đã đến công viên.
-4. Anh ấy đi lên cầu thang rất chậm.
+4. Anh ấy đã đi lên cầu thang rất chậm.
 5. Họ dự định đi mua sắm vào ngày mai.
-6. Chủ nhật chúng tôi sẽ ở nhà.
+6. Chủ nhật chúng tôi định ở nhà.
 7. Tôi có thể đi bộ đến trường.
 8. Mùa đông năm ngoái chúng tôi đã đi trượt tuyết.
 
-### 8.6. Bài F — Viết về bản thân
+### 13.6. Bài F — Nói hoặc viết về bản thân
 
-Trả lời các câu hỏi sau bằng tiếng Anh.
+Trả lời bằng câu hoàn chỉnh, sử dụng ít nhất **ba** cấu trúc khác nhau với *go*:
 
-1. How do you usually go to school or work?
-2. Where do you usually go at weekends?
-3. Do you like going shopping?
-4. What activities do you enjoy doing on holiday?
-5. Where did you go last weekend?
-6. What are you going to do next Sunday?
+1. **How do you usually go to school or work?**
+2. **Where do you usually go at weekends?**
+3. **Do you like going shopping?**
+4. **What activities do you enjoy doing on holiday?**
+5. **Where did you go last weekend?**
+6. **What are you going to do next Sunday?**
 
-Ví dụ:
+**Mẫu trả lời:**
 
-Question: How do you usually go to school?
+> I usually go to work by bike. At weekends, I sometimes go swimming. Last weekend, I went to the park with my friends. Next Sunday, I'm going to visit my grandparents.
 
-Answer: I usually go to school by bike.
+### 13.7. Đáp án tham khảo cho bài A–E
 
-Question: What are you going to do next Sunday?
+<details>
+<summary>Mở đáp án sau khi đã tự làm</summary>
 
-Answer: I'm going to visit my grandparents.
+**Bài A:** 1. go; 2. goes; 3. went; 4. goes; 5. went; 6. went.
 
-Hãy cố gắng sử dụng ít nhất ba cấu trúc khác nhau với go trong câu trả lời.
+**Bài B:** 1. to; 2. into; 3. by; 4. up; 5. out of; 6. down.
 
-## 9. Thực hành Exercises 4.1–4.6
+**Bài C:** 1. shopping; 2. swimming; 3. skiing; 4. fishing; 5. sightseeing.
 
-Mở ảnh ghép ở đầu bài và hoàn thành các bài tập ở trang bên phải.
+**Bài D:**
 
-| Bài tập | Nội dung                                                    | Kỹ năng                           |
-| ------- | ----------------------------------------------------------- | --------------------------------- |
-| 4.1     | Quan sát hình và xác định nơi mỗi người đang đi đến         | Đọc hình và viết câu              |
-| 4.2     | Tìm và sửa lỗi trong câu                                    | Ngữ pháp và giới từ               |
-| 4.3     | Viết câu về các hoạt động thường làm khi đi nghỉ            | Từ vựng và diễn đạt thói quen     |
-| 4.4     | Viết kế hoạch tuần tới của Alison                           | Sử dụng be going to               |
-| 4.5     | Mô tả tuyến tàu, xe buýt và đường bộ từ nơi mình sống       | Viết câu về địa điểm              |
-| 4.6     | Tìm thêm các ví dụ sử dụng go trong một cuốn sách tiếng Anh | Quan sát cách dùng trong ngữ cảnh |
+1. She is going to watch a film tonight.
+2. We are going to play tennis tomorrow.
+3. They are going to go shopping on Saturday.
+4. He is going to visit his aunt next week.
+5. I'm going to stay at home on Sunday.
 
-### 9.1. Gợi ý làm bài 4.1 — Where are these people going?
+**Bài E — Một số đáp án đúng:**
 
-Quan sát phương tiện và các địa điểm trong hình. Nối theo đường được vẽ để xác định điểm đến của từng người.
+1. I go to work by bike.
+2. She usually goes swimming in the morning.
+3. We went to the park yesterday.
+4. He went up the stairs very slowly.
+5. They are going to go shopping tomorrow.
+6. We're going to stay at home on Sunday.
+7. I can walk to school. / I can go to school on foot.
+8. We went skiing last winter.
 
-Sử dụng mẫu câu:
+Có thể có những cách diễn đạt khác vẫn đúng ngữ pháp và phù hợp ý nghĩa.
 
-Tên người + am/is/are + going to + địa điểm.
+</details>
 
-Ví dụ:
+## 14. Thực hành mở rộng theo Exercises 4.1–4.6
 
-Pablo is going to the zoo.
+Các nhiệm vụ sau được viết thành **bài luyện độc lập**, không yêu cầu tranh hay trang sách bên ngoài.
 
-→ Pablo đang đi đến sở thú.
+### 14.1. Exercise 4.1 — Where are they going?
 
-Hãy tự hoàn thành các câu còn lại dựa trên hình minh họa.
+Từ dữ kiện sau, hãy viết ba câu với **am/is/are going to + địa điểm**:
 
-### 9.2. Gợi ý làm bài 4.2 — Correct the mistakes
+| Người | Điểm đến |
+|---|---|
+| Pablo | the zoo |
+| Maya | the swimming pool |
+| Tom and Anna | the cinema |
 
-Bài tập yêu cầu tìm lỗi trong cách sử dụng go.
+**Câu mẫu:** *Pablo is going to the zoo.*
 
-Khi kiểm tra mỗi câu, hãy tự hỏi:
+### 14.2. Exercise 4.2 — Correct the mistakes
 
-- Câu đang nói về việc đi vào hay đi ra?
-- Người đó đang đi lên hay đi xuống?
-- Sau go có phải là một hoạt động dùng đuôi -ing không?
-- Cụm từ chỉ hướng đã phù hợp với ngữ cảnh chưa?
+Sửa lỗi trong các câu:
 
-### 9.3. Gợi ý làm bài 4.3 — Holiday activities
+1. She go to the park every day.
+2. They went to home late.
+3. Let's go to skiing this winter.
+4. The children are going to plays tennis.
+5. Did you went by bus?
 
-Viết những hoạt động bạn thường thực hiện trong kỳ nghỉ.
+### 14.3. Exercise 4.3 — Holiday activities
 
-Ví dụ:
+Viết **ba câu** nói về kỳ nghỉ; trong đó dùng ít nhất hai trạng từ tần suất:
 
-I usually go sightseeing on holiday.
+| Trạng từ | Nghĩa |
+|---|---|
+| always | luôn luôn |
+| usually | thường xuyên |
+| often | thường |
+| sometimes | thỉnh thoảng |
+| never | không bao giờ |
 
-→ Tôi thường đi tham quan khi đi nghỉ.
+**Ví dụ:** *I usually go sightseeing when I'm on holiday.*
 
-I sometimes go swimming on holiday.
+### 14.4. Exercise 4.4 — Alison's plans
 
-→ Đôi khi tôi đi bơi trong kỳ nghỉ.
+Dựa vào **bảng kế hoạch tại mục 10.4**, tự viết lại năm câu của Alison mà không nhìn cột câu hoàn chỉnh. Sau đó đặt **hai câu hỏi Yes/No** với *Is Alison going to...?*
 
-Có thể sử dụng các trạng từ tần suất:
+### 14.5. Exercise 4.5 — Transport routes
 
-| Trạng từ  | Nghĩa         |
-| --------- | ------------- |
-| always    | luôn luôn     |
-| usually   | thường xuyên  |
-| often     | thường        |
-| sometimes | thỉnh thoảng  |
-| never     | không bao giờ |
+Viết ba câu mô tả phương tiện hoặc tuyến đường từ nơi bạn sống. Có thể dùng các mẫu:
 
-### 9.4. Gợi ý làm bài 4.4 — Alison's plans
+- **Buses from my town go to the city centre.**
+- **This train goes to ...**
+- **I usually go to ... by ...**
 
-Quan sát lịch tuần của Alison và viết câu mô tả từng kế hoạch bằng be going to.
+### 14.6. Exercise 4.6 — Find *go* in context
 
-Những hoạt động được ghi trong lịch gồm:
+Tìm năm câu tiếng Anh có *go*, *goes*, *went*, *gone* hoặc *going*. Với mỗi câu, phân loại cách dùng thành **địa điểm**, **phương tiện**, **hướng**, **hoạt động**, **thói quen / quá khứ** hoặc **dự định**. Ghi lý do lựa chọn trong một câu ngắn.
 
-| Ngày      | Hoạt động                 |
-| --------- | ------------------------- |
-| Monday    | play tennis with Rose     |
-| Tuesday   | write to Juan             |
-| Wednesday | watch the World Cup on TV |
-| Thursday  | have a tennis lesson      |
-| Friday    | go to the cinema          |
+## 15. Giải thích kiến thức bằng lời của bạn
 
-Câu mẫu:
+Trước khi làm đề ôn tập, tự trả lời mà không nhìn phần lý thuyết:
 
-On Monday, Alison is going to play tennis with Rose.
+1. Vì sao **go home** đúng nhưng **go to home** không đúng trong nghĩa “về nhà”?
+2. Tại sao nói **She goes shopping** chứ không phải **She goes to shopping**?
+3. Khác biệt giữa **went** và **has gone** nằm ở đâu?
+4. Hai câu **I'm going to school** và **I'm going to study** có gì khác nhau?
+5. Hãy tự đặt một tình huống dùng **go out of** và một tình huống dùng **go back**.
 
-→ Thứ Hai, Alison dự định chơi quần vợt với Rose.
+Ghi ví dụ của riêng bạn; nếu chưa diễn đạt được lý do, hãy ôn lại đúng mục chứa kiến thức đó.
 
-Hãy áp dụng cấu trúc tương tự cho những ngày còn lại.
+## 16. Bộ đề trắc nghiệm ôn tập
 
-### 9.5. Gợi ý làm bài 4.5 và 4.6
-
-Với 4.5, hãy viết về các tuyến giao thông từ nơi mình sống:
-
-Buses from my town go to the city centre.
-
-→ Xe buýt từ thị trấn của tôi đi đến trung tâm thành phố.
-
-Với 4.6, hãy chọn một đoạn văn tiếng Anh ngắn và tìm những cụm từ chứa go. Sau đó phân loại theo cách dùng đã học: địa điểm, phương tiện, hướng di chuyển, hoạt động hoặc kế hoạch tương lai.
-
-## 10. Câu hỏi ôn tập trắc nghiệm
-
-Mỗi câu có một đáp án đúng nhất. Hãy tự trả lời trước khi xem phần giải thích.
+**Hướng dẫn:** Mỗi câu từ **1–18** chọn **một đáp án đúng nhất**. Các câu **19–26** là dạng **Đúng / Sai**, với **A = Đúng**, **B = Sai**. Hãy làm bài trước, sau đó mới xem dòng đáp án và giải thích.
 
 ### Câu 1
 
-Chọn câu diễn đạt đúng: "Cô ấy đi học mỗi ngày."
+Chọn câu diễn đạt đúng thói quen: “Cô ấy đi học mỗi ngày.”
 
-A. She go to school every day.
-
-B. She goes to school every day.
-
-C. She going to school every day.
-
+A. She go to school every day.  
+B. She goes to school every day.  
+C. She going to school every day.  
 D. She went to school every day.
 
-Đáp án: B
-
-Giải thích: Trong hiện tại đơn, chủ ngữ she đi với goes. Cụm every day diễn đạt thói quen thường xuyên.
+**Đáp án:** B. **Giải thích:** *She* là chủ ngữ ngôi ba số ít; với thói quen hiện tại, dùng *goes*. *Went* diễn đạt quá khứ.
 
 ### Câu 2
 
-Bạn muốn nói "Tôi về nhà sau giờ học". Cách diễn đạt nào đúng?
+Cách diễn đạt nào đúng khi muốn nói “Tôi về nhà sau giờ học” như một thói quen?
 
-A. I go home after school.
+A. I go to home after school.  
+B. I go at home after school.  
+C. I go into home after school.  
+D. I go home after school.
 
-B. I go to home after school.
-
-C. I go at home after school.
-
-D. I go into home after school.
-
-Đáp án: A
-
-Giải thích: Khi home diễn đạt hướng trở về nhà, không dùng to trước home.
+**Đáp án:** D. **Giải thích:** *Home* chỉ hướng “về nhà” không cần giới từ *to*.
 
 ### Câu 3
 
-Chọn câu diễn đạt đúng: "Chúng tôi thường đi bơi vào buổi sáng."
+Chọn câu đúng với nghĩa “Chúng tôi thường đi bơi vào buổi sáng.”
 
-A. We usually go to swimming in the morning.
+A. We usually go swimming in the morning.  
+B. We usually go to swimming in the morning.  
+C. We usually go swim in the morning.  
+D. We usually go to swim in the morning.
 
-B. We usually go swim in the morning.
-
-C. We usually go to swim in the morning.
-
-D. We usually go swimming in the morning.
-
-Đáp án: D
-
-Giải thích: Với hoạt động giải trí như bơi lội, sử dụng cấu trúc go + V-ing, vì vậy go swimming là cách diễn đạt phù hợp nhất.
+**Đáp án:** A. **Giải thích:** Hoạt động giải trí như bơi lội dùng *go + V-ing*; ở đây là *go swimming*.
 
 ### Câu 4
 
-Một người đang đi từ tầng trệt lên tầng hai bằng cầu thang. Cụm từ nào phù hợp nhất?
+Một người đi từ tầng trệt lên tầng hai bằng cầu thang. Cụm từ nào đúng nhất?
 
-A. go away
-
-B. go down the stairs
-
-C. go up the stairs
-
+A. go away  
+B. go down the stairs  
+C. go up the stairs  
 D. go out of the stairs
 
-Đáp án: C
-
-Giải thích: Go up the stairs nghĩa là đi lên cầu thang. Go down the stairs diễn đạt hướng ngược lại.
+**Đáp án:** C. **Giải thích:** *Up* là hướng lên cao; *down* là hướng xuống.
 
 ### Câu 5
 
-Câu "We are going to stay at home on Sunday" có nghĩa là gì?
+“We are going to stay at home on Sunday” có nghĩa gì?
 
-A. Chủ nhật chúng tôi dự định ở nhà.
+A. Chủ nhật chúng tôi đã ở nhà.  
+B. Chủ nhật chúng tôi định ở nhà.  
+C. Chúng tôi đang đi bộ về nhà.  
+D. Chủ nhật chúng tôi đi đến trường.
 
-B. Chủ nhật chúng tôi đã ở nhà.
+**Đáp án:** B. **Giải thích:** *Are going to + stay* diễn đạt dự định sẽ ở nhà.
 
-C. Chúng tôi đang đi bộ về nhà.
+### Câu 6
 
-D. Chúng tôi đi làm vào Chủ nhật.
+Điền dạng đúng: “They ______ to Paris last summer.”
 
-Đáp án: A
+A. go  
+B. goes  
+C. gone  
+D. went
 
-Giải thích: Cấu trúc be going to + động từ nguyên thể diễn đạt dự định hoặc kế hoạch tương lai. Ở đây, stay at home là hành động được dự định thực hiện.
+**Đáp án:** D. **Giải thích:** *Last summer* chỉ quá khứ; dạng quá khứ đơn của *go* là *went*.
 
-## 11. Tổng kết và kiểm tra hoàn thành
+### Câu 7
 
-### 11.1. Kiến thức cần ghi nhớ
+Chọn câu đúng ở thì hiện tại hoàn thành.
 
-Động từ go được sử dụng để diễn đạt sự di chuyển, hướng đi, hoạt động giải trí và kế hoạch tương lai.
+A. She has gone to work.  
+B. She has went to work.  
+C. She have goes to work.  
+D. She gone to work.
 
-| Nhóm kiến thức             | Cấu trúc            | Ví dụ               |
-| -------------------------- | ------------------- | ------------------- |
-| Di chuyển đến địa điểm     | go to + địa điểm    | go to school        |
-| Trở về nhà                 | go home             | I'm going home.     |
-| Di chuyển bằng phương tiện | go by + phương tiện | go by bus           |
-| Đi bộ                      | on foot / walk      | walk to work        |
-| Hướng di chuyển            | go + từ chỉ hướng   | go up, go down      |
-| Hoạt động giải trí         | go + V-ing          | go shopping         |
-| Kế hoạch tương lai         | be going to + V     | I'm going to study. |
+**Đáp án:** A. **Giải thích:** Sau *has* dùng quá khứ phân từ *gone*; *went* là dạng quá khứ đơn.
 
-Ba dạng động từ bất quy tắc:
+### Câu 8
 
-go – went – gone
+Câu nào diễn đạt “Tôi đi làm bằng xe buýt” đúng nhất?
 
-Điểm quan trọng nhất là ghi nhớ cả cấu trúc và ngữ cảnh sử dụng, không chỉ học nghĩa đơn lẻ của từ go.
+A. I go to work by a bus.  
+B. I go to work in foot.  
+C. I go to work by bus.  
+D. I go to work on bus.
 
-### 11.2. Phương pháp ghi nhớ hiệu quả
+**Đáp án:** C. **Giải thích:** Khi nói chung về phương tiện, dùng *by bus* mà không thêm *a/the*.
 
-Hãy sử dụng ba câu hỏi để luyện tập:
+### Câu 9
 
-Where do you go? — Bạn đi đâu?
+Chọn cách diễn đạt thông dụng để nói “Tôi đi bộ đến trường.”
 
-> I go to school every morning.
+A. I go to school by foot.  
+B. I go to school at foot.  
+C. I go to school with foot.  
+D. I go to school on foot.
 
-How do you go there? — Bạn đến đó bằng cách nào?
+**Đáp án:** D. **Giải thích:** Dùng *on foot* hoặc *walk to school*.
 
-> I go there by bike.
+### Câu 10
 
-What are you going to do? — Bạn dự định làm gì?
+Một người bước từ ngoài đường vào bên trong cửa hàng. Chọn câu phù hợp nhất.
 
-> I'm going to study English tonight.
+A. She went away the shop.  
+B. She went into the shop.  
+C. She went out of the shop.  
+D. She went down the shop.
 
-Sau khi trả lời thành thạo, hãy thay đổi địa điểm, phương tiện và hoạt động để tạo thêm câu mới.
+**Đáp án:** B. **Giải thích:** *Into* chỉ chuyển động từ bên ngoài vào bên trong một nơi.
 
-### 11.3. Checklist hoàn thành bài học
+### Câu 11
 
-- Tôi ghi nhớ ba dạng go – went – gone.
-- Tôi biết khi nào sử dụng go và goes.
-- Tôi phân biệt được go to school và go home.
-- Tôi sử dụng được by bus, by bike và on foot.
-- Tôi phân biệt được go in, go out, go up, go down, go away và go back.
-- Tôi ghi nhớ ít nhất sáu hoạt động với go + V-ing.
-- Tôi viết được câu khẳng định, phủ định và nghi vấn với be going to.
-- Tôi hoàn thành các bài luyện tập A–F.
-- Tôi hoàn thành Exercises 4.1–4.6.
-- Tôi trả lời đúng ít nhất 4/5 câu hỏi trắc nghiệm.
-- Tôi tự viết được ít nhất năm câu về hoạt động và kế hoạch cá nhân.
-- Tôi đã ghi lại những cụm từ dễ nhầm để ôn tập sau 1–3 ngày.
+Bạn muốn nói “Chúng tôi quay lại khách sạn”. Chọn câu đúng.
 
-[← Unit 03: Have / had / had](https://03-have-had-had.md?utm_source=chatgpt.com) · [Unit 05: Do / did / done →](https://05-do-did-done.md?utm_source=chatgpt.com)
+A. We went back to the hotel.  
+B. We went away the hotel.  
+C. We went out the hotel.  
+D. We went down to the hotel back.
 
-↑ Trở về mục lục khóa học
+**Đáp án:** A. **Giải thích:** *Go/went back to + địa điểm* có nghĩa quay lại nơi đó.
+
+### Câu 12
+
+Chọn câu hỏi đúng ở quá khứ đơn.
+
+A. Did they went to the park?  
+B. Do they went to the park?  
+C. Did they go to the park?  
+D. Does they go to the park?
+
+**Đáp án:** C. **Giải thích:** Sau trợ động từ *did*, động từ chính là *go*, không phải *went*.
+
+### Câu 13
+
+Với câu “I'm going to study tonight”, điều gì cho thấy đây là dự định?
+
+A. Từ *tonight* luôn biến mọi câu thành quá khứ.  
+B. Từ *study* là một tên địa điểm.  
+C. Câu không có động từ chính.  
+D. Sau *going to* là động từ nguyên thể *study*.
+
+**Đáp án:** D. **Giải thích:** *Am going to + study* là cấu trúc chỉ kế hoạch; *study* là hành động được dự định thực hiện.
+
+### Câu 14
+
+Chọn câu phủ định đúng của “She is going to travel next week.”
+
+A. She not going to travel next week.  
+B. She isn't going to travel next week.  
+C. She doesn't going to travel next week.  
+D. She isn't going travel next week.
+
+**Đáp án:** B. **Giải thích:** Phủ định đặt *not* sau *is*: *is not / isn't going to + V*.
+
+### Câu 15
+
+Câu “I go to the swimming pool” khác “I go swimming” ở điểm nào?
+
+A. Câu thứ nhất nhấn mạnh địa điểm; câu thứ hai nhấn mạnh hoạt động.  
+B. Hai câu luôn nói về hai hoạt động hoàn toàn khác nhau.  
+C. Câu thứ hai chỉ có thể dùng trong quá khứ.  
+D. Câu thứ nhất sai vì có *to*.
+
+**Đáp án:** A. **Giải thích:** *To the swimming pool* là nơi đến; *swimming* là hoạt động bơi.
+
+### Câu 16
+
+Điền từ phù hợp: “Does this bus ______ to the city centre?”
+
+A. goes  
+B. went  
+C. go  
+D. gone
+
+**Đáp án:** C. **Giải thích:** Sau *does* phải dùng động từ nguyên thể *go*.
+
+### Câu 17
+
+Chọn câu đúng về kế hoạch ngày mai.
+
+A. They are going go shopping tomorrow.  
+B. They going to shopping tomorrow.  
+C. They are going to goes shopping tomorrow.  
+D. They are going to go shopping tomorrow.
+
+**Đáp án:** D. **Giải thích:** Dự định dùng *are going to + go*; hoạt động đi mua sắm là *go shopping*. Hai lần *go/going* có vai trò khác nhau.
+
+### Câu 18
+
+Trong câu “She went out of the room”, *out of* diễn đạt điều gì?
+
+A. Đi vào căn phòng.  
+B. Đi ra khỏi căn phòng.  
+C. Đi lên một tầng.  
+D. Quay lại căn phòng.
+
+**Đáp án:** B. **Giải thích:** *Go out of + nơi chốn* diễn đạt hành động rời khỏi phía bên trong nơi đó.
+
+### Câu 19
+
+“Trong câu khẳng định hiện tại đơn, **he/she/it** đi với **goes**.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Đây là quy tắc chia *go* ở ngôi ba số ít trong hiện tại đơn.
+
+### Câu 20
+
+“Vì *went* là quá khứ của *go*, câu **Did she went home?** là đúng.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** *Did* đã thể hiện quá khứ; động từ chính phải là *go*: *Did she go home?*
+
+### Câu 21
+
+“Trong nghĩa ‘về nhà’, **go home** là cách diễn đạt chuẩn hơn **go to home**.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** *Home* mang nghĩa hướng về nhà và không cần *to* ở đây.
+
+### Câu 22
+
+“Cụm **go by bus** thông thường phải có mạo từ *a* trước *bus*.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Khi nói về phương tiện nói chung, dùng *by bus* chứ không phải *by a bus*.
+
+### Câu 23
+
+“Câu **We went skiing last winter** sử dụng đúng cấu trúc *go + V-ing*.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Động từ *go* chuyển sang quá khứ *went*, còn hoạt động vẫn là *skiing*.
+
+### Câu 24
+
+“**Go into the room** và **go out of the room** diễn đạt cùng một hướng di chuyển.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** *Into* là đi vào; *out of* là đi ra khỏi.
+
+### Câu 25
+
+“Trong câu **I'm going to visit my aunt**, động từ *visit* được chia thành *visiting* sau *to*.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Sau *be going to* diễn đạt dự định là động từ nguyên thể *visit*.
+
+### Câu 26
+
+“**Where does this road go?** là câu đúng dù chủ ngữ *this road* không phải là người.”
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** *Go* cũng dùng để hỏi đường hoặc tuyến di chuyển của đường sá, tàu và xe.
+
+## 17. Luyện thêm: Đọc ngữ cảnh và chọn cấu trúc
+
+Đọc đoạn hội thoại:
+
+> **Linh:** How do you usually go to work?  
+> **Ben:** I go by train. But yesterday I went by bus.  
+> **Linh:** Do you go shopping after work?  
+> **Ben:** Sometimes. Today I'm going home early because I'm going to study for a test tonight.
+
+Hãy xác định trong đoạn hội thoại:
+
+1. Một ví dụ với **go by + phương tiện**.
+2. Một ví dụ dùng **went** trong quá khứ.
+3. Một ví dụ với **go + V-ing**.
+4. Một ví dụ với **going home**.
+5. Một ví dụ với **be going to + V**.
+
+<details>
+<summary>Xem gợi ý đáp án</summary>
+
+1. *I go by train.*
+2. *Yesterday I went by bus.*
+3. *Do you go shopping after work?*
+4. *I'm going home early.*
+5. *I'm going to study for a test tonight.*
+
+</details>
+
+## 18. Tóm tắt kiến thức và kế hoạch ôn tập
+
+### 18.1. Bảng ghi nhớ nhanh
+
+| Mục đích | Cấu trúc | Ví dụ |
+|---|---|---|
+| Di chuyển đến nơi | **go to + địa điểm** | go to school |
+| Về nhà | **go home** | I'm going home. |
+| Phương tiện | **go by + phương tiện** | go by train |
+| Đi bộ | **on foot / walk** | walk to school |
+| Hướng di chuyển | **go + từ chỉ hướng** | go up, go down |
+| Hoạt động | **go + V-ing** | go swimming |
+| Dự định | **be going to + V** | I'm going to study. |
+| Quá khứ đơn | **went** | She went to Paris. |
+| Quá khứ phân từ | **gone** | She has gone home. |
+
+**Ba dạng quan trọng nhất:** **go – went – gone**.
+
+### 18.2. Ôn tập chủ động
+
+Để nhớ lâu hơn, hãy tự trả lời ba câu sau và **thay đổi nội dung mỗi lần**:
+
+- **Where do you go?** — *I go to work every morning.*
+- **How do you go there?** — *I go there by bike.*
+- **What are you going to do?** — *I'm going to study English tonight.*
+
+Sau khi học, tự kiểm tra lại sau một khoảng nghỉ; ưu tiên **tự nhớ câu trả lời** thay vì chỉ đọc lặp lại đáp án.
+
+### 18.3. Checklist hoàn thành
+
+- [ ] Tôi phân biệt được *go / goes / went / gone*.
+- [ ] Tôi biết cách đặt câu hỏi với *does / did + go*.
+- [ ] Tôi phân biệt được *go to school* với *go home*.
+- [ ] Tôi dùng đúng *by bus*, *by bike* và *on foot*.
+- [ ] Tôi nhận ra các hướng *in*, *out*, *up*, *down*, *away*, *back*.
+- [ ] Tôi đặt được ít nhất sáu câu với *go + V-ing*.
+- [ ] Tôi đặt được câu khẳng định, phủ định và nghi vấn với *be going to*.
+- [ ] Tôi hoàn thành bài A–F và thực hành mở rộng 4.1–4.6.
+- [ ] Tôi trả lời đúng ít nhất **21/26** câu trong bộ đề ôn tập.
+- [ ] Tôi tự viết được ít nhất năm câu về thói quen, chuyến đi và dự định của mình.
+
+## 19. Tài liệu tham khảo và nguồn ảnh
+
+### 19.1. Ngữ pháp
+
+1. [Cambridge Dictionary — Go: Grammar](https://dictionary.cambridge.org/grammar/british-grammar/go) — nghĩa cơ bản và mẫu *go + -ing*.
+2. [Cambridge Dictionary — Word patterns: go](https://dictionary.cambridge.org/grammar/british-grammar/word-patterns-go) — cách dùng *go* với điểm đến.
+3. [Cambridge Dictionary — GO (dictionary entry)](https://dictionary.cambridge.org/dictionary/english/go) — *goes*, *went*, *gone*, các ví dụ từ điển.
+4. [British Council LearnEnglish — Talking about the future](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/talking-about-future) — cấu trúc *be going to* cho dự định và dự đoán có căn cứ.
+5. [British Council LearnEnglish — Future forms](https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/future-forms-will-be-going-present-continuous) — phân biệt các cách nói về tương lai.
+
+### 19.2. Ảnh minh họa
+
+1. [City Bus stopped at Station — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:City_Bus_stopped_at_Station.JPG) — minh họa *go by bus*; ảnh CC0.
+2. [Walking Down Stairs (Unsplash) — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Walking_Down_Stairs_(Unsplash).jpg) — ảnh Adam Birkett, minh họa *go down*; ảnh CC0.
+3. [An swimming pool — Wikimedia Commons](https://commons.wikimedia.org/wiki/File:An_swimming_pool.jpg) — ảnh Knites, minh họa *go to the swimming pool / go swimming*; ảnh CC0.
+
+*Ghi chú kỹ thuật:* Các ảnh được nhúng bằng **URL ảnh công khai**; sơ đồ và đồ thị là **mã Mermaid nằm trong chính file Markdown**. Toàn bộ phần lý thuyết, bài tập, trắc nghiệm và đáp án được lưu trong **một file `.md`**.

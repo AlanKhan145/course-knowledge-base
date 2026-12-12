@@ -1,571 +1,1019 @@
-﻿# Unit 08 — Take/took/taken: Thời gian, phương tiện và mang theo
+---
+id: evu-elementary-unit-08
+title: "Unit 08 — Take / took / taken"
+description: "Sử dụng take để nói về thời gian, học tập, phương tiện, đồ vật mang theo và chụp ảnh."
+order: 8
+difficulty: beginner
+language: vi
+tags: [english, vocabulary, elementary, irregular-verbs, collocations]
+objectives:
+  - Phân biệt take, takes, took và taken.
+  - Đặt câu hỏi và trả lời về thời gian cần thiết.
+  - Sử dụng take theo ngữ cảnh giao thông, học tập và du lịch.
+assessment: true
+---
+
+# Unit 08 — Take / took / taken
+
+**English Vocabulary in Use — Elementary · A1–A2 · Unit 08 · Trang 20–21**
+
+> [!SUMMARY] Trọng tâm khóa học
+> Take không chỉ có nghĩa là lấy hoặc cầm. Học theo cụm từ giúp bạn sử dụng động từ này tự nhiên khi nói về thời gian, phương tiện giao thông, khóa học, kỳ thi, đồ vật mang theo và chụp ảnh.
+
+**Kiến thức chuẩn bị:** đại từ nhân xưng, hiện tại đơn và quá khứ đơn. Bài có nhắc đến hiện tại hoàn thành ở mức nhận diện dạng động từ.
+
+**Mục tiêu toàn khóa**
+
+- [ ] Phát âm và phân biệt ba dạng take – took – taken.
+- [ ] Nói một hoạt động cần bao nhiêu thời gian và hỏi với How long.
+- [ ] Sử dụng đúng take với phương tiện, khóa học và kỳ thi.
+- [ ] Phân biệt mang máy ảnh và chụp ảnh.
+- [ ] Tự tạo hội thoại ngắn, hoàn thành bài thực hành và hai đề kiểm tra.
+
+## 1. Module 01 — Nền tảng và lộ trình học tập
+
+| Module | Bài học | Kết quả cần đạt |
+|---|---|---|
+| 01 — Nền tảng | [1.1](#11-bài-01--ba-dạng-động-từ), [1.2](#12-bài-02--học-take-theo-cụm) | Chia động từ, nhận diện ngữ cảnh |
+| 02 — Thời gian | [2.1](#21-bài-03--diễn-đạt-thời-gian), [2.2](#22-bài-04--hỏi-mất-bao-lâu) | Hỏi và trả lời về thời gian |
+| 03 — Hoạt động thường ngày | [3.1](#31-bài-05--khóa-học-và-kỳ-thi), [3.2](#32-bài-06--phương-tiện-giao-thông) | Nói về học tập và đi lại |
+| 04 — Đồ vật và ứng dụng | [4.1](#41-bài-07--mang-đồ-theo), [4.2](#42-bài-08--chụp-ảnh-và-hội-thoại) | Nói về đồ vật, chụp ảnh, hội thoại |
+
+> [!NOTE]
+> Các số module và bài trong bảng là số nội bộ của Unit 08, không phải số module của sách. Tất cả nằm trong một file Markdown. Dùng mục lục của trình đọc để chuyển bài nếu liên kết heading không được hỗ trợ.
+
+### 1.1. Bài 01 — Ba dạng động từ
+
+> [!SUMMARY]
+> Take là động từ bất quy tắc: take – took – taken. Dạng takes xuất hiện ở hiện tại đơn với he, she, it.
 
-Module 02: Động từ trong đời sống · Trình độ A1–A2 · English Vocabulary in Use — Elementary · Trang 20–21
+**Mục tiêu:** chọn đúng dạng động từ theo chủ ngữ và thời điểm.
 
-[English vocabulary in use (elementary) | PDF](https://images.openai.com/static-rsc-4/gjZ0BTZmuhlKMfiB8BlvtgXoWoFOhrJViR7nPP3beaN7NNxlWqPQBGqyKx4nWJ31EY_98tIV7jhaKtfk7u2bqgz-1tv0HbicuSTBTI7vLL90hQ1wWCX_HI3TIgj_8lw6MFpyfdUGHNaRTPdR14OFOGRq6xVy4e07yJ1YZ1-u5Gg?purpose=inline)
+**Thử đoán:** Trong hai câu có every day và yesterday, câu nào cần took?
 
-> Trọng tâm bài học: Động từ take không chỉ có nghĩa là “lấy” hoặc “cầm”. Tùy ngữ cảnh, take còn diễn tả thời gian cần thiết, việc tham gia khóa học hoặc kỳ thi, sử dụng phương tiện giao thông và mang đồ vật theo người.
+| Dạng | IPA (Anh-Anh) | Khi dùng | Ví dụ |
+|---|---|---|---|
+| take | /teɪk/ | Nguyên thể, hiện tại với I/you/we/they | I take the bus. |
+| takes | /teɪks/ | Hiện tại với he/she/it | She takes the bus. |
+| took | /tʊk/ | Quá khứ đơn | I took the bus yesterday. |
+| taken | /ˈteɪ.kən/ | Sau have/has/had trong thì hoàn thành | I have taken the bus before. |
 
-## 1. Tóm tắt và mục tiêu học tập
+[Nghe phát âm take, took, taken — Cambridge Dictionary](https://dictionary.cambridge.org/dictionary/english/take)
 
-Hãy xét bốn câu sau:
+```mermaid
+flowchart TD
+    A["Chọn dạng của take"] --> B{"Sau have / has / had<br/>trong thì hoàn thành?"}
+    B -- Có --> V3["taken"]
+    B -- Không --> C{"Có trợ động từ<br/>do / does / did hoặc modal?"}
+    C -- Có --> V1["take"]
+    C -- Không --> D{"Quá khứ đơn khẳng định?"}
+    D -- Có --> V2["took"]
+    D -- Không --> E{"Hiện tại đơn khẳng định<br/>với he / she / it?"}
+    E -- Có --> VS["takes"]
+    E -- Không --> VF["take với I / you / we / they<br/>hoặc trong câu mệnh lệnh"]
+    classDef question fill:#E0F2FE,stroke:#0369A1,color:#0C4A6E;
+    classDef answer fill:#DCFCE7,stroke:#15803D,color:#14532D;
+    class A,B,C,D,E question;
+    class V1,V2,V3,VS,VF answer;
+```
 
-- It takes me 30 minutes to get to school. — Tôi mất 30 phút để đến trường.
-- I take the bus to work. — Tôi đi xe buýt đến chỗ làm.
-- I want to take an English course. — Tôi muốn tham gia một khóa học tiếng Anh.
-- Take an umbrella with you. — Hãy mang theo ô.
+Sơ đồ áp dụng cho các cấu trúc đang học, không bao quát mọi dạng như taking hay câu bị động. Khi trợ động từ does hoặc did đã biểu thị ngôi hoặc thời, động từ chính dùng take.
 
-Cả bốn câu đều sử dụng take, nhưng mang những ý nghĩa khác nhau. Vì vậy, thay vì học một nghĩa cố định, người học nên ghi nhớ take theo cụm từ (collocations) và tình huống sử dụng.
+**Ví dụ đối chiếu**
+
+- I take the train every day. — Tôi đi tàu mỗi ngày.
+- He takes the train every day. — Anh ấy đi tàu mỗi ngày.
+- I took the train yesterday. — Hôm qua tôi đã đi tàu.
+- I have taken the train many times. — Tôi đã đi tàu nhiều lần.
 
-Sau bài học, bạn có thể:
+> [!WARNING]
+> Không dùng `taked` làm quá khứ của take. Không dùng `I have took` hoặc `He take the bus` trong các cấu trúc trên.
+
+**Thực hành:** điền dạng thích hợp: (1) He ___ the bus every day. (2) We ___ a taxi yesterday. (3) She has ___ an exam.
+
+<details>
+<summary>Xem lời giải</summary>
+
+1. takes — he, hiện tại đơn. 2. took — yesterday. 3. taken — sau has trong thì hiện tại hoàn thành.
+
+</details>
+
+### 1.2. Bài 02 — Học take theo cụm
+
+> [!SUMMARY]
+> Collocation là cách các từ thường kết hợp với nhau. Hãy ghi nhớ cả cụm thay vì dịch take thành một nghĩa duy nhất.
 
-- Phân biệt và sử dụng ba dạng take – took – taken.
-- Diễn đạt thời gian cần để thực hiện một hoạt động.
-- Sử dụng take với phương tiện giao thông, khóa học và kỳ thi.
-- Nói về những đồ vật cần mang theo.
-- Đặt câu hỏi với How long does it take...?
-- Hoàn thành Exercises 8.1–8.5 và tự viết câu thực tế.
+**Mục tiêu:** phân loại cụm take theo tình huống.
 
-## 2. Kiến thức cốt lõi
+```mermaid
+flowchart TD
+    T["TAKE<br/>Ý nghĩa phụ thuộc vào cụm"]
+    T --> A["Thời gian"] --> A1["It takes 20 minutes<br/>Mất 20 phút"]
+    T --> B["Học tập"] --> B1["take an exam<br/>Dự thi"]
+    T --> C["Di chuyển"] --> C1["take the bus<br/>Đi xe buýt"]
+    T --> D["Mang theo"] --> D1["take an umbrella<br/>Mang ô"]
+    T --> E["Chụp ảnh"] --> E1["take a photo<br/>Chụp ảnh"]
+    classDef root fill:#1E3A8A,stroke:#1E40AF,color:#FFFFFF;
+    classDef topic fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A;
+    classDef example fill:#F0FDFA,stroke:#0D9488,color:#134E4A;
+    class T root;
+    class A,B,C,D,E topic;
+    class A1,B1,C1,D1,E1 example;
+```
 
-### 2.1. Ba dạng của động từ Take
+Bốn nhóm chính là thời gian, học tập, phương tiện và mang theo. Take a photo được tách thành một nhánh phụ để tránh nhầm với take a camera.
 
-| Dạng                 | Động từ         | Ví dụ                        |
-| -------------------- | --------------- | ---------------------------- |
-| Nguyên thể (V1)      | take /teɪk/     | I take the bus.              |
-| Quá khứ (V2)         | took /tʊk/      | I took the bus yesterday.    |
-| Quá khứ phân từ (V3) | taken /ˈteɪkən/ | I have taken the bus before. |
+| Câu | Nghĩa của take trong câu |
+|---|---|
+| It takes me 30 minutes to get to school. | Mất thời gian |
+| I want to take an English course. | Tham gia khóa học |
+| I take the bus to work. | Đi bằng phương tiện |
+| Take an umbrella with you. | Mang theo |
+| Can I take a photo here? | Chụp ảnh |
 
-Giải thích:
+**Thực hành truy hồi:** che cột tiếng Anh, tự nói năm cụm tương ứng với năm nhóm trên. Sau đó tự viết một câu cho hai nhóm bất kỳ.
 
-- Take: Dùng ở dạng nguyên thể hoặc hiện tại đơn với I/you/we/they.
-- Takes: Dùng ở hiện tại đơn với he/she/it.
-- Took: Diễn tả hành động đã xảy ra trong quá khứ.
-- Taken: Thường dùng sau have/has/had trong các thì hoàn thành.
+## 2. Module 02 — Take với thời gian
 
-Ví dụ:
+### 2.1. Bài 03 — Diễn đạt thời gian
 
-I take the train every day.
+> [!SUMMARY]
+> It takes dùng để nói một việc cần bao nhiêu thời gian. It took diễn đạt thời gian đã cần trong quá khứ.
 
-→ Tôi đi tàu mỗi ngày.
+![Đồng hồ bấm giờ](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/23F1.svg "Stopwatch — thời gian thực hiện hoạt động")
 
-I took the train yesterday.
+**Mục tiêu:** viết câu đúng với it takes và it took.
 
-→ Hôm qua tôi đã đi tàu.
+**Cấu trúc hiện tại:** `It takes + (người) + thời gian + to + V`.
 
-I have taken the train many times.
+**Cấu trúc quá khứ:** `It took + (người) + thời gian + to + V`.
 
-→ Tôi đã đi tàu nhiều lần.
+Người thực hiện có thể bỏ đi nếu ngữ cảnh không cần chỉ rõ ai.
 
-Điểm cần nhớ: take là động từ bất quy tắc. Không viết taked trong thì quá khứ.
+| Thành phần | Ví dụ | Vai trò |
+|---|---|---|
+| It | It | Chủ ngữ giả |
+| takes / took | takes | Diễn đạt thời gian cần thiết |
+| người | me, him, her, us, them, Alan | Người thực hiện |
+| thời gian | 20 minutes, two hours | Khoảng thời gian |
+| to + động từ | to get to work | Việc được thực hiện |
 
-### 2.2. Bốn nhóm nghĩa chính của Take
+```mermaid
+flowchart LR
+    A["It"] --> B["takes / took"] --> C["me"] --> D["20 minutes"] --> E["to get to work"]
+    classDef grammar fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E;
+    classDef duration fill:#FEF3C7,stroke:#D97706,color:#78350F;
+    class A,B,C,E grammar;
+    class D duration;
+```
 
-# TAKE / TOOK / TAKEN
+Đọc từ trái sang phải: chủ ngữ giả → động từ → người → thời gian → hoạt động. Dùng me, không dùng I, tại vị trí người thực hiện trong cấu trúc này.
 
-Xác định ý định diễn đạt để chọn cụm từ
+**Ví dụ có lời giải**
 
-NHÓM A
+1. Alan mất 20 phút để đến chỗ làm. Chọn It takes vì nói về thời gian thường lệ; người là Alan, thời gian 20 minutes, hoạt động to get to work. Kết quả: **It takes Alan 20 minutes to get to work.**
+2. Hôm qua tôi mất hai tiếng để làm bài tập. Yesterday chỉ quá khứ; chọn took, người là me. Kết quả: **It took me two hours to do my homework yesterday.**
 
-Thời gian
+```mermaid
+flowchart LR
+    H["Nhà Alan"] -->|20 phút| W["Văn phòng"]
+    M["Nhà Miriam"] -->|45 phút| N["Văn phòng"]
+    classDef place fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A;
+    class H,W,M,N place;
+```
 
-It takes 20 minutes
+**Đọc biểu đồ:** hai ví dụ cho thời gian đi làm của Alan và Miriam; không phải thống kê giao thông.
 
-Mất bao lâu?
+```mermaid
+xychart-beta
+    title "Thời gian đi làm trong hai ví dụ"
+    x-axis ["Alan", "Miriam"]
+    y-axis "Phút" 0 --> 50
+    bar [20, 45]
+```
 
-NHÓM B
+| Alan | Miriam | Chênh lệch |
+|---:|---:|---:|
+| 20 phút | 45 phút | 25 phút |
 
-Học tập, thi cử
+- It takes Alan 20 minutes to get to work.
+- It takes Miriam 45 minutes to get to work.
 
-take an exam
+Bảng giúp đọc được số liệu ngay cả khi trình Markdown không hỗ trợ `xychart-beta`.
 
-Tham gia việc gì?
+> [!TIP]
+> Một giờ là one hour, hai giờ là two hours. Dùng 20 minutes với số nhiều, nhưng one minute với số ít.
 
-NHÓM C
+**Thực hành:** Viết bằng tiếng Anh: (1) Tôi mất 30 phút để đến trường mỗi ngày. (2) Hôm qua cô ấy mất một tiếng để hoàn thành bài tập.
 
-Phương tiện
+<details>
+<summary>Xem lời giải</summary>
 
-take the bus
+1. It takes me 30 minutes to get to school every day.
+2. It took her one hour to finish her homework yesterday.
 
-Di chuyển bằng gì?
+</details>
 
-NHÓM D
+### 2.2. Bài 04 — Hỏi mất bao lâu
 
-Mang theo
+> [!SUMMARY]
+> How long does it take...? hỏi thời gian cần thiết hiện tại; How long did it take...? hỏi về quá khứ.
 
-take an umbrella
+**Mục tiêu:** đặt câu hỏi và trả lời với does/did.
 
-Mang vật gì?
+| Tình huống | Công thức |
+|---|---|
+| Hiện tại | How long does it take + (người) + to V? |
+| Quá khứ | How long did it take + (người) + to V? |
 
-## 3. Take với thời gian — Mất bao lâu?
+```mermaid
+flowchart TD
+    A["Muốn hỏi mất bao lâu"] --> B{"Thời điểm?"}
+    B -- Hiện tại --> C["How long does it take ...?"]
+    B -- Quá khứ --> D["How long did it take ...?"]
+    C --> E["It takes ..."]
+    D --> F["It took ..."]
+    classDef q fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E;
+    classDef a fill:#DCFCE7,stroke:#16A34A,color:#14532D;
+    class A,B,C,D q;
+    class E,F a;
+```
 
-### 3.1. Cấu trúc It takes + time
+Câu hỏi dùng take nguyên thể ở cả hai nhánh vì does/did đã đảm nhận chức năng ngữ pháp. Câu trả lời khẳng định trở về takes hoặc took.
 
-Khi muốn nói một người mất bao nhiêu thời gian để làm việc gì, sử dụng cấu trúc:
+**Hội thoại 1**
 
-Công thức hiện tại đơn
+- A: How long does it take to get to the station? — Mất bao lâu để đến nhà ga?
+- B: It takes 15 minutes by taxi. — Mất 15 phút nếu đi taxi.
 
-It takes + người + khoảng thời gian + to + V
+**Hội thoại 2**
 
-Công thức quá khứ đơn
+- A: How long did it take you to finish your homework? — Bạn đã mất bao lâu để làm xong bài tập?
+- B: It took me one hour. — Tôi mất một tiếng.
 
-It took + người + khoảng thời gian + to + V
+| Sai | Đúng | Lý do |
+|---|---|---|
+| How long does it takes? | How long does it take? | Sau does dùng take |
+| How long did it took? | How long did it take? | Sau did dùng take |
+| It takes I 20 minutes. | It takes me 20 minutes. | Cần đại từ tân ngữ |
+| It takes me 20 minutes go there. | It takes me 20 minutes to go there. | Cần to + V |
 
-Các thành phần trong câu:
+**Thực hành:** đặt câu hỏi phù hợp với (1) It takes me 10 minutes to walk to school. (2) It took me two hours to finish the test yesterday.
 
-| Thành phần             | Chức năng                   |
-| ---------------------- | --------------------------- |
-| It                     | Chủ ngữ giả                 |
-| takes/took             | Diễn tả thời gian cần thiết |
-| me/him/her/us/them     | Người thực hiện             |
-| 20 minutes / two hours | Khoảng thời gian            |
-| to + V                 | Hoạt động được thực hiện    |
+<details>
+<summary>Xem lời giải</summary>
 
-Ví dụ 1:
+1. How long does it take you to walk to school?
+2. How long did it take you to finish the test yesterday?
 
-It takes Alan 20 minutes to get to work.
+</details>
 
-→ Alan mất 20 phút để đến chỗ làm.
+## 3. Module 03 — Học tập và phương tiện giao thông
 
-Nhà Alan
+### 3.1. Bài 05 — Khóa học và kỳ thi
 
-20 phút
+> [!SUMMARY]
+> Take a course nghĩa là theo học một khóa; take an exam nghĩa là dự thi, không cho biết kết quả thi.
 
-Văn phòng
+**Mục tiêu:** phân biệt khóa học, buổi học, kỳ thi và kết quả thi.
 
-Ví dụ 2:
+| ![Sách mở](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4D6.svg "Khóa học") | ![Giấy ghi chú và bút](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4DD.svg "Bài thi") |
+|---|---|
+| **take a course** — tham gia khóa học | **take an exam** — dự thi |
 
-It takes Miriam 45 minutes to get to work.
-
-→ Miriam mất 45 phút để đến chỗ làm.
-
-Ví dụ 3:
-
-It took me two hours to do my homework yesterday.
-
-→ Hôm qua tôi mất hai tiếng để làm bài tập về nhà.
-
-Ở ví dụ 3, động từ chuyển thành took vì sự việc xảy ra trong quá khứ.
-
-### 3.2. Cách hỏi mất bao lâu
-
-Để hỏi thời gian cần thiết, sử dụng:
-
-How long does it take + to V...?
-
-Ví dụ:
-
-How long does it take to get to the station?
-
-→ Mất bao lâu để đến nhà ga?
-
-It takes 15 minutes by taxi.
-
-→ Mất 15 phút nếu đi taxi.
-
-Khi hỏi về một hành động đã xảy ra trong quá khứ:
-
-How long did it take you to finish your homework?
-
-→ Bạn đã mất bao lâu để hoàn thành bài tập?
-
-It took me one hour.
-
-→ Tôi đã mất một tiếng.
-
-Lưu ý: Sau does/did, động từ trở về nguyên thể take, không dùng takes hoặc took.
-
-## 4. Take trong học tập, phương tiện và đồ vật
-
-### 4.1. Take với khóa học và kỳ thi
-
-Take thường đi cùng danh từ chỉ khóa học, buổi học hoặc kỳ thi.
-
-| Cụm từ                     | Nghĩa                      |
-| -------------------------- | -------------------------- |
-| take a course              | Tham gia một khóa học      |
-| take an English course     | Theo học khóa tiếng Anh    |
-| take lessons               | Tham gia các buổi học      |
+| Cụm từ | Nghĩa |
+|---|---|
+| take a course | Theo học một khóa học |
+| take an English course | Theo học khóa tiếng Anh |
+| take lessons | Tham gia các buổi học |
 | take some Japanese lessons | Học một số buổi tiếng Nhật |
-| take an exam               | Dự thi                     |
-| take a driving test        | Thi sát hạch lái xe        |
+| take an exam | Dự thi |
+| take a driving test | Thi sát hạch lái xe |
+| pass an exam | Thi đỗ |
+| fail an exam | Thi trượt |
 
-Ví dụ:
+```mermaid
+flowchart LR
+    A["take an exam<br/>Dự thi"] --> B{"Kết quả thi"}
+    B --> C["pass an exam<br/>Thi đỗ"]
+    B --> D["fail an exam<br/>Thi trượt"]
+    classDef start fill:#DBEAFE,stroke:#2563EB,color:#1E3A8A;
+    classDef good fill:#DCFCE7,stroke:#16A34A,color:#14532D;
+    classDef bad fill:#FEE2E2,stroke:#DC2626,color:#7F1D1D;
+    class A,B start;
+    class C good;
+    class D bad;
+```
 
-Are you taking an English course?
+Dự thi là hành động, đỗ hay trượt là kết quả. Khi chưa biết điểm, dùng take an exam vẫn đúng.
 
-→ Bạn đang theo học khóa tiếng Anh à?
+**Ví dụ**
 
-Yes, I am.
+- Are you taking an English course? — Bạn đang theo học khóa tiếng Anh à?
+- Yes, I am. — Đúng vậy.
+- I want to take some Japanese lessons. — Tôi muốn học một số buổi tiếng Nhật.
+- You have to take an exam at the end of the course. — Bạn phải dự thi vào cuối khóa.
+- I took the exam yesterday, but I don't know the result. — Hôm qua tôi đã thi, nhưng chưa biết kết quả.
 
-→ Đúng vậy.
+> [!TIP]
+> Học cả mạo từ trong cụm: a course, an English course, an exam, a driving test. An đứng trước âm nguyên âm, a trước âm phụ âm.
 
-I want to take some Japanese lessons.
+**Thực hành:** dịch (1) Tôi muốn tham gia một khóa tiếng Anh. (2) Hôm qua tôi đã dự thi. (3) Tôi đã thi đỗ.
 
-→ Tôi muốn học một số buổi tiếng Nhật.
+<details>
+<summary>Xem lời giải</summary>
 
-You have to take an exam at the end of the course.
+1. I want to take an English course.
+2. I took an exam yesterday.
+3. I passed the exam. (The exam nếu đang nói về kỳ thi đã biết.)
 
-→ Bạn phải tham gia kỳ thi vào cuối khóa học.
+</details>
 
-Một điểm dễ nhầm:
+### 3.2. Bài 06 — Phương tiện giao thông
 
-- take an exam: tham gia một kỳ thi.
-- pass an exam: thi đỗ.
-- fail an exam: thi trượt.
+> [!SUMMARY]
+> Take + phương tiện diễn tả việc sử dụng phương tiện đó để di chuyển.
 
-Take an exam không tự động có nghĩa là đã thi đỗ.
+**Mục tiêu:** hỏi và trả lời về phương tiện đi học, đi làm.
 
-### 4.2. Take với phương tiện giao thông
+| ![Xe buýt](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F68C.svg "Bus") | ![Tàu hỏa](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F686.svg "Train") | ![Taxi](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F695.svg "Taxi") |
+|---|---|---|
+| **take the bus** | **take the train** | **take a taxi** |
+| Đi xe buýt | Đi tàu | Đi taxi |
 
-Khi nói về việc sử dụng phương tiện để di chuyển, take có nghĩa gần với “đi bằng”.
+| Cụm từ | Nghĩa | Ví dụ |
+|---|---|---|
+| take the bus | Đi xe buýt | I take the bus to work. |
+| take a bus | Đi một chuyến xe buýt | We took a bus to the station. |
+| take the train | Đi tàu | He takes the train every day. |
+| take a taxi | Đi taxi | She took a taxi yesterday. |
+| take the metro | Đi tàu điện ngầm | We take the metro. |
+| take the underground | Đi tàu điện ngầm | I take the underground to work. |
 
-[Short 'u' CVC Word Flashcards Presentation and Printables by Alphabet Tree](https://images.openai.com/static-rsc-4/juj-12lSzSuyH5rtE1SdvqE7fVbKVHalzAsn-Jeq5a8xFmD-Dy9JAozhKWTyQyIYYp4iqtIf0wqttAlVLgP7OZXpgKmSZCJSa-JJyoa9fcDCmVuYzD5nanBP2Zpy1PzZL6e_eKoz1WI3BPTzi2VJ7g-sZ0kdHAFXfA9vQ4HY9nc?purpose=inline)
+Trong ngữ cảnh thường lệ, take the bus/the train là những cách nói rất phổ biến. Take a bus/a train cũng có thể dùng khi nói đến một chuyến xe hoặc tàu không xác định. Với taxi, học cụm thông dụng take a taxi.
 
-take the bus
+Ví dụ thêm: In Paris, you can take the metro to the Eiffel Tower. — Ở Paris, bạn có thể đi tàu điện ngầm đến tháp Eiffel.
 
-Đi xe buýt
+**Hỏi về phương tiện**
 
-[Railway Transport](https://images.openai.com/static-rsc-4/hfJfqKzjyBZQis3UGT8NNVWCJ1fpiHR8MeieSVJbQw1SCXYLxyIq3u7DXg1X2CQ0O8dFRr4PcGggy8qoSZIqE3O4sCUjwT1EA7Bcg8mzY3-pUXwzHtWsHPMW9OIYiJk1j98_1nvn2kWVXqtvPr7OWtP_Z4FF0muDmkb_wO0UWLgMLXP5HQvldUNRGOTtEV0U?purpose=inline)
+- A: How do you get to work? — Bạn đi làm bằng gì?
+- B: I take the bus. — Tôi đi xe buýt.
+- A: How does Nik get to work? — Nik đi làm bằng gì?
+- B: He takes the train. — Anh ấy đi tàu.
 
-take the train
+**Mở rộng ngắn:** `by bus`, `by train`, `by taxi` cũng diễn đạt phương tiện, nhưng cấu trúc khác nhau: I take the bus = I go by bus. Không dùng `by the bus` để nói chung về cách di chuyển.
 
-Đi tàu
+```mermaid
+flowchart LR
+    H["Home"] -->|take the bus| S["Station"] -->|take the train| W["Work"]
+    H -->|take a taxi| W
+    classDef place fill:#E0F2FE,stroke:#0284C7,color:#0C4A6E;
+    class H,S,W place;
+```
 
-[وسائل المواصلات بالانجليزي مع النطق](https://images.openai.com/static-rsc-4/B4NHuitHGg0KuF-1toATUsdXJ8LqR-ovFIVKJU05jBflswYE5LT37oOr6y-H4DAA0xdZ8rksNfPho0H_IAf2QjZJeFEa4eQQ65g8hu87HeW2RNkTGMIkO1odYviCWFlkpA10opulIerII22LwJ9oSR8c3ecSLIDtZQDs6B7CJeo?purpose=inline)
+Sơ đồ minh họa hai cách đi làm giả định: đi xe buýt rồi tàu, hoặc đi taxi trực tiếp. Không biểu thị tuyến đường thực tế.
 
-take a taxi
+**Thực hành:** chọn một phương tiện, viết một câu về mỗi ngày và một câu về hôm qua. Sau đó hỏi bạn học đi làm hoặc đi học bằng gì.
 
-Đi taxi
+<details>
+<summary>Xem ví dụ lời giải</summary>
 
-Một số cụm thông dụng:
+I take the bus to school every day. I took a taxi to school yesterday. How do you get to school?
 
-| Cụm từ               | Nghĩa                 |
-| -------------------- | --------------------- |
-| take the bus         | đi xe buýt            |
-| take a bus           | đi một chuyến xe buýt |
-| take the train       | đi tàu                |
-| take a taxi          | đi taxi               |
-| take the metro       | đi tàu điện ngầm      |
-| take the underground | đi tàu điện ngầm      |
+</details>
 
-Ví dụ:
+## 4. Module 04 — Mang theo, chụp ảnh và hội thoại
 
-How do you get to work?
+### 4.1. Bài 07 — Mang đồ theo
 
-→ Bạn đi làm bằng phương tiện gì?
+> [!SUMMARY]
+> Take + đồ vật + with you dùng khi bạn mang đồ theo mình lúc đi đâu đó. Có thể bỏ with you khi nghĩa đã rõ.
 
-I take the bus.
+**Mục tiêu:** chọn đồ cần mang theo trong tình huống thực tế.
 
-→ Tôi đi xe buýt.
+| ![Ô](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/2614.svg "Umbrella") | ![Máy ảnh](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4F7.svg "Camera") | ![Sổ tay](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4D3.svg "Notebook") |
+|---|---|---|
+| an umbrella — một chiếc ô | a camera — một máy ảnh | a notebook — một quyển sổ |
 
-How does Nik get to work?
+| ![Biểu tượng kiểm tra hộ chiếu](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F6C2.svg "Passport control — gợi nhớ hộ chiếu khi đi quốc tế") | ![Biểu tượng nước uống](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F6B0.svg "Potable water — nước uống") |
+|---|---|
+| your passport — hộ chiếu của bạn | some water — một ít nước |
 
-→ Nik đi làm bằng phương tiện gì?
+Hai biểu tượng cuối minh họa ngữ cảnh kiểm tra hộ chiếu và nước uống, không phải hình chụp trực tiếp hai đồ vật.
 
-He takes the train.
+| Tình huống | Lời khuyên | Dịch |
+|---|---|---|
+| It's raining. | Take an umbrella with you. | Mang ô theo. |
+| You're going to the beach. | Take some water with you. | Mang nước theo. |
+| You're going abroad. | Take your passport. | Mang hộ chiếu. |
+| You're going to class. | Take a notebook. | Mang sổ tay. |
+| You're going sightseeing. | Take your camera. | Mang máy ảnh. |
 
-→ Anh ấy đi tàu.
+**Cấu trúc:** `Take + object + (with you)`; `You should take + object + (with you)`.
 
-In Paris, you can take the metro to the Eiffel Tower.
+Some water không đếm trực tiếp như a camera; để chỉ một chai, có thể nói a bottle of water.
 
-→ Ở Paris, bạn có thể đi tàu điện ngầm đến tháp Eiffel.
+> [!TIP]
+> Take an umbrella và Take an umbrella with you đều phù hợp khi người nghe chuẩn bị ra ngoài.
 
-Chú ý: Ở hiện tại đơn, dùng takes với he/she/it.
+**Thực hành:** viết lời khuyên tiếng Anh cho ba tình huống: trời mưa, đi biển, đi nước ngoài.
 
-### 4.3. Take something with you — Mang đồ theo người
+<details>
+<summary>Xem lời giải</summary>
 
-Cấu trúc này dùng khi muốn nói một người mang đồ vật theo mình khi đi đâu đó.
+Take an umbrella with you. Take some water with you. Take your passport.
 
-Take + đồ vật + with you
+</details>
 
-Ví dụ:
+### 4.2. Bài 08 — Chụp ảnh và hội thoại
 
-Are you going out? Take an umbrella.
+> [!SUMMARY]
+> Take a camera là mang máy ảnh; take a photo là chụp một bức ảnh. Cùng một động từ nhưng khác hành động.
 
-→ Bạn định ra ngoài à? Hãy mang theo ô.
+**Mục tiêu:** phân biệt hai cụm và kết hợp các nghĩa đã học trong hội thoại.
 
-It's raining. Take an umbrella with you.
+| ![Máy ảnh](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F4F7.svg "Camera") | ![Ảnh phong cảnh](https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/1F5BC.svg "Picture") |
+|---|---|
+| **take a camera** — mang máy ảnh | **take a photo** — chụp ảnh |
 
-→ Trời đang mưa. Hãy mang ô theo.
+Các cụm `take a photo`, `take a photograph`, `take pictures` đều chỉ hành động chụp ảnh.
 
-Are you going to the beach? Take some water with you.
+- Can I take a photograph here? — Tôi có thể chụp ảnh ở đây không?
+- Sorry, you can't take your camera into the museum. — Xin lỗi, bạn không được mang máy ảnh vào bảo tàng.
 
-→ Bạn định đi biển à? Hãy mang theo một ít nước.
+**Hội thoại tổng hợp — Một ngày đi tham quan**
 
-[Blue umbrella icon. Cute cartoon kawaii funny baby character. Mascot with smiling face head. Childish style. Educational card for kids. Flat design. White background. Isolated.](https://images.openai.com/static-rsc-4/vKEnerQGmcmcyYpfJbr8YDme9URRMMAHkuW4Nx8_BPGLtWfa9ff1VXVVC_bO7LaQS8rVBCDQiYt6CvuPtJHnx9w_ZYK0kprnzQQvJH4Br0heC94d6Bb3ZR1w4nt_eg-O966lckG4Lf0Sm5V62sg4QOVMeUBcW8BemZsAv4VbkGe8owZYrbS55P3V99Mk0vv4?purpose=inline)
+| Người nói | English | Tiếng Việt |
+|---|---|---|
+| A | How do we get to the museum? | Chúng ta đến bảo tàng bằng gì? |
+| B | We can take the bus. | Chúng ta có thể đi xe buýt. |
+| A | How long does it take? | Mất bao lâu? |
+| B | It takes 30 minutes. | Mất 30 phút. |
+| A | It's raining. | Trời đang mưa. |
+| B | Take an umbrella with you. | Hãy mang ô theo. |
+| A | Can I take photos there? | Tôi có thể chụp ảnh ở đó không? |
+| B | Let's ask when we get there. | Khi đến nơi hãy hỏi nhé. |
 
-an umbrella
+**Thực hành:** đóng vai hai người chuẩn bị đi học hoặc tham quan. Hội thoại tối thiểu bốn lượt, có một phương tiện, một câu hỏi thời gian và một đồ vật cần mang. Thêm một câu hỏi về chụp ảnh nếu phù hợp.
 
-[kawaii cute happy digital camera](https://images.openai.com/static-rsc-4/lfPluziSIQNLNVovDM2CbtqwKO0lSEbq-XOXOszlCOlKNg6kWmQBHwHuO8FPfsAXwrVWcdcFySxHJG84qfBTXLXbYWWJ0_nUn6nMsU6a0mCvLO4h9U9VngSmp5ysGr_TL1Y1U1qEcF4tPfbYPevsAk5dBLoS5Qxnf71KvdffZQ-tBH3CTu8ttiEkyBd8EGnY?purpose=inline)
+## 5. Tổng kết và thực hành vận dụng
 
-a camera
+### 5.1. Bảng kiến thức cần nhớ
 
-[IGEC](https://images.openai.com/static-rsc-4/KxcXz0hkMAp4jQEbqNF2nldZdVPOoeo2AjatswBU2-1zlWvz3XCqIKoW70qPyvJdRvqwz3e6a4AXSIjIxK1JH4UFM0qXWK8dr_jSZc3dhk_Fk2K2hj3d8Eocp4uusChhK0Ft07xfuw-h7ez_5o95SLKrsJqnBb_QA14XBdhgPBE?purpose=inline)
+| Ngữ cảnh | Cấu trúc | Ví dụ |
+|---|---|---|
+| Thời gian hiện tại | It takes + (người) + time + to V | It takes me 20 minutes to walk there. |
+| Thời gian quá khứ | It took + (người) + time + to V | It took me an hour to get home. |
+| Câu hỏi | How long does/did it take...? | How long did it take you? |
+| Học tập | take + course/exam/lessons | I want to take a course. |
+| Đi lại | take + bus/train/taxi | She takes the train. |
+| Mang theo | take + object + (with you) | Take your passport. |
+| Chụp ảnh | take a photo / take pictures | Can I take a photo? |
 
-a passport
+### 5.2. Lỗi thường gặp
 
-[Cute Smiling Water Bottle Cartoon Icon](https://images.openai.com/static-rsc-4/yj91jcOw9YRkSiFwR7iebjL2jY_LiWWM2-wCg-J2W7hkJ5NFYq82t3yqrp486mHESkLm1JoIDDgqWkw1vT5zIA34jvIdmaZG-1AbRXkPrNhIt2ZToZ1aMxePFx3-z-8SIbY70jPZAjNZ-5v2_uxC7WN2PO2ZOP6zeyNRM-j9o3lMPkgOeaWS13KHtc8yyBgf?purpose=inline)
+| Câu sai | Câu đúng | Vì sao? |
+|---|---|---|
+| It take me 20 minutes. | It takes me 20 minutes. | It + takes ở hiện tại đơn. |
+| It takes me 20 minutes go. | It takes me 20 minutes to go. | Cần to + V. |
+| I taked the bus yesterday. | I took the bus yesterday. | Quá khứ bất quy tắc. |
+| I have took the train. | I have taken the train. | Have + V3 trong thì hoàn thành. |
+| He take the train. | He takes the train. | He + takes. |
+| How long does it takes? | How long does it take? | Sau does dùng V1. |
+| How long did it took? | How long did it take? | Sau did dùng V1. |
+| It takes I 10 minutes. | It takes me 10 minutes. | Dùng đại từ tân ngữ. |
 
-some water
+### 5.3. Bài tập vận dụng theo Exercises 8.1–8.5
 
-Một số cụm cần ghi nhớ:
+Đây là bài tập tự biên soạn theo các kỹ năng của Unit 08, không phải bản chép nguyên văn bài tập của sách.
 
-- take your camera: mang máy ảnh.
-- take your passport: mang hộ chiếu.
-- take a notebook: mang sổ tay.
-- take some water: mang một ít nước.
-- take an umbrella: mang ô.
+| Bài | Nhiệm vụ | Kỹ năng |
+|---|---|---|
+| 8.1 | Viết thời gian bạn đi học/đi làm, ăn sáng và làm bài tập. | It takes |
+| 8.2 | Viết ba câu với take a course, take an exam và take a driving test; ít nhất một câu quá khứ. | Collocations và took |
+| 8.3 | Nhìn các hình phương tiện ở Bài 06, viết ba câu về cách di chuyển. | Take + transport |
+| 8.4 | Chọn đồ mang theo khi đi biển, trời mưa hoặc đi nước ngoài. | Take + object |
+| 8.5 | Tự đo thời gian hoàn thành bài học và trả lời How long did it take you to finish this unit? | It took |
 
-Không phải lúc nào take cũng cần có with you. Có thể nói Take an umbrella hoặc Take an umbrella with you.
+<details>
+<summary>Gợi ý đáp án tham khảo</summary>
 
-### 4.4. Take a photograph — Chụp ảnh
+- 8.1: It takes me 30 minutes to get to work. It takes me 15 minutes to eat breakfast. It takes me an hour to do my homework. Thay số bằng dữ liệu thực tế của bạn.
+- 8.2: I want to take an English course. I took an exam yesterday. I have to take a driving test.
+- 8.3: I take the bus to school. He takes the train to work. We took a taxi yesterday.
+- 8.4: Take some water. Take an umbrella. Take your passport.
+- 8.5: It took me ... minutes to finish this unit. Điền số phút thực tế.
 
-Ngoài nghĩa mang đồ vật, take còn xuất hiện trong cụm:
+</details>
 
-take a photo / take a photograph / take pictures
+### 5.4. Tự giải thích và ôn giãn cách
 
-Tất cả đều có nghĩa liên quan đến việc chụp ảnh.
+- [ ] Không nhìn bảng, đọc to take – took – taken.
+- [ ] Tự giải thích vì sao does it take đúng còn does it takes sai.
+- [ ] Nói một câu với mỗi nhóm nghĩa.
+- [ ] Phân biệt take an exam và pass an exam.
+- [ ] Làm đề A ngay sau khi học, làm đề B vào ngày hôm sau.
+- [ ] Ôn lại câu sai sau 3 và 7 ngày; tự viết câu mới thay vì chỉ đọc đáp án.
 
-Ví dụ:
+## Câu hỏi ôn tập
 
-Can I take a photograph here?
+Hai đề độc lập về nội dung, dùng chung ngân hàng câu hỏi đánh số liên tục để giữ cú pháp Markdown theo mẫu CourseFlow. Mỗi đề gồm 15 câu chọn một đáp án và 5 câu Đúng/Sai. Làm mỗi đề không nhìn lời giải; trên trình đọc Markdown thông thường, đáp án xuất hiện ngay sau từng câu. Mục tiêu tự đánh giá đề xuất: ít nhất 16/20 câu đúng.
 
-→ Tôi có thể chụp ảnh ở đây không?
-
-Sorry, you can't take your camera into the museum.
-
-→ Xin lỗi, bạn không được mang máy ảnh vào bảo tàng.
-
-Phân biệt:
-
-| Câu                | Ý nghĩa            |
-| ------------------ | ------------------ |
-| Take a camera.     | Mang theo máy ảnh. |
-| Take a photograph. | Chụp một bức ảnh.  |
-
-## 5. Những lỗi thường gặp
-
-| Sai                        | Đúng                          | Giải thích                                |
-| -------------------------- | ----------------------------- | ----------------------------------------- |
-| It take me 20 minutes.     | It takes me 20 minutes.       | Chủ ngữ It dùng takes trong hiện tại đơn. |
-| It takes me 20 minutes go. | It takes me 20 minutes to go. | Cần to + V.                               |
-| I taked the bus yesterday. | I took the bus yesterday.     | Take là động từ bất quy tắc.              |
-| He take the train.         | He takes the train.           | Chủ ngữ He dùng takes.                    |
-| How long does it takes?    | How long does it take?        | Sau does dùng nguyên thể.                 |
-
-Mẹo ghi nhớ: Khi gặp take, hãy tự hỏi câu đang nói đến thời gian, phương tiện, khóa học/kỳ thi hay đồ vật mang theo.
-
-## 6. Luyện tập ứng dụng
-
-### Bài A — Nhớ từ theo ngữ cảnh
-
-Viết cụm tiếng Anh phù hợp với các nghĩa sau:
-
-1. Đi xe buýt: \_\_\_\_\_\_\_\_\_\_
-2. Tham gia một kỳ thi: \_\_\_\_\_\_\_\_\_\_
-3. Mang máy ảnh: \_\_\_\_\_\_\_\_\_\_
-4. Đi tàu: \_\_\_\_\_\_\_\_\_\_
-5. Học một khóa tiếng Anh: \_\_\_\_\_\_\_\_\_\_
-
-### Bài B — Điền dạng đúng của Take
-
-Chọn từ đúng để hoàn thành câu
-
-0/5 đúng
-
-1\. It \_\_\_ me 30 minutes to get to school every day.
-
-take
-
-takes
-
-took
-
-taken
-
-2\. It \_\_\_ me two hours to finish my homework yesterday.
-
-takes
-
-taking
-
-taken
-
-took
-
-3\. She \_\_\_ the train to work every morning.
-
-takes
-
-take
-
-took
-
-taken
-
-4\. How long does it \_\_\_ to get there?
-
-takes
-
-taking
-
-take
-
-took
-
-5\. Please \_\_\_ an umbrella with you.
-
-takes
-
-take
-
-took
-
-taken
-
-&#x20;Làm lại
-
-### Bài C — Dịch câu sang tiếng Anh
-
-Dịch các câu sau, chú ý cấu trúc và thì của động từ.
-
-1. Tôi mất 30 phút để đến trường.
-2. Hôm qua tôi mất hai tiếng để làm bài tập.
-3. Bạn nên mang theo một chiếc ô.
-4. Cô ấy đi tàu đến chỗ làm mỗi ngày.
-5. Tôi muốn tham gia một khóa học tiếng Nhật.
-
-### Bài D — Exercises 8.1–8.5
-
-Thực hành theo trang Exercises của Unit 08:
-
-| Bài | Nội dung                                                      | Kỹ năng               |
-| --- | ------------------------------------------------------------- | --------------------- |
-| 8.1 | Điền thông tin về thời gian di chuyển và học tập của bản thân | It takes              |
-| 8.2 | Hoàn thành câu bằng take/took và các cụm về khóa học, kỳ thi  | Collocations          |
-| 8.3 | Quan sát tranh và trả lời về phương tiện di chuyển            | Take + transport      |
-| 8.4 | Chọn đồ vật cần mang theo trong từng tình huống               | Take with you         |
-| 8.5 | Trả lời mất bao lâu để hoàn thành bài học                     | How long did it take? |
-
-Với Exercises 8.1 và 8.5, câu trả lời phụ thuộc vào thời gian thực tế của mỗi người.
-
-## 7. Câu hỏi ôn tập trắc nghiệm
+**ĐỀ A — Nền tảng và vận dụng cơ bản (Câu 1–20)**
 
 ### Câu 1
 
-Bạn muốn nói: “Hôm qua tôi mất một tiếng để đến trường.” Câu nào đúng?
+Every morning, Lisa ___ the train to work.
 
-A. It takes me one hour to get to school yesterday.
+A. take  
+B. takes  
+C. took  
+D. taken
 
-B. It took me one hour to get to school yesterday.
-
-C. I taken one hour to get to school yesterday.
-
-D. It take me one hour to get to school yesterday.
-
-Đáp án: B.
-
-Giải thích: Yesterday chỉ quá khứ, vì vậy cần dùng took thay vì takes.
+**Đáp án:** B. **Giải thích:** Every morning chỉ thói quen, Lisa tương đương she nên dùng takes.
 
 ### Câu 2
 
-Trong câu I want to take a Japanese course, từ take mang nghĩa gì?
+Yesterday, we ___ a taxi to the airport.
 
-A. Mang theo một vật.
+A. takes  
+B. taken  
+C. take  
+D. took
 
-B. Chụp ảnh.
-
-C. Sử dụng phương tiện.
-
-D. Tham gia một khóa học.
-
-Đáp án: D.
-
-Giải thích: Take a course nghĩa là tham gia hoặc theo học một khóa học.
+**Đáp án:** D. **Giải thích:** Yesterday chỉ quá khứ; dạng quá khứ của take là took.
 
 ### Câu 3
 
-Câu nào đúng về mặt ngữ pháp?
+I have ___ the bus many times.
 
-A. He takes the train to work.
+A. taken  
+B. take  
+C. took  
+D. takes
 
-B. He take the train to work.
-
-C. He taking the train every day.
-
-D. He taken the train yesterday.
-
-Đáp án: A.
-
-Giải thích: Chủ ngữ He dùng takes ở hiện tại đơn.
+**Đáp án:** A. **Giải thích:** Sau have trong hiện tại hoàn thành dùng quá khứ phân từ taken.
 
 ### Câu 4
 
-Bạn sắp ra ngoài và trời đang mưa. Câu nào phù hợp nhất?
+It takes me 20 minutes ___ to school.
 
-A. Take an exam.
+A. go  
+B. goes  
+C. to go  
+D. went
 
-B. Take a driving test.
-
-C. Take an umbrella with you.
-
-D. Take a Japanese course.
-
-Đáp án: C.
-
-Giải thích: Take an umbrella with you nghĩa là mang theo một chiếc ô.
+**Đáp án:** C. **Giải thích:** Hoạt động trong mẫu It takes + người + thời gian được diễn đạt bằng to + động từ nguyên thể.
 
 ### Câu 5
 
-Câu hỏi nào đúng khi muốn biết thời gian cần để đến sân bay?
+Câu nào diễn đạt “Hôm qua tôi mất một tiếng để về nhà”?
 
-A. How long does it takes to get to the airport?
+A. It takes me one hour to get home yesterday.  
+B. It took me one hour to get home yesterday.  
+C. It taken me one hour to get home yesterday.  
+D. It took I one hour to get home yesterday.
 
-B. How long did it takes to get to the airport?
+**Đáp án:** B. **Giải thích:** Dùng took cho quá khứ và đại từ tân ngữ me.
 
-C. How long is it take to get to the airport?
+### Câu 6
 
-D. How long does it take to get to the airport?
+How long does it ___ to get to the station?
 
-Đáp án: D.
+A. takes  
+B. took  
+C. taken  
+D. take
 
-Giải thích: Công thức đúng là How long does it take to + V...?
+**Đáp án:** D. **Giải thích:** Sau does, động từ chính trở về nguyên thể take.
 
-## 8. Tổng kết và tự đánh giá
+### Câu 7
 
-Take là một động từ thông dụng với nhiều cách kết hợp. Để sử dụng tự nhiên, bạn cần ghi nhớ các nhóm ngữ cảnh thay vì dịch từng từ riêng lẻ.
+Bạn muốn hỏi một người hôm qua mất bao lâu để hoàn thành bài tập. Chọn câu đúng.
 
-| Ngữ cảnh         | Cấu trúc cần nhớ           | Ví dụ                              |
-| ---------------- | -------------------------- | ---------------------------------- |
-| Thời gian        | It takes + time + to V     | It takes 20 minutes to walk there. |
-| Khóa học, kỳ thi | take + course/exam/lessons | Take an English course.            |
-| Phương tiện      | take + bus/train/taxi      | I take the bus.                    |
-| Mang đồ vật      | take + object + with you   | Take some water with you.          |
-| Chụp ảnh         | take + photo/photograph    | Can I take a photo?                |
+A. How long did it take you to finish your homework yesterday?  
+B. How long did it took you to finish your homework yesterday?  
+C. How long does it take you to finish your homework yesterday?  
+D. How long did it taken you to finish your homework yesterday?
 
-Checklist hoàn thành bài học
+**Đáp án:** A. **Giải thích:** Câu hỏi quá khứ dùng did + take; không chia động từ chính thành took hoặc taken.
 
-Tiến độ học tập
+### Câu 8
 
-0/7
+I want to take ___ English course.
 
-Phân biệt được take, took và taken.
+A. a  
+B. some  
+C. an  
+D. many
 
-Đặt được câu với It takes... và It took...
+**Đáp án:** C. **Giải thích:** English bắt đầu bằng âm nguyên âm; course ở đây là danh từ đếm được số ít.
 
-Sử dụng được take với phương tiện giao thông.
+### Câu 9
 
-Nói được về việc tham gia khóa học và kỳ thi.
+I took an exam yesterday. Thông tin nào chắc chắn được diễn đạt?
 
-Biết cách diễn đạt mang đồ vật và chụp ảnh.
+A. Tôi đã thi đỗ.  
+B. Tôi đã dự thi.  
+C. Tôi đã thi trượt.  
+D. Tôi đã chấm bài thi.
 
-Hoàn thành bài luyện tập và Exercises 8.1–8.5.
+**Đáp án:** B. **Giải thích:** Take an exam diễn đạt việc dự thi, không xác định kết quả.
 
-Tự tạo được ít nhất ba câu tiếng Anh với take.
+### Câu 10
 
-Ghi nhớ cuối bài: Muốn nói tiếng Anh tự nhiên, hãy học take cùng các cụm như take the bus, take an exam, take a photo và take an umbrella. Chính cụm từ và ngữ cảnh sẽ quyết định nghĩa của động từ.
+How does Nik get to work? — He ___ the train.
 
-[← Unit 07: Come/came/come](https://07-come-came-come.md?utm_source=chatgpt.com) · [Unit 09: Bring/brought/brought →](https://09-bring-brought-brought.md?utm_source=chatgpt.com)
+A. taking  
+B. taken  
+C. take  
+D. takes
 
-↑ Trở về mục lục khóa học
+**Đáp án:** D. **Giải thích:** Câu hỏi về thói quen, chủ ngữ he dùng takes.
+
+### Câu 11
+
+It's raining. Which advice is most suitable?
+
+A. Take an umbrella with you.  
+B. Take a driving test.  
+C. Take an English course.  
+D. Take an exam.
+
+**Đáp án:** A. **Giải thích:** Mang ô là lời khuyên phù hợp khi trời mưa.
+
+### Câu 12
+
+You're going to the beach on a hot day. Bạn muốn khuyên người nghe mang nước uống.
+
+A. Take an exam.  
+B. Take some Japanese lessons.  
+C. Take some water with you.  
+D. Take a photograph.
+
+**Đáp án:** C. **Giải thích:** Take some water diễn đạt mang theo một ít nước.
+
+### Câu 13
+
+Bạn muốn xin phép chụp một bức ảnh. Câu nào phù hợp?
+
+A. Can I take a taxi?  
+B. Can I take a photograph here?  
+C. Can I take a course here?  
+D. Can I take an exam here?
+
+**Đáp án:** B. **Giải thích:** Take a photograph nghĩa là chụp ảnh.
+
+### Câu 14
+
+It takes Miriam 45 minutes to get to work. Điều này nói về điều gì?
+
+A. Phương tiện cụ thể Miriam đi.  
+B. Giờ Miriam đến văn phòng.  
+C. Quãng đường Miriam đi tính bằng km.  
+D. Thời gian Miriam cần để đi làm.
+
+**Đáp án:** D. **Giải thích:** 45 minutes là khoảng thời gian, không phải giờ đến, quãng đường hay phương tiện.
+
+### Câu 15
+
+Chọn cách diễn đạt tương đương với I go to work by bus.
+
+A. I take the bus to work.  
+B. I take the bus with me to work.  
+C. I take a photo at work.  
+D. I take an exam at work.
+
+**Đáp án:** A. **Giải thích:** Take the bus và go by bus đều diễn tả việc đi xe buýt.
+
+### Câu 16
+
+Phát biểu: Took là dạng quá khứ đơn của take.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Ba dạng chính là take – took – taken.
+
+### Câu 17
+
+Phát biểu: Sau did, phải dùng took trong câu hỏi How long did it ...?
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Did đã mang dấu hiệu quá khứ, động từ chính phải là take.
+
+### Câu 18
+
+Phát biểu: Take a camera và take a photo luôn có cùng nghĩa.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Một cụm diễn đạt mang máy ảnh, cụm còn lại diễn đạt chụp ảnh.
+
+### Câu 19
+
+Phát biểu: Take an umbrella có thể là lời khuyên mang ô dù không có with you.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** With you có thể bỏ nếu ngữ cảnh đã rõ.
+
+### Câu 20
+
+Phát biểu: It took me two hours to do my homework yesterday là một câu đúng.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Câu dùng đúng took, me, thời gian và to + động từ.
+
+**ĐỀ B — Vận dụng tổng hợp (Câu 21–40)**
+
+### Câu 21
+
+My sister has ___ a driving test before.
+
+A. take  
+B. took  
+C. taken  
+D. takes
+
+**Đáp án:** C. **Giải thích:** Has trong thì hiện tại hoàn thành đi với taken.
+
+### Câu 22
+
+It ___ Ben 25 minutes to walk to school every day.
+
+A. takes  
+B. take  
+C. taken  
+D. took
+
+**Đáp án:** A. **Giải thích:** It là chủ ngữ và every day chỉ hiện tại thường lệ, nên dùng takes.
+
+### Câu 23
+
+It takes ___ 15 minutes to get to the station. (Người thực hiện là tôi.)
+
+A. I  
+B. my  
+C. mine  
+D. me
+
+**Đáp án:** D. **Giải thích:** Vị trí này dùng đại từ tân ngữ me.
+
+### Câu 24
+
+How long did it take you to get home last night? — ___
+
+A. It takes me 40 minutes every day.  
+B. It took me 40 minutes.  
+C. I take the bus every morning.  
+D. It taken me 40 minutes.
+
+**Đáp án:** B. **Giải thích:** Câu hỏi về tối hôm qua cần câu trả lời quá khứ với took.
+
+### Câu 25
+
+You have to ___ an exam at the end of the course.
+
+A. took  
+B. taken  
+C. take  
+D. takes
+
+**Đáp án:** C. **Giải thích:** Sau have to dùng động từ nguyên thể take.
+
+### Câu 26
+
+Anna got a good enough mark to pass her test. Cụm nào diễn đạt kết quả thi đỗ?
+
+A. pass an exam  
+B. fail an exam  
+C. take an exam  
+D. take a course
+
+**Đáp án:** A. **Giải thích:** Pass an exam xác định kết quả đỗ; take an exam chỉ việc dự thi.
+
+### Câu 27
+
+Which expression means “học một số buổi tiếng Nhật”?
+
+A. take a Japanese taxi  
+B. take a photograph  
+C. take the train  
+D. take some Japanese lessons
+
+**Đáp án:** D. **Giải thích:** Take lessons diễn tả việc tham gia các buổi học.
+
+### Câu 28
+
+How do you get to school? — I ___ the bus every day.
+
+A. takes  
+B. take  
+C. taken  
+D. took
+
+**Đáp án:** B. **Giải thích:** Chủ ngữ I trong hiện tại đơn dùng take.
+
+### Câu 29
+
+Bạn muốn nói “Chúng tôi có thể đi taxi”. Chọn câu đúng.
+
+A. We can took a taxi.  
+B. We can takes a taxi.  
+C. We can take a taxi.  
+D. We can taken a taxi.
+
+**Đáp án:** C. **Giải thích:** Sau động từ khuyết thiếu can dùng nguyên thể take.
+
+### Câu 30
+
+You're travelling abroad. Which item is most directly related to international passport checks?
+
+A. Your passport  
+B. An umbrella  
+C. A notebook  
+D. A camera
+
+**Đáp án:** A. **Giải thích:** Passport là hộ chiếu, liên quan trực tiếp đến việc kiểm tra hộ chiếu quốc tế.
+
+### Câu 31
+
+Chọn câu đúng khi khuyên người nghe mang theo một ít nước.
+
+A. Take a water with you.  
+B. Takes some water with you.  
+C. Took some water with you.  
+D. Take some water with you.
+
+**Đáp án:** D. **Giải thích:** Câu mệnh lệnh dùng take nguyên thể; water trong ngữ cảnh này dùng some, không dùng a.
+
+### Câu 32
+
+Sorry, you can't take your camera into the museum. Câu này trực tiếp cấm điều gì?
+
+A. Đi xe buýt đến bảo tàng.  
+B. Mang máy ảnh vào bảo tàng.  
+C. Tham gia một khóa học.  
+D. Mang nước ra khỏi nhà.
+
+**Đáp án:** B. **Giải thích:** Take your camera into the museum nghĩa là mang máy ảnh vào bảo tàng.
+
+### Câu 33
+
+I ___ some photos at the beach yesterday.
+
+A. take  
+B. takes  
+C. took  
+D. taken
+
+**Đáp án:** C. **Giải thích:** Yesterday yêu cầu quá khứ took; take photos nghĩa là chụp ảnh.
+
+### Câu 34
+
+Alan cần 20 phút, Miriam cần 45 phút để đi làm. Câu nào phản ánh đúng dữ liệu?
+
+A. It takes Alan 20 minutes and Miriam 45 minutes to get to work.  
+B. It takes Alan 45 minutes and Miriam 20 minutes to get to work.  
+C. It takes both of them 20 minutes to get to work.  
+D. It takes both of them 45 minutes to get to work.
+
+**Đáp án:** A. **Giải thích:** Đọc đúng hai giá trị trong bảng và biểu đồ; Alan 20, Miriam 45 phút.
+
+### Câu 35
+
+Chọn câu hỏi phù hợp nhất với câu trả lời I take the metro to work.
+
+A. How long does it take you to get to work?  
+B. Did you pass the exam?  
+C. Can I take a photo here?  
+D. How do you get to work?
+
+**Đáp án:** D. **Giải thích:** How do you get to work hỏi phương tiện; How long hỏi thời gian.
+
+### Câu 36
+
+Phát biểu: It takes 15 minutes by taxi có thể dùng để trả lời một câu hỏi về thời gian đi lại.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Câu cho biết thời gian cần thiết khi đi bằng taxi.
+
+### Câu 37
+
+Phát biểu: I have took the train là cách chia đúng ở hiện tại hoàn thành.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Dạng đúng là I have taken the train.
+
+### Câu 38
+
+Phát biểu: Take an exam chắc chắn đồng nghĩa với pass an exam.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Dự thi không đảm bảo thi đỗ.
+
+### Câu 39
+
+Phát biểu: We can take a taxi là câu đúng ngữ pháp.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Sau can dùng take nguyên thể.
+
+### Câu 40
+
+Phát biểu: How long does it takes to get there? là câu hỏi đúng.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Sau does phải dùng take, không dùng takes.
+
+## 6. Luyện thêm tương tác
+
+```quiz
+title: "Truy hồi và ghép cụm — Take"
+questions:
+  - type: fill_blank
+    prompt: "Yesterday, it ___ me 30 minutes to get to work."
+    blanks: [["took"]]
+    explanation: "Yesterday chỉ quá khứ, dùng took."
+    difficulty: easy
+  - type: fill_blank
+    prompt: "How long does it ___ to get to the airport?"
+    blanks: [["take"]]
+    explanation: "Sau does dùng take nguyên thể."
+    difficulty: easy
+  - type: ordering
+    prompt: "Sắp xếp các cụm thành câu đúng."
+    items: ["It takes", "me", "20 minutes", "to get to school."]
+  - type: matching
+    prompt: "Ghép cụm từ với nghĩa tiếng Việt."
+    pairs:
+      - { left: "take an exam", right: "Dự thi" }
+      - { left: "take a photo", right: "Chụp ảnh" }
+      - { left: "take the bus", right: "Đi xe buýt" }
+      - { left: "take an umbrella", right: "Mang ô theo" }
+      - { left: "pass an exam", right: "Thi đỗ" }
+  - type: single
+    prompt: "Chọn câu đúng khi nói về việc đã làm hôm qua."
+    options:
+      - { id: A, text: "I take an exam yesterday." }
+      - { id: B, text: "I took an exam yesterday." }
+      - { id: C, text: "I taken an exam yesterday." }
+      - { id: D, text: "I takes an exam yesterday." }
+    answer: B
+    explanation: "Dùng took trong quá khứ đơn."
+    difficulty: easy
+```
+
+## 7. Tự đánh giá kết quả
+
+Mỗi đề A/B gồm 20 câu, mỗi câu đúng 1 điểm. Tự tính điểm riêng cho từng đề (không tính phần Luyện thêm).
+
+$$
+\text{Điểm trên thang 10} = \frac{\text{Số câu đúng}}{20}\times 10
+$$
+
+| Số câu đúng | Đánh giá đề xuất | Hành động |
+|---:|---|---|
+| 18–20 | Thành thạo phạm vi bài | Tự tạo hội thoại mới |
+| 16–17 | Đạt mục tiêu | Ôn lại câu sai |
+| 12–15 | Cần củng cố | Học lại các bài tương ứng với lỗi |
+| 0–11 | Cần ôn nền tảng | Học lại từng module rồi thử đề khác |
+
+- [ ] Tôi dùng đúng take, takes, took và taken.
+- [ ] Tôi đặt câu hỏi với How long does/did it take.
+- [ ] Tôi phân biệt take an exam, pass an exam và fail an exam.
+- [ ] Tôi nói được mình đi học/đi làm bằng gì.
+- [ ] Tôi nói được cần mang theo những đồ gì.
+- [ ] Tôi phân biệt take a camera và take a photo.
+- [ ] Tôi đạt ít nhất 16/20 câu ở mỗi đề.
+
+## 8. Tài liệu tham khảo và liên kết
+
+- **English Vocabulary in Use — Elementary, Unit 08, trang 20–21:** nội dung trọng tâm dựa trên bản Unit 08 được cung cấp. Bài học, câu hỏi và hội thoại được biên soạn lại; phần mở rộng ngắn về by bus, đại từ tân ngữ và động từ khuyết thiếu phục vụ thực hành.
+- [Cambridge Dictionary — Take](https://dictionary.cambridge.org/dictionary/english/take): tra nghĩa, phát âm và ví dụ.
+- [Cambridge English Grammar Today — Take](https://dictionary.cambridge.org/us/grammar/british-grammar/take): kiểm tra cách dùng với thời gian và các cụm từ.
+- [Mermaid — XY Chart](https://mermaid.js.org/syntax/xyChart): cú pháp biểu đồ thời gian trong bài.
+- [Mermaid Live Editor](https://mermaid.live/): xem hoặc chỉnh sơ đồ nếu trình đọc Markdown chưa hỗ trợ Mermaid.
+- [OpenMoji](https://github.com/hfg-gmuend/openmoji): tất cả hình minh họa trong bài là biểu tượng OpenMoji không chỉnh sửa, dùng theo giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Đường dẫn ảnh trỏ trực tiếp đến SVG trong kho công khai; cần kết nối mạng để hiển thị.
+
+> [!NOTE] Tương thích CourseFlow
+> File này dùng một frontmatter cho toàn Unit, một mục `## Câu hỏi ôn tập` với `### Câu N`, và khối `quiz` YAML theo mẫu. Các module là heading trong cùng file, không phải thư mục CourseFlow độc lập. Việc tách module hoặc đề thi thành đối tượng riêng trên giao diện, hiển thị ảnh SVG từ xa, ẩn đáp án và hỗ trợ Mermaid XY Chart phụ thuộc phiên bản trình đọc. Chưa kiểm thử trực tiếp trong ứng dụng CourseFlow.
+
+**Ghi nhớ:** Học take theo cụm và ngữ cảnh, thay vì cố gắng dịch mọi câu bằng một nghĩa duy nhất.
