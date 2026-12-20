@@ -1,0 +1,41 @@
+id: xu-ly-ngon-ngu-tu-nhien-1-transformer-va-llm
+title: "Xử lý ngôn ngữ tự nhiên — Khóa 1: Transformer và mô hình ngôn ngữ lớn (LLM)"
+description: "Từ nền tảng NLP và kiến trúc Transformer, BERT, GPT, T5 với Hugging Face, đến mô hình ngôn ngữ lớn: RLHF, mẫu hội thoại, chọn và sinh văn bản, rồi huấn luyện LLM trên GPU phổ thông bằng LoRA, QLoRA, Flash Attention và mở rộng nhiều GPU với DeepSpeed, FSDP."
+level: beginner
+language: vi
+tags: [xu-ly-ngon-ngu-tu-nhien, nlp, transformer, bert, gpt, llm, fine-tuning, lora, qlora, hugging-face]
+objectives:
+  - "Giải thích bốn kỷ nguyên của NLP và kiến trúc Transformer (encoder, decoder, attention), phân biệt pre-training với fine-tuning, token với embedding"
+  - "So sánh BERT, GPT và T5; dùng Hugging Face để mã hóa văn bản, lấy embedding, dự đoán từ bị che và dựng chỉ mục tìm kiếm ngữ nghĩa"
+  - "Xây ba kịch bản thực tế: trả lời câu hỏi trích xuất bằng BERT, làm theo hướng dẫn bằng GPT, viết đánh giá sản phẩm bằng T5"
+  - "Giải thích LLM, RLHF, mẫu hội thoại; chọn mô hình phù hợp và điều khiển sinh văn bản bằng max_new_tokens, temperature, top_p"
+  - "Ước lượng bộ nhớ theo độ chính xác số, độ dài chuỗi, batch size; chọn nền tảng GPU và chạy lần huấn luyện đầu tiên bằng Axolotl"
+  - "Dùng LoRA, QLoRA, tích lũy gradient, gradient checkpointing, Flash Attention 2, DeepSpeed ZeRO và FSDP để huấn luyện mô hình lớn trên phần cứng giới hạn"
+prerequisites:
+  - "Khuyến nghị: Python cơ bản và khái niệm học máy sơ lược (mô hình, huấn luyện, hàm mất mát)"
+hidden: false
+modules:
+  - dir: "01-nen-tang-nlp-va-transformer"
+    title: "Module 1: Nền tảng NLP và Transformer"
+    order: 1
+  - dir: "02-bert-gpt-t5-va-thuc-hanh-hugging-face"
+    title: "Module 2: BERT, GPT, T5 và thực hành Hugging Face"
+    order: 2
+  - dir: "03-ba-kich-ban-thuc-te"
+    title: "Module 3: Ba kịch bản thực tế với Transformer"
+    order: 3
+  - dir: "04-gioi-thieu-mo-hinh-ngon-ngu-lon"
+    title: "Module 4: Giới thiệu mô hình ngôn ngữ lớn"
+    order: 4
+  - dir: "05-chuan-bi-huan-luyen-llm"
+    title: "Module 5: Chuẩn bị huấn luyện LLM"
+    order: 5
+  - dir: "06-huan-luyen-hieu-qua-voi-lora"
+    title: "Module 6: Huấn luyện hiệu quả với PEFT và LoRA"
+    order: 6
+  - dir: "07-ky-thuat-huan-luyen-chuyen-biet"
+    title: "Module 7: Kỹ thuật huấn luyện chuyên biệt"
+    order: 7
+  - dir: "08-huan-luyen-quy-mo-lon"
+    title: "Module 8: Huấn luyện quy mô lớn"
+    order: 8
