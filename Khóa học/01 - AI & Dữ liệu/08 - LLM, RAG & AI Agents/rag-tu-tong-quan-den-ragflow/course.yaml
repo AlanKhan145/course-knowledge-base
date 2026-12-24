@@ -1,0 +1,27 @@
+id: rag-tu-tong-quan-den-ragflow
+title: "RAG: từ tổng quan, pipeline FAISS đến nền tảng RAGFlow"
+description: "Kiến trúc RAG, chia văn bản, embeddings, cơ sở dữ liệu vector, chuỗi hỏi đáp, cấu hình mô hình, nạp tài liệu, prompt và triển khai với RAGFlow."
+level: intermediate
+language: vi
+tags: [rag, langchain, faiss, vector-database, ragflow, llm]
+objectives:
+  - "Giải thích kiến trúc RAG và vai trò của retriever, generator, embeddings"
+  - "Dựng pipeline hỏi đáp bằng LangChain với FAISS hoặc Chroma"
+  - "Cấu hình mô hình OpenAI, OpenRouter, Ollama, nạp tài liệu và viết prompt template"
+  - "Triển khai RAGFlow bằng Docker, quản lý chunk và đánh giá chất lượng truy xuất"
+prerequisites:
+  - "Khuyến nghị: Python cơ bản, biết dùng dòng lệnh và khái niệm API"
+hidden: false
+modules:
+  - dir: "01-tong-quan-rag"
+    title: "Module 1: Tổng quan RAG"
+    order: 1
+  - dir: "02-pipeline-faiss"
+    title: "Module 2: Pipeline RAG với FAISS"
+    order: 2
+  - dir: "03-moi-truong-mo-hinh-du-lieu"
+    title: "Module 3: Môi trường, mô hình, dữ liệu và prompt"
+    order: 3
+  - dir: "04-ragflow"
+    title: "Module 4: RAGFlow và đánh giá"
+    order: 4
