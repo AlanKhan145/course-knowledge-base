@@ -5,103 +5,172 @@
 **Thứ tự:** Bài 006 · **Loại mục Udemy:** VIDEO_LECTURE · **Thời lượng metadata:** 8.4 phút  
 **Trang khóa học:** https://www.udemy.com/course/writing-high-performance-python  
 
-> **Phạm vi:** Đây là tài liệu học bổ trợ bằng tiếng Việt, tự biên soạn theo tên mục trong đề cương Udemy và kiến thức chung. Không phải bản chép lời hoặc bản trích xuất nội dung video.
+> **Phạm vi:** Tên bài trùng với *Effective Python* (Brett Slatkin), bản 3, Item 115 "Use tracemalloc to Understand Memory Usage and Leaks". Ghi chú này viết lại bằng lời của người học, dựa trên code ví dụ chính thức của sách (repo `bslatkin/effectivepython`, Apache 2.0) và tài liệu Python. Kết quả chạy bên dưới là của Python 3.14.6, chạy lại ngày 2026-12-30. Đây không phải bản chép lời video hay trích sách.
 
 ## 1. Tóm tắt
 
-tracemalloc theo dõi cấp phát bộ nhớ trong Python, so sánh snapshot để tìm rò rỉ và nơi tốn bộ nhớ. Quan trọng với ứng dụng chạy lâu.
+Python tự quản lý bộ nhớ bằng đếm tham chiếu và bộ gom rác vòng (cycle GC). Dù vậy, chương trình vẫn có thể tốn RAM hoặc rò rỉ khi còn tham chiếu giữ object lại: cache không giới hạn, list toàn cục, closure... Module `tracemalloc` ghi lại **dòng code nào đã cấp phát** mỗi khối bộ nhớ. So sánh hai snapshot cho thấy dòng nào làm bộ nhớ tăng nhiều nhất, kèm cả stack dẫn tới dòng đó.
 
 ## 2. Mục tiêu học tập
 
-Sau bài học, bạn có thể:
+1. Giải thích vì sao `gc.get_objects()` chưa đủ để tìm rò rỉ.
+2. Dùng `tracemalloc.start()`, `take_snapshot()` và `compare_to()` để tìm dòng code tốn bộ nhớ.
+3. Đọc kết quả nhóm theo `"lineno"` và theo `"traceback"`.
+4. Biết giới hạn: tracemalloc chỉ thấy bộ nhớ do Python cấp phát.
 
-1. Giải thích mục đích và thuật ngữ chính của **Learn to Use tracemalloc to understand memory usage and leaks**.
-2. Mô tả giả định, dữ liệu đầu vào và kết quả cần quan sát.
-3. Triển khai hoặc kiểm tra một ví dụ nhỏ có thể tái lập.
-4. Nêu ít nhất hai trường hợp dẫn đến kết luận không đáng tin.
+## 3. Kiến thức cốt lõi
 
-## 3. Bối cảnh và kiến thức cốt lõi
+**Cách thứ nhất: `gc.get_objects()`.** Hàm này trả về mọi object mà GC đang theo dõi. Đếm trước và sau một đoạn code cho biết số object tăng bao nhiêu, nhưng không cho biết object được tạo ở đâu. Danh sách trả về cũng rất dài, khó lần ra nguồn gốc.
 
-Trong kỹ thuật phần mềm, một kỹ thuật chỉ hữu ích khi có định nghĩa rõ, đầu vào hợp lệ, tiêu chí đúng/sai và giới hạn áp dụng. Với chủ đề **Learn to Use tracemalloc to understand memory usage and leaks**, cần tách ba câu hỏi: vấn đề nào đang được giải quyết; hành vi nào được bảo đảm; và phép đo hoặc bài kiểm thử nào xác nhận kết quả.
+**Cách thứ hai: `tracemalloc`.**
 
-tracemalloc theo dõi cấp phát bộ nhớ trong Python, so sánh snapshot để tìm rò rỉ và nơi tốn bộ nhớ. Quan trọng với ứng dụng chạy lâu.
+- `tracemalloc.start(n)` bắt đầu ghi, mỗi khối nhớ lưu tối đa `n` frame của stack (mặc định là 1). Lưu nhiều frame thì thấy được đường gọi dài hơn nhưng tốn thêm RAM và CPU.
+- `tracemalloc.take_snapshot()` chụp toàn bộ khối nhớ đang sống tại thời điểm đó.
+- `snapshot2.compare_to(snapshot1, key)` trả về danh sách `StatisticDiff`, sắp theo mức tăng giảm dần:
+  - `"lineno"`: gom theo từng dòng code cấp phát.
+  - `"filename"`: gom theo file.
+  - `"traceback"`: gom theo cả stack, cho biết dòng nào gọi tới dòng cấp phát.
+- `tracemalloc.get_traced_memory()` trả về `(hiện tại, đỉnh)` tính bằng byte. Tiện để đo nhanh mức đỉnh của một đoạn code.
 
-## 4. Cách áp dụng và ví dụ thực hành
+**Quy trình tìm rò rỉ:** bật tracemalloc càng sớm càng tốt, chụp snapshot trước, chạy đoạn nghi ngờ (lặp nhiều lần nếu rò rỉ tích dần), chụp snapshot sau, rồi xem dòng nào tăng mãi.
 
-**Bài toán:** Chụp hai snapshot trước và sau khi tạo list lớn, dùng compare_to để xem dòng code nào tăng bộ nhớ nhiều nhất.
+## 4. Ví dụ thực hành
 
-Quy trình đề xuất:
+Đoạn code "phung phí bộ nhớ" trong code ví dụ của sách (`example_code/item_115/tracemalloc/waste_memory.py`, © Brett Slatkin, Pearson Education, Apache 2.0):
 
-1. Viết một ví dụ tối thiểu minh họa chủ đề và ghi rõ môi trường (phiên bản trình biên dịch/thư viện/hệ điều hành).
-2. Xác định đầu vào, đầu ra và hành vi mong đợi trước khi chạy.
-3. Xây dựng baseline đơn giản và so sánh với cách triển khai khác hoặc tài liệu chính thức.
-4. Kiểm tra trường hợp biên: đầu vào rỗng, giá trị lớn, lỗi tài nguyên, truy cập đồng thời nếu liên quan.
-5. Ghi lại kết quả, phép đo (thời gian, bộ nhớ) và những giả định chưa được kiểm chứng.
+```python
+import os
 
-## 5. Những lỗi thường gặp
+class MyObject:
+    def __init__(self):
+        self.data = os.urandom(100)
 
-- Kết luận từ một lần chạy duy nhất, không lặp lại hoặc không thử trên nhiều cấu hình.
-- Bỏ qua lỗi tiềm ẩn như hành vi không xác định, điều kiện đua hoặc rò rỉ tài nguyên (khi áp dụng).
-- Tối ưu sớm khi chưa đo (profile/benchmark) để biết điểm nghẽn thật sự.
-- Sao chép ví dụ mà không hiểu giả định về phiên bản ngôn ngữ, thư viện hoặc hệ điều hành.
+def get_data():
+    values = []
+    for _ in range(100):
+        obj = MyObject()
+        values.append(obj)
+    return values
+
+def run():
+    deep_values = []
+    for _ in range(100):
+        deep_values.append(get_data())
+    return deep_values
+```
+
+**Bước 1, chỉ đếm object** (`using_gc.py`): số object tăng từ khoảng 9 nghìn lên khoảng 39 nghìn, nhưng không biết chúng từ đâu ra.
+
+**Bước 2, tìm dòng tốn nhất** (`top_n.py`):
+
+```python
+import tracemalloc
+
+tracemalloc.start(10)                      # độ sâu stack cần lưu
+time1 = tracemalloc.take_snapshot()        # snapshot trước
+
+import waste_memory
+
+x = waste_memory.run()                     # đoạn code cần kiểm tra
+time2 = tracemalloc.take_snapshot()        # snapshot sau
+
+stats = time2.compare_to(time1, "lineno")  # so sánh hai snapshot
+for stat in stats[:3]:
+    print(stat)
+```
+
+Kết quả khi chạy lại:
+
+```text
+waste_memory.py:5: size=1299 KiB (+1299 KiB), count=10000 (+10000), average=133 B
+waste_memory.py:10: size=869 KiB (+869 KiB), count=10100 (+10100), average=88 B
+<frozen importlib._bootstrap>:491: size=3326 B (+3326 B), count=42 (+42), average=79 B
+```
+
+Dòng 5 (`os.urandom(100)`) tạo 10.000 khối, khoảng 1,3 MB. Dòng 10 (`MyObject()`) tạo phần thân object.
+
+**Bước 3, xem cả đường gọi** (`with_trace.py`):
+
+```python
+stats = time2.compare_to(time1, "traceback")
+top = stats[0]
+print("Biggest offender is:")
+print("\n".join(top.traceback.format()))
+```
+
+```text
+  File "demo_trace.py", line 7
+    x = waste_memory.run()
+  File "waste_memory.py", line 16
+    deep_values.append(get_data())
+  File "waste_memory.py", line 10
+    values.append(MyObject())
+  File "waste_memory.py", line 5
+    self.data = os.urandom(100)
+```
+
+Nhóm theo `"traceback"` cho thấy ai đã gọi tới dòng cấp phát. Thông tin này rất cần khi dòng cấp phát nằm trong thư viện dùng chung, vì lúc đó chỉ biết dòng đó thì chưa đủ.
+
+## 5. Lỗi thường gặp và giới hạn
+
+- **Bật tracemalloc quá muộn:** các khối cấp phát trước `start()` không được ghi.
+- **Chụp snapshot lúc đang xử lý dở:** dữ liệu của request đang chạy trông giống rò rỉ. Nên gọi `gc.collect()`, đợi lúc rảnh rồi mới so sánh.
+- **Chỉ chạy một vòng:** cache có giới hạn cũng tăng ở vòng đầu. Rò rỉ thật là thứ cứ tăng mãi qua nhiều vòng.
+- **Quên chi phí:** `start(25)` lưu 25 frame cho mỗi khối, làm chậm chương trình và tốn RAM. Chỉ nên bật khi chẩn đoán.
+- **Không thấy bộ nhớ ngoài Python:** tracemalloc không theo dõi phần do thư viện C (NumPy, Pillow...) tự cấp phát. Nó cũng không thấy phần bộ nhớ đã giải phóng mà bộ cấp phát vẫn giữ lại (phân mảnh). Vì vậy có thể gặp trường hợp heap theo tracemalloc đứng yên trong khi RSS của process vẫn tăng. Khi đó thủ phạm là bộ cấp phát, không phải code Python. Hãy so tracemalloc với RSS (`/proc/self/status`) trước khi kết luận có rò rỉ.
 
 ## 6. Câu hỏi ôn tập
 
 ### Câu 1
 
-Khi học “Learn to Use tracemalloc to understand memory usage and leaks”, thực hành nào giúp tránh kết luận sai nhất?
+`gc.get_objects()` thiếu thông tin gì so với tracemalloc?
 
-A. Chỉ chạy một lần trên máy của mình và coi đó là bằng chứng  
-B. Viết ví dụ tối thiểu, nêu rõ môi trường và kiểm tra lại với đầu vào biên  
-C. Bỏ qua cảnh báo của trình biên dịch hoặc công cụ  
-D. Sao chép mã mẫu mà không đọc tài liệu chính thức  
+A. Số lượng object đang sống  
+B. Nơi (dòng code, stack) đã tạo ra object  
+C. Kiểu của object  
+D. Danh sách object do GC theo dõi  
 
-**Đáp án:** B. **Giải thích:** Ví dụ tối thiểu kèm môi trường rõ ràng và kiểm thử biên giúp tái lập kết quả và phát hiện lỗi sớm.
+**Đáp án:** B. **Giải thích:** GC chỉ biết object nào đang sống. tracemalloc lưu cả traceback của lúc cấp phát.
 
 ### Câu 2
 
-Kết quả triển khai “Learn to Use tracemalloc to understand memory usage and leaks” nên được kiểm tra như thế nào?
+Muốn biết hàm nào gọi tới dòng cấp phát nhiều nhất, nên dùng tham số nào cho `compare_to`?
 
-A. Chỉ cần mã biên dịch được  
-B. Không cần kiểm thử vì mã chạy được  
-C. So sánh với kết quả mong đợi tính tay, test tự động và các trường hợp biên  
-D. Chỉ chạy trên dữ liệu nhỏ thuận lợi  
+A. `"filename"`  
+B. `"lineno"`  
+C. `"traceback"`  
+D. `"size"`  
 
-**Đáp án:** C. **Giải thích:** Test tự động và trường hợp biên phát hiện lỗi mà một lần chạy thuận lợi không thấy.
+**Đáp án:** C. **Giải thích:** `"traceback"` gom theo cả stack (tối đa số frame đã đặt ở `start(n)`).
 
 ### Câu 3
 
-Khi tối ưu liên quan đến “Learn to Use tracemalloc to understand memory usage and leaks”, nguyên tắc nào đúng?
+Heap theo tracemalloc gần như không đổi qua nhiều giờ, nhưng RSS của process tăng đều. Kết luận nào hợp lý nhất?
 
-A. Đo (profile/benchmark) trước, rồi mới tối ưu điểm nghẽn thật sự  
-B. Tối ưu mọi dòng mã ngay từ đầu  
-C. Chỉ tin vào cảm giác về tốc độ  
-D. Bỏ qua tính đúng đắn để đổi lấy tốc độ  
+A. Chắc chắn có rò rỉ trong code Python  
+B. Bộ nhớ đang bị giữ ngoài tầm nhìn của tracemalloc (thư viện C hoặc bộ cấp phát giữ lại vùng đã giải phóng)  
+C. tracemalloc bị lỗi  
+D. Cần tăng số frame trong `start()`  
 
-**Đáp án:** A. **Giải thích:** Số liệu đo cho biết đâu là điểm nghẽn; tối ưu không đo dễ tốn công mà không có hiệu quả.
+**Đáp án:** B. **Giải thích:** tracemalloc chỉ thấy khối do Python cấp phát còn đang sống.
 
 ### Câu 4
 
-Nếu “Learn to Use tracemalloc to understand memory usage and leaks” liên quan đến nhiều luồng, nhiều tiến trình hoặc truy cập đồng thời, điều nào phù hợp?
+Vì sao nên chạy đoạn code nghi ngờ nhiều vòng trước khi so snapshot?
 
-A. Giả định thứ tự thực thi luôn cố định  
-B. Chia sẻ dữ liệu có thể sửa đổi mà không đồng bộ  
-C. Dùng một lần chạy thành công để kết luận không có lỗi đồng thời  
-D. Xác định rõ dữ liệu chia sẻ, dùng cơ chế đồng bộ phù hợp và kiểm thử lặp lại nhiều lần  
+A. Để tracemalloc chạy nhanh hơn  
+B. Để phân biệt cache khởi tạo một lần với rò rỉ tăng mãi  
+C. Vì `compare_to` cần ít nhất ba snapshot  
+D. Không cần thiết  
 
-**Đáp án:** D. **Giải thích:** Lỗi đồng thời thường phụ thuộc thời điểm nên cần thiết kế đồng bộ rõ ràng và kiểm thử lặp lại.
-
-### Câu 5
-
-Điều nào phù hợp khi đưa “Learn to Use tracemalloc to understand memory usage and leaks” vào mã nguồn có thể bảo trì?
-
-A. Gộp mọi thứ vào một hàm lớn không có kiểm thử  
-B. Tách thành đơn vị nhỏ, có kiểm thử, ghi chú giả định và quản lý phiên bản  
-C. Bỏ qua tài liệu và cấu hình  
-D. Không ghi lại phiên bản công cụ  
-
-**Đáp án:** B. **Giải thích:** Mã chia nhỏ, có kiểm thử và ghi chú giả định dễ đọc, dễ sửa và dễ xác minh.
+**Đáp án:** B. **Giải thích:** Cache có giới hạn chỉ tăng đến một mức rồi dừng. Rò rỉ thì tăng theo số vòng.
 
 ## 7. Tổng kết
 
-**Learn to Use tracemalloc to understand memory usage and leaks** chỉ trở thành kỹ năng có thể dùng khi bạn giải thích được cơ chế, tự viết lại được ví dụ và biết giới hạn của nó. Hãy lưu mã nguồn, cấu hình môi trường và kết quả thử nghiệm cùng với bài học.
+Đo trước rồi mới đoán. Dùng `get_traced_memory()` để đo nhanh mức đỉnh, `compare_to("lineno")` để biết dòng nào tốn, và `compare_to("traceback")` để biết ai gọi tới. Luôn đối chiếu với RSS, vì tracemalloc chỉ thấy phần bộ nhớ của Python.
+
+## Nguồn
+
+- Code ví dụ chính thức của *Effective Python* bản 3, Item 115: https://github.com/bslatkin/effectivepython/tree/main/example_code/item_115/tracemalloc (Apache 2.0)
+- Tài liệu Python, `tracemalloc`: https://docs.python.org/3/library/tracemalloc.html
+- Trang sách: https://effectivepython.com

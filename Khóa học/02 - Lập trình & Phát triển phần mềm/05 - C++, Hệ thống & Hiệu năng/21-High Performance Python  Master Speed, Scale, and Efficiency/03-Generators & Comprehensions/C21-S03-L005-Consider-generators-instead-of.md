@@ -5,103 +5,143 @@
 **Thứ tự:** Bài 005 · **Loại mục Udemy:** VIDEO_LECTURE · **Thời lượng metadata:** 7.8 phút  
 **Trang khóa học:** https://www.udemy.com/course/writing-high-performance-python  
 
-> **Phạm vi:** Đây là tài liệu học bổ trợ bằng tiếng Việt, tự biên soạn theo tên mục trong đề cương Udemy và kiến thức chung. Không phải bản chép lời hoặc bản trích xuất nội dung video.
+> **Phạm vi:** Tên bài trùng với *Effective Python* (Brett Slatkin), bản 3, Item 43 "Consider Generators Instead of Returning Lists". Ghi chú này viết lại bằng lời của người học, dựa trên code ví dụ chính thức của sách (repo `bslatkin/effectivepython`, Apache 2.0). Số đo bộ nhớ là của Python 3.14.6, chạy lại ngày 2026-12-30. Đây không phải bản chép lời video hay trích sách.
 
 ## 1. Tóm tắt
 
-Hàm generator dùng yield thay vì trả về list đầy đủ nên tiết kiệm bộ nhớ và bắt đầu trả kết quả sớm. Phù hợp khi xử lý luồng dữ liệu lớn.
+Một hàm tạo dãy kết quả thường gom tất cả vào list rồi `return`. Cách đó có hai nhược điểm: code rối vì phải gọi `append` liên tục, và toàn bộ kết quả phải nằm trong RAM trước khi người gọi nhận được phần tử đầu tiên. Viết hàm thành generator bằng `yield` thì code gọn hơn, mỗi lần chỉ sinh một giá trị, và bộ nhớ không phụ thuộc vào kích thước đầu vào.
 
 ## 2. Mục tiêu học tập
 
-Sau bài học, bạn có thể:
+1. Chuyển một hàm trả về list sang hàm generator dùng `yield`.
+2. Giải thích vì sao generator giữ bộ nhớ ổn định với đầu vào lớn (file, luồng dữ liệu).
+3. Dùng `next()`, `list()` và `itertools.islice` với generator.
+4. Biết các bẫy: generator chỉ lặp được một lần và có trạng thái.
 
-1. Giải thích mục đích và thuật ngữ chính của **Consider generators instead of returning lists**.
-2. Mô tả giả định, dữ liệu đầu vào và kết quả cần quan sát.
-3. Triển khai hoặc kiểm tra một ví dụ nhỏ có thể tái lập.
-4. Nêu ít nhất hai trường hợp dẫn đến kết luận không đáng tin.
+## 3. Kiến thức cốt lõi
 
-## 3. Bối cảnh và kiến thức cốt lõi
+- Hàm có `yield` khi được gọi sẽ **không chạy ngay**. Nó trả về một iterator. Mỗi lần `next()`, hàm chạy tiếp đến lệnh `yield` kế tiếp, trả giá trị đó ra, rồi tạm dừng.
+- Không còn list tạm trong hàm, nên mỗi kết quả hiện ngay tại chỗ được tạo ra. Code dễ đọc hơn vì bớt các lệnh `result.append(...)`.
+- Cần list thì vẫn có: `list(gen)`. Nhưng làm vậy là lại nạp tất cả vào RAM.
+- Generator kết hợp tốt với dữ liệu đọc dần, như file đọc từng dòng hay socket. Người gọi chỉ lấy bao nhiêu cần bấy nhiêu (`itertools.islice`).
 
-Trong kỹ thuật phần mềm, một kỹ thuật chỉ hữu ích khi có định nghĩa rõ, đầu vào hợp lệ, tiêu chí đúng/sai và giới hạn áp dụng. Với chủ đề **Consider generators instead of returning lists**, cần tách ba câu hỏi: vấn đề nào đang được giải quyết; hành vi nào được bảo đảm; và phép đo hoặc bài kiểm thử nào xác nhận kết quả.
+## 4. Ví dụ thực hành
 
-Hàm generator dùng yield thay vì trả về list đầy đủ nên tiết kiệm bộ nhớ và bắt đầu trả kết quả sớm. Phù hợp khi xử lý luồng dữ liệu lớn.
+Code ví dụ chính thức (`example_code/item_043.py`, © Brett Slatkin, Pearson Education, Apache 2.0). Hàm tìm vị trí bắt đầu của từng từ, bản trả về list:
 
-## 4. Cách áp dụng và ví dụ thực hành
+```python
+def index_words(text):
+    result = []
+    if text:
+        result.append(0)
+    for index, letter in enumerate(text):
+        if letter == " ":
+            result.append(index + 1)
+    return result
+```
 
-**Bài toán:** Viết hàm generator đọc file lớn từng dòng và lọc dòng chứa từ khóa, thay vì trả về list.
+Bản generator, cùng kết quả nhưng gọn hơn:
 
-Quy trình đề xuất:
+```python
+def index_words_iter(text):
+    if text:
+        yield 0
+    for index, letter in enumerate(text):
+        if letter == " ":
+            yield index + 1
 
-1. Viết một ví dụ tối thiểu minh họa chủ đề và ghi rõ môi trường (phiên bản trình biên dịch/thư viện/hệ điều hành).
-2. Xác định đầu vào, đầu ra và hành vi mong đợi trước khi chạy.
-3. Xây dựng baseline đơn giản và so sánh với cách triển khai khác hoặc tài liệu chính thức.
-4. Kiểm tra trường hợp biên: đầu vào rỗng, giá trị lớn, lỗi tài nguyên, truy cập đồng thời nếu liên quan.
-5. Ghi lại kết quả, phép đo (thời gian, bộ nhớ) và những giả định chưa được kiểm chứng.
+it = index_words_iter(address)
+print(next(it))   # 0
+print(next(it))   # 5
+result = list(index_words_iter(address))   # cần list thì gọi list()
+```
 
-## 5. Những lỗi thường gặp
+Đọc file từng dòng nên bộ nhớ chỉ bằng một dòng, không phụ thuộc vào kích thước file:
 
-- Kết luận từ một lần chạy duy nhất, không lặp lại hoặc không thử trên nhiều cấu hình.
-- Bỏ qua lỗi tiềm ẩn như hành vi không xác định, điều kiện đua hoặc rò rỉ tài nguyên (khi áp dụng).
-- Tối ưu sớm khi chưa đo (profile/benchmark) để biết điểm nghẽn thật sự.
-- Sao chép ví dụ mà không hiểu giả định về phiên bản ngôn ngữ, thư viện hoặc hệ điều hành.
+```python
+import itertools
+
+def index_file(handle):
+    offset = 0
+    for line in handle:
+        if line:
+            yield offset
+        for letter in line:
+            offset += 1
+            if letter == " ":
+                yield offset
+
+with open("address.txt", "r") as f:
+    it = index_file(f)
+    results = itertools.islice(it, 0, 10)   # chỉ lấy 10 kết quả đầu
+    print(list(results))
+```
+
+**Tự đo:** lấy `max()` các vị trí trên một chuỗi khoảng 600 nghìn từ, đo mức đỉnh bằng `tracemalloc.get_traced_memory()`:
+
+```text
+index_words (list) -> max()              peak   23.34 MB
+index_words_iter (yield) -> max()        peak    0.00 MB
+```
+
+Bản list phải giữ khoảng 600 nghìn số nguyên cùng lúc. Bản generator chỉ giữ một số tại mỗi thời điểm.
+
+## 5. Lỗi thường gặp
+
+- **Lặp generator lần thứ hai:** lần sau nhận về rỗng mà không có lỗi nào báo.
+
+  ```python
+  it = index_words_iter("a b c")
+  list(it)   # [0, 2, 4]
+  list(it)   # []  (đã cạn)
+  ```
+
+  Hàm nào cần duyệt dữ liệu nhiều lần thì phải nhận một container, hoặc một đối tượng có `__iter__` trả iterator mới mỗi lần. Đây là nội dung bài "Be defensive" (Item 21).
+- **Gọi `list()` ngay sau generator:** mất hết lợi ích bộ nhớ. Chỉ nên làm khi thật sự cần đủ dữ liệu, như sắp xếp hoặc truy cập theo chỉ số.
+- **Generator giữ tài nguyên:** file hoặc kết nối mở bên trong generator chỉ đóng khi generator chạy hết hoặc bị đóng. Nên mở tài nguyên bằng `with` ở phía người gọi rồi truyền vào, như `index_file(handle)` ở trên.
+- **Nhầm rằng generator luôn nhanh hơn:** với dữ liệu nhỏ, list thường nhanh hơn một chút. Lợi ích chính của generator là bộ nhớ và việc trả kết quả sớm.
 
 ## 6. Câu hỏi ôn tập
 
 ### Câu 1
 
-Khi học “Consider generators instead of returning lists”, thực hành nào giúp tránh kết luận sai nhất?
+Khi gọi `index_words_iter(text)`, điều gì xảy ra ngay lập tức?
 
-A. Chỉ chạy một lần trên máy của mình và coi đó là bằng chứng  
-B. Viết ví dụ tối thiểu, nêu rõ môi trường và kiểm tra lại với đầu vào biên  
-C. Bỏ qua cảnh báo của trình biên dịch hoặc công cụ  
-D. Sao chép mã mẫu mà không đọc tài liệu chính thức  
+A. Hàm chạy hết và trả về list  
+B. Hàm trả về một iterator và chưa chạy dòng nào trong thân  
+C. Hàm in ra phần tử đầu tiên  
+D. Python báo lỗi vì thiếu `return`  
 
-**Đáp án:** B. **Giải thích:** Ví dụ tối thiểu kèm môi trường rõ ràng và kiểm thử biên giúp tái lập kết quả và phát hiện lỗi sớm.
+**Đáp án:** B. **Giải thích:** Thân hàm generator chỉ chạy khi gọi `next()` hoặc lặp bằng `for`.
 
 ### Câu 2
 
-Kết quả triển khai “Consider generators instead of returning lists” nên được kiểm tra như thế nào?
+Vì sao `index_file(handle)` dùng được với file hàng chục GB?
 
-A. Chỉ cần mã biên dịch được  
-B. Không cần kiểm thử vì mã chạy được  
-C. So sánh với kết quả mong đợi tính tay, test tự động và các trường hợp biên  
-D. Chỉ chạy trên dữ liệu nhỏ thuận lợi  
+A. Vì nó nén dữ liệu  
+B. Vì nó đọc từng dòng và `yield` từng vị trí, không giữ toàn bộ kết quả  
+C. Vì Python tự chuyển list sang đĩa  
+D. Vì `itertools` dùng ít RAM  
 
-**Đáp án:** C. **Giải thích:** Test tự động và trường hợp biên phát hiện lỗi mà một lần chạy thuận lợi không thấy.
+**Đáp án:** B. **Giải thích:** Mỗi thời điểm chỉ có một dòng và một giá trị trong RAM.
 
 ### Câu 3
 
-Khi tối ưu liên quan đến “Consider generators instead of returning lists”, nguyên tắc nào đúng?
+`it = index_words_iter("a b c")`, sau đó gọi `list(it)` hai lần. Lần thứ hai trả về gì?
 
-A. Đo (profile/benchmark) trước, rồi mới tối ưu điểm nghẽn thật sự  
-B. Tối ưu mọi dòng mã ngay từ đầu  
-C. Chỉ tin vào cảm giác về tốc độ  
-D. Bỏ qua tính đúng đắn để đổi lấy tốc độ  
+A. `[0, 2, 4]`  
+B. Lỗi `StopIteration`  
+C. `[]`  
+D. `None`  
 
-**Đáp án:** A. **Giải thích:** Số liệu đo cho biết đâu là điểm nghẽn; tối ưu không đo dễ tốn công mà không có hiệu quả.
-
-### Câu 4
-
-Nếu “Consider generators instead of returning lists” liên quan đến nhiều luồng, nhiều tiến trình hoặc truy cập đồng thời, điều nào phù hợp?
-
-A. Giả định thứ tự thực thi luôn cố định  
-B. Chia sẻ dữ liệu có thể sửa đổi mà không đồng bộ  
-C. Dùng một lần chạy thành công để kết luận không có lỗi đồng thời  
-D. Xác định rõ dữ liệu chia sẻ, dùng cơ chế đồng bộ phù hợp và kiểm thử lặp lại nhiều lần  
-
-**Đáp án:** D. **Giải thích:** Lỗi đồng thời thường phụ thuộc thời điểm nên cần thiết kế đồng bộ rõ ràng và kiểm thử lặp lại.
-
-### Câu 5
-
-Điều nào phù hợp khi đưa “Consider generators instead of returning lists” vào mã nguồn có thể bảo trì?
-
-A. Gộp mọi thứ vào một hàm lớn không có kiểm thử  
-B. Tách thành đơn vị nhỏ, có kiểm thử, ghi chú giả định và quản lý phiên bản  
-C. Bỏ qua tài liệu và cấu hình  
-D. Không ghi lại phiên bản công cụ  
-
-**Đáp án:** B. **Giải thích:** Mã chia nhỏ, có kiểm thử và ghi chú giả định dễ đọc, dễ sửa và dễ xác minh.
+**Đáp án:** C. **Giải thích:** Generator đã cạn sau lần đầu. Lặp tiếp chỉ ra dãy rỗng, không báo lỗi.
 
 ## 7. Tổng kết
 
-**Consider generators instead of returning lists** chỉ trở thành kỹ năng có thể dùng khi bạn giải thích được cơ chế, tự viết lại được ví dụ và biết giới hạn của nó. Hãy lưu mã nguồn, cấu hình môi trường và kết quả thử nghiệm cùng với bài học.
+Khi một hàm tạo ra một dãy kết quả, hãy cân nhắc `yield` trước `return list`. Code gọn hơn, bộ nhớ ổn định với đầu vào bất kỳ, và người gọi tự quyết định lấy bao nhiêu. Chỉ cần nhớ generator dùng một lần.
+
+## Nguồn
+
+- Code ví dụ chính thức của *Effective Python* bản 3, Item 43: https://github.com/bslatkin/effectivepython/blob/main/example_code/item_043.py (Apache 2.0)
+- Tài liệu Python, generator: https://docs.python.org/3/howto/functional.html#generators
+- Trang sách: https://effectivepython.com
