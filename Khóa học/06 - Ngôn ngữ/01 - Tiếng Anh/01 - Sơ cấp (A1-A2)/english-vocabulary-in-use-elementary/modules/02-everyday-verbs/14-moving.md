@@ -1,725 +1,408 @@
-﻿# Unit 14 — Moving: Động từ di chuyển và phương tiện
+---
+id: english-vocabulary-elementary--unit-14-moving
+title: "Unit 14 — Moving: Động từ di chuyển và phương tiện"
+description: "Dùng động từ chỉ sự di chuyển, nói về phương tiện, thời gian đến và kể lại hành trình bằng tiếng Anh."
+order: 14
+difficulty: beginner
+language: vi
+tags: [english, vocabulary, a1-a2, transport, past-simple]
+objectives:
+  - Phân biệt các động từ chỉ cách di chuyển và vai trò khi dùng phương tiện.
+  - Dùng đúng by, on foot, arrive in và arrive at.
+  - Kể lại một hành trình bằng hiện tại đơn và quá khứ đơn.
+assessment: true
+---
 
-> Module 02: Động từ trong đời sống Giáo trình: English Vocabulary in Use — Elementary Phạm vi: Unit 14, trang 32–33 (PDF trang 35–36) Trình độ: A1–A2 Hình thức: Học từ vựng · Phân biệt động từ · Giao tiếp · Luyện tập
+# Unit 14 — Moving: Động từ di chuyển và phương tiện
 
-## 1. Tổng quan bài học
+> [!SUMMARY] Tóm tắt
+> Bài học giúp bạn mô tả cách đi học, đi làm, bắt chuyến xe và đến nơi bằng tiếng Anh. Bạn cũng sẽ luyện cách diễn đạt khi đẩy, kéo, đưa hoặc mang đồ vật.
 
-Trong cuộc sống hằng ngày, chúng ta thường xuyên di chuyển từ nơi này đến nơi khác. Có khi chúng ta đi bộ (walk), chạy (run), đi xe đạp (ride a bike) hoặc đi bằng xe buýt (go by bus).
+## 1. Tổng quan
 
-Tuy nhiên, khi nói về việc di chuyển bằng tiếng Anh, chúng ta cần phân biệt hai điều:
+**Giáo trình:** English Vocabulary in Use — Elementary · **Phạm vi:** Unit 14, trang 32–33 theo ấn bản đang học · **Trình độ:** A1–A2.
 
-- Cách di chuyển: Đi bộ, chạy, nhảy, bơi, leo trèo hoặc sử dụng phương tiện.
-- Vai trò khi sử dụng phương tiện: Là hành khách, người điều khiển phương tiện hay người đang cưỡi xe hoặc động vật.
+**Moving** nghĩa là sự di chuyển hoặc đang di chuyển, tùy ngữ cảnh. Khi nói về một hành trình, tiếng Anh có nhiều cách diễn đạt. *I go to work by bus* cho biết phương tiện tôi sử dụng. *I drive to work* cho biết tôi trực tiếp lái xe đi làm.
 
-Ví dụ:
+Hãy học cả cụm từ và đặt chúng vào tình huống cụ thể. Ví dụ, *ride a bike* là đi xe đạp, còn *take a bus* là đi xe buýt.
 
-- I walk to school every day. — Tôi đi bộ đến trường mỗi ngày.
-- She rides a bike to work. — Cô ấy đạp xe đi làm.
-- My father drives a car. — Bố tôi lái ô tô.
-- We go to Hanoi by train. — Chúng tôi đến Hà Nội bằng tàu hỏa.
-- The train arrived on time. — Tàu đến đúng giờ.
+| Thông tin muốn nói | Câu tiếng Anh | Nghĩa |
+| --- | --- | --- |
+| Cách di chuyển | I walk to school. | Tôi đi bộ đến trường. |
+| Phương tiện | We go to Hanoi by train. | Chúng tôi đi Hà Nội bằng tàu hỏa. |
+| Người điều khiển | My father drives a car. | Bố tôi lái ô tô. |
+| Thời gian đến | The train arrived on time. | Tàu đã đến đúng giờ. |
 
-Điểm quan trọng là không dịch từng từ một cách máy móc. Chẳng hạn, tiếng Việt nói "đi xe buýt" và "đi xe đạp", nhưng tiếng Anh thường dùng take a bus và ride a bike.
+## 2. Mục tiêu học tập
 
-### Mục tiêu học tập
+Sau bài học, bạn có thể tự đánh dấu những việc đã làm được.
 
-Sau khi hoàn thành bài học, bạn có thể:
+- [ ] Dùng được *walk, jog, run, jump, swim, dance, climb* và *fall* trong câu.
+- [ ] Chọn được *go by, take, ride, drive* và *fly* theo tình huống.
+- [ ] Phân biệt *catch* và *miss* khi nói về chuyến xe.
+- [ ] Dùng đúng *arrive in, arrive at, on time* và *in time*.
+- [ ] Phân biệt *push, pull, pass* và *carry*.
+- [ ] Viết một đoạn ngắn về hành trình thường ngày và một việc đã xảy ra.
 
-1. Nhận diện và sử dụng các động từ chỉ sự di chuyển như walk, run, jump, swim, climb và fall.
-2. Phân biệt cách sử dụng go by, take, ride, drive và fly.
-3. Diễn đạt việc bắt kịp hoặc bỏ lỡ phương tiện bằng catch và miss.
-4. Sử dụng chính xác arrive in, arrive at và on time.
-5. Áp dụng các động từ push, pull, pass và carry trong tình huống thực tế.
-6. Chuyển đổi động từ sang quá khứ đơn và kể lại những hoạt động đã xảy ra.
+## 3. Kiến thức cần chuẩn bị
 
-## 2. Without transport — Di chuyển không sử dụng phương tiện
+Bạn nên biết đại từ *I, you, he, she, we, they* và cách tạo câu đơn như *I go to school*. Các dạng động từ cần dùng trong bài được giải thích ở mục 8.
 
-Khi không sử dụng xe cộ hay phương tiện giao thông, chúng ta có thể di chuyển bằng nhiều cách khác nhau.
+## 4. Thử đoán trước
 
-### 2.1. Các động từ di chuyển cơ bản
+1. Khi đi học bằng ô tô nhưng bố là người lái, bạn có thể nói *I go to school by car* không?
+2. Nếu xe buýt đã rời trạm trước khi bạn tới, bạn chọn *catch* hay *miss*?
+3. Bạn sẽ nói *arrive at Hanoi* hay *arrive in Hanoi*?
 
-| Động từ | Phiên âm | Nghĩa tiếng Việt  | Ví dụ                    |
-| ------- | -------- | ----------------- | ------------------------ |
-| walk    | /wɔːk/   | Đi bộ             | I walk to school.        |
-| run     | /rʌn/    | Chạy              | He runs very fast.       |
-| jump    | /dʒʌmp/  | Nhảy              | She jumps into the pool. |
-| dance   | /dɑːns/  | Nhảy múa          | They dance at parties.   |
-| swim    | /swɪm/   | Bơi               | I swim every morning.    |
-| jog     | /dʒɒɡ/   | Chạy bộ nhẹ nhàng | He jogs in the park.     |
-| climb   | /klaɪm/  | Leo, trèo         | We climb hills.          |
-| fall    | /fɔːl/   | Ngã, rơi          | She fell off her bike.   |
+Hãy ghi dự đoán rồi đối chiếu với các ví dụ bên dưới.
 
-Lưu ý: Phiên âm chủ yếu theo cách phát âm Anh–Anh.
+## 5. Động từ di chuyển không dùng phương tiện
 
-### 2.2. Phân biệt Walk, Jog và Run
+### 5.1. Từ vựng cơ bản
 
-Ba động từ này đều liên quan đến việc di chuyển bằng chân, nhưng khác nhau về hình thức và tốc độ.
+| Từ | Phiên âm Anh–Anh | Nghĩa | Ví dụ |
+| --- | --- | --- | --- |
+| **walk** | /wɔːk/ | đi bộ | I walk to school. |
+| **jog** | /dʒɒɡ/ | chạy bộ nhẹ nhàng | He jogs in the park. |
+| **run** | /rʌn/ | chạy | She can run fast. |
+| **jump** | /dʒʌmp/ | nhảy | The boy jumped into the pool. |
+| **swim** | /swɪm/ | bơi | I swim every morning. |
+| **dance** | /dɑːns/ | nhảy múa | They danced at the party. |
+| **climb** | /klaɪm/ | leo, trèo | We climb hills. |
+| **fall** | /fɔːl/ | ngã, rơi | She fell off her bike. |
 
-[An illustration shows characters of people walking down the street. Young woman are depicted in a side view, walking while isolated on a white background.](https://images.openai.com/static-rsc-4/hyI8hV-EuUD8tVHUSQgHLW9Qm-1tk0eNGWMmmIWJWmsjLD5Ww7dM3Gd1lp32BRX0gkPW8_lxo4nuseHA4NsVccI1n43rYMsIpf7fBLp_3qfNCOm_C4b60H0FJe2-w9KDFuoYo0eqk_W8J4zPsEOfwyiyhk-L5EwAX5h1HCvwkuSUXI3LTckA9m8pIT2E1pLk?purpose=inline)
+Chữ **b** trong *climb* không được phát âm. Bạn có thể nghe thêm cách đọc từng từ ở [Cambridge Dictionary](https://dictionary.cambridge.org/).
 
-Walk
+### 5.2. Phân biệt walk, jog và run
 
-Đi bộ
+| Động từ | Cách dùng | Ví dụ và nghĩa |
+| --- | --- | --- |
+| *walk* | Đi bộ để di chuyển hoặc vận động | I walk to work. — Tôi đi bộ đến chỗ làm. |
+| *jog* | Chạy bộ với nhịp độ thường nhẹ hoặc vừa phải, hay dùng khi tập thể dục | Jack jogs around the park. — Jack chạy bộ quanh công viên. |
+| *run* | Chạy nói chung, có thể nhanh hoặc chậm | James runs very fast. — James chạy rất nhanh. |
 
-[Young Japanese Woman Running in Side View](https://images.openai.com/static-rsc-4/Fc09JniDYtipcWRwaAzhGdVggL11AnW3xL73GNn5eCCQGPMU5NJ-OkQe0dbRWq7zZnyjYw-0vb-Ux9U12jHD3ZKu_GtYUXy8IjpT-DO4RbB2os3h-BUeEs9NKb8MTLsXkuLem19g2z70nkY9SWdlf301DHhgfTYuMXw9DsSdj0I_ifeh6sS8GLNVLSJXQG0k?purpose=inline)
+![Biểu tượng người đi bộ](https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Person_walking_Pinhead_icon.svg/500px-Person_walking_Pinhead_icon.svg.png)
 
-Jog
+*Walk — đi bộ.* [Hình Pinhead trên Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Person_walking_Pinhead_icon.svg).
 
-Chạy bộ nhẹ nhàng
+![Biểu tượng người chạy](https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Person_running_Pinhead_icon.svg/500px-Person_running_Pinhead_icon.svg.png)
 
-[Running young man](https://images.openai.com/static-rsc-4/rfQFcxbBi30Z5nIqgjbb2Y0cKO-K_OTOmfoysVVy42V2u6E8f-52I4jGA2pInr_OuTJWrvw5dlw_AVxpA4MupJP_Ri5LqeIF74CTFW0vE82JRNpdIYHo5pHR3bYm3LRhbPUGOcIg0kHXyq1qtYWGYzDuCB1p8byQajblS7m16mHaKf4H6ywLR20fMexoT5Ol?purpose=inline)
+*Run — chạy.* [Hình Pinhead trên Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Person_running_Pinhead_icon.svg). Hình chạy không xác định tốc độ. Khi nói *jog*, ngữ cảnh thường gợi ý việc chạy nhẹ để tập luyện.
 
-Run
+### 5.3. Jump, swim, dance và climb
 
-Chạy
+![Biểu tượng người bơi trong nước](https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Person_swimming_in_water_Pinhead_icon.svg/500px-Person_swimming_in_water_Pinhead_icon.svg.png)
 
-Walk — Đi bộ
+*Swim — bơi.* [Hình Pinhead trên Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Person_swimming_in_water_Pinhead_icon.svg).
 
-> I walk to work every morning.
+- *Jump into the pool* — nhảy xuống bể bơi. *The child jumps into the pool.* — Đứa trẻ nhảy xuống bể bơi.
+- *Swim across the pool* — bơi qua bể. *Jane swims across the pool.* — Jane bơi qua bể.
+- *Dance at a party* — nhảy múa tại bữa tiệc. *We danced at the party.* — Chúng tôi đã nhảy múa tại bữa tiệc.
+- *Climb a hill* — leo đồi. *They like climbing hills.* — Họ thích leo đồi.
 
-Tôi đi bộ đến chỗ làm mỗi sáng.
+### 5.4. Fall và các cụm thường gặp
 
-Jog — Chạy bộ nhẹ nhàng
+*Fall* diễn tả việc ngã hoặc rơi. Dùng *off* khi rơi khỏi một vật và *into* khi rơi vào bên trong một nơi.
 
-> Jack likes jogging round the park.
+| Cụm từ | Nghĩa |
+| --- | --- |
+| *fall down* | ngã xuống |
+| *fall off a bike* | ngã khỏi xe đạp |
+| *fall into the water* | rơi xuống nước |
+| *fall over* | ngã nhào, vấp ngã |
 
-Jack thích chạy bộ quanh công viên.
+*Fall* là động từ bất quy tắc, với ba dạng **fall → fell → fallen**. Trong câu kể quá khứ đơn, dùng *fell*.
 
-Run — Chạy
+## 6. Nói về phương tiện giao thông
 
-> James can run very fast.
+### 6.1. Go by và on foot
 
-James có thể chạy rất nhanh.
+Dùng **go by + tên phương tiện** để nói cách di chuyển nói chung. Có thể thay *go* bằng *travel* hoặc chia *go* theo chủ ngữ và thời gian.
 
-Jog thường chỉ hoạt động chạy bộ để tập thể dục với nhịp độ vừa phải. Run có nghĩa rộng hơn, có thể là chạy thể dục hoặc chạy rất nhanh.
+| Cụm từ | Nghĩa |
+| --- | --- |
+| *by car* | bằng ô tô |
+| *by bus* | bằng xe buýt |
+| *by train* | bằng tàu hỏa |
+| *by plane* | bằng máy bay |
+| *by bike* | bằng xe đạp |
+| *by motorbike* | bằng xe máy |
+| *by ship* | bằng tàu thủy |
+| *by taxi* | bằng taxi |
+| *by underground* | bằng tàu điện ngầm |
 
-### 2.3. Jump, Swim, Dance và Climb
+*She goes to work by bike.* — Cô ấy đi làm bằng xe đạp. *We went to London by plane.* — Chúng tôi đã đến London bằng máy bay.
 
-Jump — Nhảy
+Trong cấu trúc chỉ phương thức đi lại này, không đặt *a, an, the* giữa *by* và tên phương tiện. Với việc đi bộ, dùng **on foot**.
 
-Diễn tả chuyển động bật người lên khỏi mặt đất hoặc nhảy vào một vị trí nào đó.
+| Cách nói cần tránh trong ngữ cảnh này | Cách nói phù hợp |
+| --- | --- |
+| I go by a car. | I go by car. |
+| We travel by the train. | We travel by train. |
+| They go by foot. | They go on foot. |
 
-> The boy jumped into the swimming pool.
+Khi nói đang ở trên một phương tiện cụ thể, bạn có thể dùng *on the bus* hoặc *in the car*. Ví dụ, *I left my bag on the bus* nghĩa là tôi để quên túi trên xe buýt.
 
-Cậu bé nhảy xuống bể bơi.
+### 6.2. Take, ride, drive và fly
 
-Swim — Bơi
+![Biểu tượng xe buýt](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Bus_Pinhead_icon.svg/500px-Bus_Pinhead_icon.svg.png)
 
-Di chuyển trong nước bằng cách sử dụng tay và chân.
+*Take a bus — đi xe buýt.* [Hình Pinhead trên Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bus_Pinhead_icon.svg).
 
-> Jane swims ten lengths of the swimming pool every morning.
+**Take** thường dùng khi nói về việc đi một chuyến xe buýt, tàu hoặc taxi. Dùng mạo từ hay từ sở hữu phù hợp với danh từ đi sau.
 
-Jane bơi mười lượt chiều dài bể bơi mỗi sáng.
+- *I take a bus to work.* — Tôi đi xe buýt đến chỗ làm.
+- *We took a taxi to the airport.* — Chúng tôi đã đi taxi đến sân bay.
+- *She takes the underground to work.* — Cô ấy đi tàu điện ngầm đến chỗ làm.
 
-Dance — Nhảy múa
+![Biểu tượng xe đạp](https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Bicycle_Pinhead_icon.svg/500px-Bicycle_Pinhead_icon.svg.png)
 
-Di chuyển cơ thể theo nhạc hoặc tiết tấu.
+*Ride a bike — đi xe đạp.* [Hình Pinhead trên Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bicycle_Pinhead_icon.svg).
 
-> Everyone danced at the party last night.
+**Ride** thường đi với xe đạp, xe máy hoặc động vật có thể cưỡi. *Can you ride a motorbike?* — Bạn có biết đi xe máy không? *He likes riding horses.* — Anh ấy thích cưỡi ngựa. Trong tiếng Anh–Mỹ, *ride* còn có thể dùng khi nói về việc đi với tư cách hành khách, chẳng hạn *ride the bus*.
 
-Mọi người đã nhảy múa tại bữa tiệc tối qua.
+**Drive** nhấn mạnh việc trực tiếp điều khiển ô tô, xe buýt hoặc xe tải. *My father drives a car.* — Bố tôi lái ô tô. *She drove to work yesterday.* — Hôm qua cô ấy lái xe đi làm. Trong tiếng Anh–Anh, *drive a train* cũng là cách nói thông dụng khi nói về người lái tàu.
 
-Climb — Leo, trèo
+**Fly** có thể chỉ việc bay đến một nơi hoặc điều khiển máy bay. *We flew to Istanbul.* — Chúng tôi đã bay đến Istanbul. *The pilot flies a plane.* — Phi công điều khiển máy bay.
 
-Di chuyển lên cao, chẳng hạn leo núi, leo đồi hoặc trèo cây.
+### 6.3. Chọn cách diễn đạt theo ý muốn nói
 
-> Robert loves climbing hills.
+Sơ đồ giúp chọn cụm từ phù hợp với thông tin cần truyền đạt. Một tình huống có thể diễn đạt bằng nhiều câu tùy điều bạn muốn nhấn mạnh.
 
-Robert thích leo đồi.
+```mermaid
+flowchart TD
+    A["Muốn mô tả việc di chuyển"] --> B{"Muốn nhấn mạnh điều gì?"}
+    B --> C["Phương tiện: go by train"]
+    B --> D["Đi một chuyến: take a bus"]
+    B --> E["Đi xe đạp: ride a bike"]
+    B --> F["Trực tiếp lái: drive a car"]
+    B --> G["Bay: fly to Hanoi"]
+```
 
-### 2.4. Fall — Ngã, rơi
+*I go to work by car* chỉ cho biết tôi đi làm bằng ô tô. *I drive to work* cho biết tôi là người lái. Tương tự, *fly to Hanoi* có thể dùng cho hành khách hoặc phi công, còn *fly a plane* chỉ việc điều khiển máy bay.
 
-Fall diễn tả việc bị ngã hoặc rơi xuống.
+> [!TIP] Học theo cụm
+> Hãy ghi nhớ *by bus*, *take a bus*, *ride a bike* và *drive a car* cùng với một câu ví dụ. Khi cần nói, bạn sẽ dễ chọn đúng động từ hơn.
 
-Ví dụ:
+## 7. Catch, miss và arrive
 
-> The old lady fell on her way home and broke her arm.
+### 7.1. Bắt kịp hay bỏ lỡ
 
-Bà cụ bị ngã trên đường về nhà và gãy tay.
+**Catch** dùng khi bạn kịp lên chuyến xe, tàu hoặc máy bay. **Miss** dùng khi bạn không kịp chuyến đã định. Các cụm thường gặp gồm *catch the bus*, *catch a train*, *miss the flight* và *miss my bus*.
 
-Một số cụm từ thường gặp:
+- *I catch the bus at seven every morning.* — Tôi bắt xe buýt lúc 7 giờ mỗi sáng.
+- *She caught the train just in time.* — Cô ấy vừa kịp chuyến tàu.
+- *He missed his train because he was late.* — Anh ấy lỡ chuyến tàu vì đến muộn.
 
-| Cụm từ              | Nghĩa           |
-| ------------------- | --------------- |
-| fall down           | Ngã xuống       |
-| fall off a bike     | Ngã khỏi xe đạp |
-| fall into the water | Rơi xuống nước  |
-| fall over           | Ngã, vấp ngã    |
+```mermaid
+flowchart TD
+    A["Đến trạm để đi xe"] --> B{"Còn kịp lên chuyến dự định?"}
+    B -->|"Có"| C["catch the bus"]
+    B -->|"Không"| D["miss the bus"]
+```
 
-Lưu ý: Fall là động từ bất quy tắc:
+Ở quá khứ đơn, *catch* đổi thành **caught**, còn *miss* đổi thành **missed**.
 
-fall → fell → fallen
+### 7.2. Arrive in và arrive at
 
-## 3. Transport — Di chuyển bằng phương tiện giao thông
+**Arrive in** thường đi với thành phố, quốc gia hoặc khu vực rộng. **Arrive at** thường đi với một địa điểm được xem như điểm đến cụ thể, chẳng hạn nhà ga hoặc sân bay.
 
-Trong tiếng Anh, có nhiều cách nói về việc sử dụng phương tiện. Việc lựa chọn động từ phụ thuộc vào điều bạn muốn nhấn mạnh: phương tiện di chuyển, hành động sử dụng phương tiện hay người điều khiển phương tiện.
+| Cấu trúc | Ví dụ | Nghĩa |
+| --- | --- | --- |
+| *arrive in + thành phố* | We arrived in Hanoi. | Chúng tôi đã đến Hà Nội. |
+| *arrive in + quốc gia* | She arrived in Japan. | Cô ấy đã đến Nhật Bản. |
+| *arrive at + địa điểm* | He arrived at the station. | Anh ấy đã đến nhà ga. |
+| *arrive at + địa điểm* | We arrived at the airport. | Chúng tôi đã đến sân bay. |
+| *arrive at school* | I arrived at school at eight. | Tôi đến trường lúc 8 giờ. |
 
-### 3.1. Go by — Đi bằng phương tiện nào
+Thông thường không dùng *arrive to* trước tên địa điểm. Với *home*, cách nói thường gặp là *arrive home*, không có giới từ.
 
-Sử dụng go by + phương tiện khi muốn cho biết cách di chuyển từ địa điểm này đến địa điểm khác.
+### 7.3. On time, in time và late
 
-Cấu trúc:
+*On time* nghĩa là đúng giờ dự kiến. *In time* nghĩa là đủ sớm để làm việc gì đó. *Late* nghĩa là muộn so với thời điểm dự kiến.
 
-`S + go/goes/went + ... + by + phương tiện`
+| Cụm | Ví dụ | Ý nghĩa |
+| --- | --- | --- |
+| *on time* | The train arrived on time. | Tàu đến đúng lịch. |
+| *in time to…* | We arrived in time to catch the train. | Chúng tôi đến đủ sớm để kịp tàu. |
+| *late* | The bus arrived late. | Xe buýt đến muộn. |
 
-| Cụm từ         | Nghĩa tiếng Việt   |
-| -------------- | ------------------ |
-| by car         | Bằng ô tô          |
-| by bus         | Bằng xe buýt       |
-| by train       | Bằng tàu hỏa       |
-| by plane       | Bằng máy bay       |
-| by bike        | Bằng xe đạp        |
-| by motorbike   | Bằng xe máy        |
-| by ship        | Bằng tàu thủy      |
-| by taxi        | Bằng taxi          |
-| by underground | Bằng tàu điện ngầm |
+Ví dụ, nếu tàu dự kiến rời ga lúc 8 giờ và bạn đến lúc 7 giờ 50, bạn có thể nói *I arrived in time to catch the train*. Câu này cho biết bạn đến đủ sớm để kịp tàu.
 
-Ví dụ:
+### 7.4. Đọc biểu đồ thời gian
 
-> I go to school by bus.
+Biểu đồ dưới đây dùng số liệu giả định cho cùng một hành trình. Độ dài cột biểu thị số phút di chuyển trong ví dụ.
 
-Tôi đến trường bằng xe buýt.
+```mermaid
+xychart-beta
+    title "Thời gian hành trình giả định"
+    x-axis ["Đi bộ", "Xe đạp", "Xe buýt"]
+    y-axis "Phút" 0 --> 60
+    bar [50, 25, 35]
+```
 
-> We went to London by plane.
+Trong ví dụ, đi xe đạp mất 25 phút và đi xe buýt mất 35 phút. Bạn có thể nói *The bus takes thirty-five minutes* — Đi xe buýt mất 35 phút. Thời gian thực tế phụ thuộc tuyến đường và điều kiện giao thông.
 
-Chúng tôi đã đến London bằng máy bay.
+## 8. Di chuyển đồ vật và ngữ pháp ứng dụng
 
-> She goes to work by bike.
+### 8.1. Push, pull, pass và carry
 
-Cô ấy đi làm bằng xe đạp.
+| Động từ | Khi dùng | Ví dụ |
+| --- | --- | --- |
+| **push** | đẩy vật theo hướng tác dụng lực | Push the door, please. — Vui lòng đẩy cửa. |
+| **pull** | kéo vật về phía mình hoặc theo hướng kéo | Pull the door to open it. — Kéo cửa để mở. |
+| **pass** | đưa hoặc chuyền cho người khác | Please pass the salt. — Làm ơn đưa lọ muối. |
+| **carry** | mang, xách hoặc vác trong khi di chuyển | She is carrying a bag. — Cô ấy đang xách túi. |
 
-Quy tắc quan trọng: Không sử dụng a, an, the ngay sau by trong cách nói chung về phương tiện.
+Với *pass*, bạn có thể đặt người nhận trước đồ vật hoặc dùng *to* trước người nhận.
 
-| Sai          | Đúng     |
-| ------------ | -------- |
-| by a car     | by car   |
-| by a bus     | by bus   |
-| by the train | by train |
-| by a plane   | by plane |
+- *Pass me the book.* — Đưa tôi cuốn sách.
+- *Pass the book to me.* — Đưa cuốn sách cho tôi.
 
-Ngoài ra, khi muốn nói đi bộ, chúng ta dùng on foot, không dùng by foot trong cách diễn đạt thông thường.
+*Can I help you carry your luggage?* là lời đề nghị giúp mang hành lý. *Luggage* thường là danh từ không đếm được. Khi muốn nói một kiện hành lý, dùng *a piece of luggage*.
 
-> We go to school on foot.
+### 8.2. Hiện tại đơn và động từ chỉ sở thích
 
-Chúng tôi đi bộ đến trường.
+Dùng hiện tại đơn để nói về thói quen. Với *he, she, it* trong câu khẳng định, động từ thường thêm *-s* hoặc *-es*.
 
-### 3.2. Take — Đi bằng một phương tiện
+- *I walk to school every day.* — Tôi đi bộ đến trường mỗi ngày.
+- *She walks to school every day.* — Cô ấy đi bộ đến trường mỗi ngày.
+- *He catches the bus at seven.* — Anh ấy bắt xe buýt lúc 7 giờ.
 
-Take thường được sử dụng khi nói đến việc đi bằng phương tiện công cộng hoặc taxi.
+Sau *enjoy*, dùng động từ dạng *-ing*. Sau *like* và *love*, có thể dùng dạng *-ing* hoặc *to + động từ* trong nhiều ngữ cảnh.
 
-| Cụm từ               | Nghĩa            |
-| -------------------- | ---------------- |
-| take a bus           | Đi xe buýt       |
-| take a train         | Đi tàu hỏa       |
-| take a taxi          | Đi taxi          |
-| take a plane         | Đi máy bay       |
-| take the underground | Đi tàu điện ngầm |
+| Cấu trúc | Ví dụ |
+| --- | --- |
+| *enjoy + V-ing* | I enjoy swimming. — Tôi thích bơi. |
+| *like + V-ing / to + V* | Jack likes jogging. — Jack thích chạy bộ. |
+| *love + V-ing / to + V* | Robert loves climbing hills. — Robert rất thích leo đồi. |
+| *can + động từ nguyên mẫu* | She can run fast. — Cô ấy có thể chạy nhanh. |
 
-Ví dụ:
+### 8.3. Quá khứ đơn và động từ bất quy tắc
 
-> I take a bus to work every day.
+Dùng quá khứ đơn để kể một việc đã xảy ra, chẳng hạn *I missed the bus yesterday*. Với động từ bất quy tắc, cần nhớ dạng quá khứ. Cột quá khứ phân từ dùng trong những cấu trúc như *have + V3*.
 
-Tôi đi xe buýt đến chỗ làm mỗi ngày.
+| Nguyên mẫu | Quá khứ đơn | Quá khứ phân từ | Nghĩa |
+| --- | --- | --- | --- |
+| walk | walked | walked | đi bộ |
+| jog | jogged | jogged | chạy bộ |
+| jump | jumped | jumped | nhảy |
+| dance | danced | danced | nhảy múa |
+| swim | swam | swum | bơi |
+| run | ran | run | chạy |
+| climb | climbed | climbed | leo |
+| fall | fell | fallen | ngã, rơi |
+| drive | drove | driven | lái |
+| ride | rode | ridden | đi xe, cưỡi |
+| fly | flew | flown | bay |
+| go | went | gone | đi |
+| take | took | taken | đi bằng, lấy |
+| catch | caught | caught | bắt kịp |
+| miss | missed | missed | bỏ lỡ |
+| arrive | arrived | arrived | đến nơi |
+| carry | carried | carried | mang, xách |
 
-> She takes the underground to work.
+### 8.4. Ví dụ chuyển câu sang quá khứ
 
-Cô ấy đi tàu điện ngầm đến chỗ làm.
+**Bài toán** Hãy đổi *She takes a taxi to work every day* thành câu kể về hôm qua.
 
-> We took a taxi to the airport.
+1. Xác định hành động chính là *takes*.
+2. Đổi *take* sang dạng quá khứ *took*.
+3. Thay *every day* bằng *yesterday* để chỉ một lần đã xảy ra.
 
-Chúng tôi đã đi taxi đến sân bay.
+Kết quả là *She took a taxi to work yesterday.* — Hôm qua cô ấy đã đi taxi đến chỗ làm.
 
-Trong ngữ cảnh này, take không có nghĩa là "cầm" hay "mang", mà là sử dụng một phương tiện để di chuyển.
+Với câu phủ định và câu hỏi có *did*, động từ chính trở về nguyên mẫu. *She did not take a taxi* và *Did she take a taxi?* đều dùng *take*.
 
-### 3.3. Ride — Đi xe hoặc cưỡi
+## 9. Đọc hiểu — How I Go to Work
 
-Ride được sử dụng phổ biến với xe đạp, xe máy và động vật có thể cưỡi.
+Đọc đoạn văn và tìm các cụm chỉ phương tiện, thời gian và hành động đã xảy ra.
 
-| Cụm từ           | Nghĩa     |
-| ---------------- | --------- |
-| ride a bicycle   | Đi xe đạp |
-| ride a bike      | Đi xe đạp |
-| ride a motorbike | Đi xe máy |
-| ride a horse     | Cưỡi ngựa |
-| ride an elephant | Cưỡi voi  |
-
-Ví dụ:
-
-> Can you ride a motorbike?
-
-Bạn có biết đi xe máy không?
-
-> My sister rides her bike to school.
-
-Em gái tôi đi xe đạp đến trường.
-
-> He likes riding horses.
-
-Anh ấy thích cưỡi ngựa.
-
-Lưu ý: Trong một số ngữ cảnh, ride cũng được sử dụng với xe buýt, ô tô và tàu hỏa, đặc biệt trong tiếng Anh–Mỹ. Tuy nhiên, để phân biệt các cấu trúc cơ bản ở trình độ A1–A2, hãy ghi nhớ ride a bike/horse trước.
-
-### 3.4. Drive — Lái, điều khiển phương tiện
-
-Drive nhấn mạnh người trực tiếp điều khiển phương tiện, đặc biệt là phương tiện có động cơ.
-
-| Cụm từ        | Nghĩa       |
-| ------------- | ----------- |
-| drive a car   | Lái ô tô    |
-| drive a bus   | Lái xe buýt |
-| drive a train | Lái tàu hỏa |
-| drive a lorry | Lái xe tải  |
-
-Ví dụ:
-
-> My father drives a car.
-
-Bố tôi lái ô tô.
-
-> He works for a railway company. He drives a train.
-
-Anh ấy làm việc cho một công ty đường sắt. Anh ấy lái tàu hỏa.
-
-> She drove to work yesterday.
-
-Hôm qua cô ấy đã lái xe đi làm.
-
-So sánh:
-
-- I go to work by car. — Tôi đi làm bằng ô tô.
-- I drive to work. — Tôi tự lái xe đi làm.
-
-Câu thứ nhất chỉ phương tiện, không xác định người cầm lái. Câu thứ hai cho biết người nói là người lái xe.
-
-### 3.5. Fly — Bay hoặc điều khiển máy bay
-
-Fly có thể mô tả việc di chuyển bằng đường hàng không hoặc hành động điều khiển máy bay.
-
-Ví dụ:
-
-> The pilot flies a plane.
-
-Phi công điều khiển máy bay.
-
-> We flew to Istanbul.
-
-Chúng tôi đã bay đến Istanbul.
-
-Phân biệt:
-
-- Fly a plane: Điều khiển máy bay.
-- Fly to London: Bay đến London, không nhất thiết là người lái máy bay.
-- Go by plane: Di chuyển bằng máy bay.
-
-### 3.6. Sơ đồ lựa chọn động từ theo phương tiện
-
-DI CHUYỂN — TRANSPORT
-
-Chọn động từ theo điều muốn diễn đạt
-
-GO BY
-
-Nhấn mạnh phương tiện
-
-go by train
-
-Đi bằng tàu hỏa
-
-TAKE
-
-Sử dụng phương tiện
-
-take a bus
-
-Đi xe buýt
-
-RIDE
-
-Đi xe đạp hoặc cưỡi
-
-ride a bike
-
-Đi xe đạp
-
-DRIVE
-
-Trực tiếp điều khiển
-
-drive a car
-
-Lái ô tô
-
-FLY
-
-Bay đến một nơi hoặc điều khiển máy bay
-
-fly to Paris · fly a plane
-
-Hãy ghi nhớ cả cụm từ thay vì chỉ nhớ một động từ riêng lẻ. Cách này giúp tránh nhầm lẫn khi nói về các phương tiện khác nhau.
-
-## 4. Catch, Miss và Arrive — Bắt kịp, lỡ và đến nơi
-
-### 4.1. Catch — Bắt kịp phương tiện
-
-Khi bạn đến đúng lúc và lên được xe buýt, tàu hỏa hoặc máy bay theo dự định, có thể sử dụng catch.
-
-Cấu trúc:
-
-`catch + a/the + phương tiện`
-
-Ví dụ:
-
-> I catch the bus at seven every morning.
-
-Tôi bắt xe buýt lúc 7 giờ mỗi sáng.
-
-> She caught the train just in time.
-
-Cô ấy đã kịp chuyến tàu ngay sát giờ.
-
-Trong ngữ cảnh này, catch không có nghĩa là "bắt giữ" mà là bắt kịp chuyến xe, tàu hoặc máy bay.
-
-### 4.2. Miss — Bỏ lỡ phương tiện
-
-Miss có nghĩa là không kịp sử dụng một chuyến xe, tàu hoặc máy bay theo dự định.
-
-Ví dụ:
-
-> I missed the bus this morning.
-
-Sáng nay tôi đã lỡ xe buýt.
-
-> He missed his train because he was late.
-
-Anh ấy lỡ chuyến tàu vì đến muộn.
-
-So sánh:
-
-| Catch               | Miss               |
-| ------------------- | ------------------ |
-| Bắt kịp phương tiện | Bỏ lỡ phương tiện  |
-| I caught the bus.   | I missed the bus.  |
-| Tôi đã kịp xe buýt. | Tôi đã lỡ xe buýt. |
-
-### 4.3. Arrive — Đến nơi
-
-Arrive diễn tả việc đến một địa điểm sau khi di chuyển.
-
-Hai cấu trúc quan trọng:
-
-`arrive at + địa điểm cụ thể`
-
-`arrive in + thành phố/quốc gia`
-
-| Cấu trúc              | Ví dụ        |
-| --------------------- | ------------ |
-| arrive at the station | Đến nhà ga   |
-| arrive at the airport | Đến sân bay  |
-| arrive at school      | Đến trường   |
-| arrive in Hanoi       | Đến Hà Nội   |
-| arrive in Japan       | Đến Nhật Bản |
-| arrive in London      | Đến London   |
-
-Ví dụ:
-
-> The train arrived in Tokyo on time.
-
-Tàu đã đến Tokyo đúng giờ.
-
-> We arrived at the airport at nine.
-
-Chúng tôi đến sân bay lúc 9 giờ.
-
-Thông thường, không dùng arrive to khi nói đến địa điểm đến.
-
-### 4.4. On time và Late
-
-| Cụm từ         | Ý nghĩa                  |
-| -------------- | ------------------------ |
-| on time        | Đúng giờ theo lịch trình |
-| late           | Muộn, trễ giờ            |
-| arrive on time | Đến đúng giờ             |
-| arrive late    | Đến muộn                 |
-
-Ví dụ:
-
-> The plane arrived on time.
-
-Máy bay đã đến đúng giờ.
-
-> The train arrived late at Heathrow.
-
-Tàu đã đến Heathrow muộn.
-
-Phân biệt thêm: On time nghĩa là đúng theo giờ dự kiến, còn in time nghĩa là đủ sớm để kịp làm một việc nào đó.
-
-Ví dụ:
-
-> We arrived at the station in time to catch the train.
-
-Chúng tôi đến nhà ga đủ sớm để kịp chuyến tàu.
-
-## 5. Moving objects — Di chuyển đồ vật
-
-Không chỉ con người và phương tiện mới có thể di chuyển. Trong cuộc sống, chúng ta cũng thường xuyên đẩy, kéo, chuyền hoặc mang đồ vật.
-
-### 5.1. Push — Đẩy
-
-Push diễn tả việc tác dụng lực để đẩy một vật ra xa.
-
-> Push the door, please.
-
-Vui lòng đẩy cửa.
-
-> He pushed the table towards the wall.
-
-Anh ấy đẩy chiếc bàn về phía bức tường.
-
-### 5.2. Pull — Kéo
-
-Pull diễn tả việc dùng lực kéo một vật về phía mình hoặc theo hướng tác dụng lực.
-
-> Pull the door to open it.
-
-Kéo cửa để mở.
-
-> She pulled her suitcase.
-
-Cô ấy kéo vali của mình.
-
-### 5.3. Pass — Chuyền, đưa cho người khác
-
-Pass thường được sử dụng khi chuyển đồ vật từ người này sang người khác.
-
-Ví dụ:
-
-> Please pass the salt.
-
-Làm ơn đưa cho tôi lọ muối.
-
-> Can you pass me the sugar?
-
-Bạn có thể đưa cho tôi đường không?
-
-Hai cấu trúc thường gặp:
-
-- pass someone something
-- pass something to someone
-
-Ví dụ:
-
-> Pass me the book.
-
-Đưa tôi cuốn sách.
-
-> Pass the book to me.
-
-Đưa cuốn sách cho tôi.
-
-### 5.4. Carry — Mang, xách, vác
-
-Carry diễn tả việc giữ hoặc mang một vật trong khi di chuyển.
-
-Ví dụ:
-
-> Can I help you carry your luggage?
-
-Tôi có thể giúp bạn mang hành lý không?
-
-> She is carrying a heavy bag.
-
-Cô ấy đang xách một chiếc túi nặng.
-
-### 5.5. So sánh bốn động từ
-
-| Động từ | Ý nghĩa     | Ví dụ              |
-| ------- | ----------- | ------------------ |
-| push    | Đẩy         | Push the door.     |
-| pull    | Kéo         | Pull the door.     |
-| pass    | Chuyền, đưa | Pass the salt.     |
-| carry   | Mang, xách  | Carry the luggage. |
-
-Điểm dễ nhầm:
-
-- Push và pull diễn tả hướng tác dụng lực.
-- Pass nhấn mạnh việc chuyển đồ vật cho người khác.
-- Carry nhấn mạnh việc mang theo hoặc nâng đỡ đồ vật khi di chuyển.
-
-## 6. Ngữ pháp ứng dụng — Dạng động từ và thì quá khứ
-
-### 6.1. Động từ trong thì hiện tại đơn
-
-Khi mô tả thói quen di chuyển, sử dụng thì hiện tại đơn.
-
-Ví dụ:
-
-- I walk to school every day.
-- She walks to school every day.
-- He drives to work.
-- They take the bus.
-
-Với chủ ngữ he, she, it, động từ thường phải thêm -s hoặc -es.
-
-### 6.2. Động từ chỉ sở thích + V-ing
-
-Một số động từ diễn tả sở thích như like, love và enjoy có thể đi cùng động từ dạng -ing.
-
-Ví dụ:
-
-> Jack likes jogging.
-
-Jack thích chạy bộ.
-
-> Robert loves climbing hills.
-
-Robert thích leo đồi.
-
-> I enjoy swimming.
-
-Tôi thích bơi.
-
-Với like và love, dạng to + V cũng có thể đúng trong nhiều ngữ cảnh. Riêng enjoy thường theo sau bởi V-ing.
-
-### 6.3. Các dạng quá khứ đơn cần nhớ
-
-Đặc biệt chú ý những động từ bất quy tắc xuất hiện trong chủ đề di chuyển.
-
-| Nguyên mẫu | Quá khứ đơn | Quá khứ phân từ | Nghĩa        |
-| ---------- | ----------- | --------------- | ------------ |
-| walk       | walked      | walked          | Đi bộ        |
-| run        | ran         | run             | Chạy         |
-| jump       | jumped      | jumped          | Nhảy         |
-| dance      | danced      | danced          | Nhảy múa     |
-| swim       | swam        | swum            | Bơi          |
-| climb      | climbed     | climbed         | Leo          |
-| fall       | fell        | fallen          | Ngã          |
-| drive      | drove       | driven          | Lái xe       |
-| ride       | rode        | ridden          | Đi xe, cưỡi  |
-| fly        | flew        | flown           | Bay          |
-| go         | went        | gone            | Đi           |
-| take       | took        | taken           | Đi bằng, lấy |
-| catch      | caught      | caught          | Bắt kịp      |
-| miss       | missed      | missed          | Bỏ lỡ        |
-| arrive     | arrived     | arrived         | Đến nơi      |
-| carry      | carried     | carried         | Mang, xách   |
-
-Ví dụ:
-
-Hiện tại:
-
-> Jim runs a mile every day.
-
-Jim chạy một dặm mỗi ngày.
-
-Quá khứ:
-
-> Jim ran a mile yesterday.
-
-Jim đã chạy một dặm hôm qua.
-
-So sánh:
-
-| Hiện tại                 | Quá khứ                           |
-| ------------------------ | --------------------------------- |
-| I drive to work.         | I drove to work yesterday.        |
-| She takes a taxi.        | She took a taxi yesterday.        |
-| He catches the bus.      | He caught the bus yesterday.      |
-| Jane falls off her bike. | Jane fell off her bike yesterday. |
-
-## 7. Đọc hiểu — How I Go to Work
-
-Đọc đoạn văn sau và chú ý cách sử dụng các động từ chỉ phương tiện.
-
-> How I Go to Work
+> I usually get up at seven and go to work by bus. I leave home at eight and walk to the bus stop. I normally catch the eight-fifteen bus. It arrives near my office at half past eight.
 >
-> I usually get up at seven o'clock and go to work by bus. I leave home at eight and walk to the bus stop.
->
-> I normally catch the eight-fifteen bus. The bus arrives near my office at half past eight.
->
-> Yesterday, I got up late and missed my usual bus. I decided to take a taxi instead.
->
-> The taxi arrived at my office just in time for my meeting.
+> Yesterday, I got up late and missed my usual bus. I took a taxi instead. I arrived at the office just in time for my meeting.
 >
 > At weekends, I like riding my bike or jogging in the park.
 
-### Bản dịch tiếng Việt
+### 9.1. Bản dịch
 
-Tôi thường thức dậy lúc 7 giờ và đi làm bằng xe buýt. Tôi rời nhà lúc 8 giờ và đi bộ đến trạm xe buýt.
+Tôi thường thức dậy lúc 7 giờ và đi làm bằng xe buýt. Tôi rời nhà lúc 8 giờ rồi đi bộ đến trạm xe buýt. Tôi thường bắt chuyến xe lúc 8 giờ 15. Xe đến gần văn phòng của tôi lúc 8 giờ 30.
 
-Tôi thường bắt chuyến xe lúc 8 giờ 15. Xe buýt đến gần văn phòng của tôi lúc 8 giờ 30.
-
-Hôm qua, tôi dậy muộn và lỡ chuyến xe buýt thường ngày. Tôi quyết định đi taxi thay thế.
-
-Chiếc taxi đến văn phòng vừa kịp giờ họp.
+Hôm qua tôi dậy muộn và lỡ chuyến xe thường đi. Tôi đi taxi thay thế. Tôi đến văn phòng vừa kịp cuộc họp.
 
 Vào cuối tuần, tôi thích đi xe đạp hoặc chạy bộ trong công viên.
 
-### Câu hỏi đọc hiểu
+### 9.2. Câu hỏi đọc hiểu
+
+Trả lời bằng câu tiếng Anh đầy đủ.
 
 1. How does the person usually go to work?
 2. What time does the person leave home?
-3. What time does the bus arrive?
+3. What time does the bus arrive near the office?
 4. Why did the person take a taxi yesterday?
 5. What does the person like doing at weekends?
 
-Hãy trả lời bằng câu tiếng Anh hoàn chỉnh.
+<details>
+<summary>Đối chiếu câu trả lời</summary>
 
-## 8. Luyện tập ứng dụng
+1. The person usually goes to work by bus.
+2. The person leaves home at eight.
+3. The bus arrives near the office at half past eight.
+4. The person took a taxi because they got up late and missed the bus.
+5. The person likes riding a bike or jogging in the park at weekends.
 
-### Bài A — Điền động từ phù hợp
+</details>
 
-Điền dạng đúng của động từ vào chỗ trống.
+## 10. Thực hành
 
-1. Jack likes \_\_\_\_\_\_ around the park every morning. (jog)
-2. Everyone \_\_\_\_\_\_ at the party last night. (dance)
-3. Jane \_\_\_\_\_\_ every morning before breakfast. (swim)
-4. My brother can \_\_\_\_\_\_ very fast. (run)
-5. Robert loves \_\_\_\_\_\_ hills. (climb)
-6. The old lady \_\_\_\_\_\_ yesterday. (fall)
-7. Sandra \_\_\_\_\_\_ into the swimming pool. (jump)
-8. I \_\_\_\_\_\_ to school every day. (walk)
+### 10.1. Bài A — Chia động từ
 
-### Bài B — Ride, Drive, Take hay Go by?
+Điền dạng phù hợp của động từ trong ngoặc.
 
-Chọn động từ phù hợp và chia dạng đúng nếu cần.
+1. Jack likes ______ around the park every morning. (jog)
+2. Everyone ______ at the party last night. (dance)
+3. Jane ______ every morning before breakfast. (swim)
+4. My brother can ______ very fast. (run)
+5. Robert loves ______ hills. (climb)
+6. The old lady ______ yesterday. (fall)
+7. Sandra ______ into the pool yesterday. (jump)
+8. I ______ to school every day. (walk)
 
-1. Can you \_\_\_\_\_\_ a motorbike?
-2. My father \_\_\_\_\_\_ a car to work every day.
-3. She usually \_\_\_\_\_\_ the underground.
-4. The boy wants to learn how to \_\_\_\_\_\_ a bicycle.
-5. We \_\_\_\_\_\_ to London by train last year.
-6. I usually \_\_\_\_\_\_ a taxi when it rains.
-7. The pilot \_\_\_\_\_\_ a plane.
-8. He \_\_\_\_\_\_ a bus for a living.
+### 10.2. Bài B — Chọn động từ đi với phương tiện
 
-### Bài C — Chọn giới từ đúng
+Dùng *ride, drive, take, go* hoặc *fly* và chia động từ nếu cần.
 
-Điền by, on, at, in hoặc to vào chỗ trống.
+1. Can you ______ a motorbike?
+2. My father ______ a car to work every day.
+3. She usually ______ the underground.
+4. The boy wants to learn how to ______ a bicycle.
+5. We ______ to London by train last year.
+6. I usually ______ a taxi when it rains.
+7. The pilot ______ a plane.
+8. He ______ a bus for a living.
 
-1. I go to school \_\_\_\_\_\_ foot.
-2. We travel \_\_\_\_\_\_ train.
-3. The train arrived \_\_\_\_\_\_ Tokyo on time.
-4. She arrived \_\_\_\_\_\_ the airport at seven.
-5. I usually go to work \_\_\_\_\_\_ car.
-6. Please pass the salt \_\_\_\_\_\_ me.
+### 10.3. Bài C — Chọn giới từ
 
-### Bài D — Chuyển sang quá khứ đơn
+Điền *by, on, at, in* hoặc *to*.
 
-Viết lại các câu sau, sử dụng từ yesterday.
+1. I go to school ______ foot.
+2. We travel ______ train.
+3. The train arrived ______ Tokyo on time.
+4. She arrived ______ the airport at seven.
+5. I usually go to work ______ car.
+6. Please pass the salt ______ me.
 
-Ví dụ:
+### 10.4. Bài D — Viết lại ở quá khứ
 
-Jim runs a mile every day.
-
-→ Jim ran a mile yesterday.
+Viết lại câu với *yesterday*. Bỏ hoặc thay cụm chỉ thói quen để câu phù hợp với một sự việc đã xảy ra.
 
 1. Maria often drives her grandmother to the city.
 2. Bill catches the 9:45 train to London every day.
 3. I sometimes take a taxi home from the station.
-4. Jane often falls when she rides her bike.
+4. Jane sometimes falls when she rides her bike.
 5. They swim in the pool every morning.
 
-### Bài E — Dịch tiếng Việt sang tiếng Anh
+### 10.5. Bài E — Dịch sang tiếng Anh
 
 1. Tôi đi bộ đến trường mỗi ngày.
 2. Anh ấy có thể chạy rất nhanh.
@@ -730,154 +413,310 @@ Jim runs a mile every day.
 7. Bạn có thể đưa tôi lọ muối không?
 8. Bạn có thể giúp tôi mang hành lý không?
 
-### Bài F — Thực hành Exercises 14.1–14.5
+### 10.6. Bài F — Nói và viết
 
-Hoàn thành năm nhóm bài tập ở trang bên phải của hình minh họa.
+Thực hành năm dạng hoạt động sau với một người học cùng.
 
-| Bài tập | Nội dung cần thực hiện                    | Kiến thức vận dụng                             |
-| ------- | ----------------------------------------- | ---------------------------------------------- |
-| 14.1    | Điền dạng đúng của động từ                | Walk, run, jump, dance, swim, jog, climb, fall |
-| 14.2    | Chọn ride, drive, go by hoặc take         | Phương tiện giao thông                         |
-| 14.3    | Trả lời câu hỏi về tần suất               | How often...?                                  |
-| 14.4    | Viết sáu câu nhờ đưa đồ vật trên bàn ăn   | Please pass the...                             |
-| 14.5    | Chuyển câu sang quá khứ đơn với yesterday | Động từ bất quy tắc                            |
+| Dạng | Nhiệm vụ |
+| --- | --- |
+| 14.1 | Chọn một hoạt động như *swim* hoặc *climb* và đặt câu ở hiện tại đơn. |
+| 14.2 | Mô tả cách đi làm bằng *by*, rồi nói ai điều khiển phương tiện nếu biết. |
+| 14.3 | Hỏi *How often do you…?* và trả lời bằng *every day, once a week, once a year* hoặc *never*. |
+| 14.4 | Viết sáu lời nhờ đưa đồ vật trên bàn, dùng cả hai cấu trúc của *pass*. |
+| 14.5 | Chuyển năm câu về thói quen sang quá khứ đơn với *yesterday*. |
 
-Với Exercise 14.3, hãy sử dụng các cụm chỉ tần suất như:
+Ví dụ hội thoại
 
-- every day — Mỗi ngày
-- once a week — Mỗi tuần một lần
-- once a year — Mỗi năm một lần
-- never — Không bao giờ
+> A: How often do you walk to school?
+>
+> B: I walk to school every day.
 
-Ví dụ:
+<details>
+<summary>Đáp án và gợi ý cho các bài thực hành</summary>
 
-How often do you walk to school?
+**Bài A** 1. jogging; 2. danced; 3. swims; 4. run; 5. climbing hoặc to climb; 6. fell; 7. jumped; 8. walk.
 
-→ I walk to school every day.
+**Bài B** 1. ride; 2. drives; 3. takes; 4. ride; 5. went; 6. take; 7. flies; 8. drives. Ở câu 3, cũng có thể nói *uses the underground* nếu được phép dùng động từ ngoài danh sách.
 
-## 9. Câu hỏi ôn tập trắc nghiệm
+**Bài C** 1. on; 2. by; 3. in; 4. at; 5. by; 6. to.
 
-Mỗi câu có một đáp án đúng nhất. Chọn câu trả lời, sau đó nhấn Chấm điểm để xem kết quả.
+**Bài D**
+1. Maria drove her grandmother to the city yesterday.
+2. Bill caught the 9:45 train to London yesterday.
+3. I took a taxi home from the station yesterday.
+4. Jane fell when she rode her bike yesterday.
+5. They swam in the pool yesterday.
 
-Kiểm tra Unit 14
+**Bài E**
+1. I walk to school every day.
+2. He can run very fast.
+3. She goes to work by bus.
+4. My father drives a car.
+5. I missed the train yesterday.
+6. The train arrived on time.
+7. Can you pass me the salt?
+8. Can you help me carry my luggage?
 
-5 câu hỏi · 1 điểm/câu
+**Bài F** Câu trả lời tùy người học. Kiểm tra chủ ngữ, dạng động từ, giới từ và ý nghĩa của từng câu.
 
-0/5 đã làm
+</details>
 
-Câu 1. Bạn muốn nói “Tôi đến trường bằng ô tô.” Câu nào đúng?
+### 10.7. Bài viết cuối — My Journey to School or Work
 
-A. I go to school by a car.
+Viết 6–8 câu mô tả hành trình đi học hoặc đi làm. Dùng ít nhất năm từ hoặc cụm từ của bài, nhắc đến một phương tiện, một mốc thời gian và một sự việc ở quá khứ đơn.
 
-B. I go to school by car.
+<details>
+<summary>Xem đoạn văn mẫu sau khi tự viết</summary>
 
-C. I ride a car to school.
+> I usually go to school by bus. I leave home at seven and walk to the bus stop. I catch the bus at seven-fifteen. The bus usually arrives on time. Yesterday, I missed it because I got up late. I took a taxi to school instead. At weekends, I sometimes ride my bike in the park.
 
-D. I go to school on car.
+Bạn có thể thay *school* bằng *work* và điều chỉnh thời gian theo lịch của mình.
 
-Câu 2. Bạn muốn hỏi người khác có biết đi xe đạp không. Câu nào phù hợp?
+</details>
 
-A. Can you drive a bicycle?
+## 11. Những lỗi thường gặp
 
-B. Can you fly a bicycle?
+| Câu cần sửa | Câu phù hợp | Lý do |
+| --- | --- | --- |
+| I go to work by a bus. | I go to work by bus. | Sau *by* chỉ phương tiện nói chung, bỏ mạo từ. |
+| She goes to school by foot. | She goes to school on foot. | Cụm đi bộ là *on foot*. |
+| We arrived to Hanoi. | We arrived in Hanoi. | Dùng *in* với tên thành phố. |
+| He arrived in the airport. | He arrived at the airport. | Khi xem sân bay là điểm đến, dùng *at*. |
+| I catched the bus. | I caught the bus. | *Catch* có dạng quá khứ là *caught*. |
+| I enjoy swim. | I enjoy swimming. | Sau *enjoy* dùng dạng *-ing*. |
+| She can rides a bike. | She can ride a bike. | Sau *can* dùng động từ nguyên mẫu. |
 
-C. Can you take a bicycle?
+> [!NOTE] Phạm vi của giới từ
+> *In* và *at* còn có những cách dùng chỉ vị trí khác. Bảng trên tập trung vào cách nói về điểm đến với *arrive*.
 
+## 12. Giải thích bằng lời của bạn
+
+- Khi nào *by car* phù hợp và khi nào bạn dùng *drive*?
+- Hãy đặt một câu với *miss* và một câu với *catch*.
+- Hãy giải thích *on time* và *in time* bằng một tình huống của bạn.
+
+## 13. Câu hỏi ôn tập
+
+Chọn một đáp án cho mỗi câu 1–10. Với câu 11–15, chọn Đúng hoặc Sai. Hãy tự trả lời trước khi xem phần giải thích.
+
+### Câu 1
+
+Bạn muốn nói mình đến trường bằng ô tô. Câu nào phù hợp?
+
+A. I go to school by a car.  
+B. I go to school by car.  
+C. I go to school on car.  
+D. I ride to school by foot.
+
+**Đáp án:** B. **Giải thích:** *By car* nói về phương thức đi lại và không có mạo từ. *On foot* mới là đi bộ.
+
+### Câu 2
+
+Bạn muốn hỏi một người có biết đi xe đạp không. Nên hỏi thế nào?
+
+A. Can you drive a bicycle?  
+B. Can you fly a bicycle?  
+C. Can you take a bicycle?  
 D. Can you ride a bicycle?
 
-Câu 3. Hôm qua bạn đến trạm xe buýt muộn và không kịp lên xe. Nên nói gì?
+**Đáp án:** D. **Giải thích:** *Ride a bicycle* diễn tả việc đi xe đạp. *Take a bicycle* có thể mang nghĩa lấy hoặc mang một chiếc xe đi.
 
-A. I missed the bus yesterday.
+### Câu 3
 
-B. I caught the bus yesterday.
+Hôm qua bạn đến trạm sau khi xe buýt đã rời đi. Câu nào diễn tả đúng?
 
-C. I arrived the bus yesterday.
+A. I missed the bus yesterday.  
+B. I caught the bus yesterday.  
+C. I drove the bus yesterday.  
+D. I arrived the bus yesterday.
 
-D. I drove the bus yesterday.
+**Đáp án:** A. **Giải thích:** *Missed* diễn tả việc lỡ chuyến. *Caught* cho biết bạn đã kịp xe.
 
-Câu 4. Chọn câu đúng khi nói “Tàu đã đến Tokyo đúng giờ.”
+### Câu 4
 
-A. The train arrived at Tokyo on time.
+Chọn câu nghĩa là “Tàu đã đến Tokyo đúng giờ”.
 
-B. The train arrived to Tokyo on time.
-
-C. The train arrived in Tokyo on time.
-
+A. The train arrived at Tokyo on time.  
+B. The train arrived to Tokyo on time.  
+C. The train arrived in Tokyo on time.  
 D. The train arrived in Tokyo late.
 
-Câu 5. Một người đang xách nhiều vali. Bạn muốn hỏi có thể giúp họ không. Câu nào phù hợp?
+**Đáp án:** C. **Giải thích:** Dùng *arrive in* với thành phố và *on time* khi đúng lịch. Dùng *late* sẽ đổi nghĩa thời gian.
 
-A. Can I help you pass your luggage?
+### Câu 5
 
-B. Can I help you carry your luggage?
+Bạn muốn đề nghị giúp người khác mang hành lý. Câu nào phù hợp?
 
-C. Can I help you fall your luggage?
-
+A. Can I help you pass your luggage?  
+B. Can I help you carry your luggage?  
+C. Can I help you fall your luggage?  
 D. Can I help you arrive your luggage?
 
-Chấm điểmLàm lại
+**Đáp án:** B. **Giải thích:** *Carry* là mang hoặc xách. *Pass* thường là đưa vật cho người nhận.
 
-## 10. Tổng kết kiến thức
+### Câu 6
 
-Unit 14 giúp bạn diễn đạt chính xác các hoạt động di chuyển và cách sử dụng phương tiện trong đời sống.
+Bố bạn cầm lái khi cả nhà đi làm bằng ô tô. Câu nào chỉ mô tả phương tiện bạn sử dụng?
 
-| Nội dung                   | Kiến thức cần nhớ     |
-| -------------------------- | --------------------- |
-| Đi bộ                      | walk / on foot        |
-| Chạy                       | run                   |
-| Chạy bộ nhẹ                | jog                   |
-| Nhảy                       | jump                  |
-| Bơi                        | swim                  |
-| Leo                        | climb                 |
-| Ngã                        | fall                  |
-| Di chuyển bằng phương tiện | go by + transport     |
-| Đi phương tiện công cộng   | take a bus/train/taxi |
-| Đi xe đạp, cưỡi ngựa       | ride a bike/horse     |
-| Lái ô tô                   | drive a car           |
-| Bay đến một nơi            | fly to + place        |
-| Bắt kịp xe                 | catch the bus         |
-| Bỏ lỡ xe                   | miss the bus          |
-| Đến thành phố, quốc gia    | arrive in             |
-| Đến địa điểm cụ thể        | arrive at             |
-| Đến đúng giờ               | arrive on time        |
-| Đẩy, kéo                   | push / pull           |
-| Đưa cho ai                 | pass                  |
-| Mang, xách                 | carry                 |
+A. I drive to work.  
+B. I fly to work.  
+C. I ride a horse to work.  
+D. I go to work by car.
 
-### Checklist hoàn thành
+**Đáp án:** D. **Giải thích:** *By car* không xác định người lái. *I drive* cho biết chính người nói lái xe.
 
-Tiến độ học tập
+### Câu 7
 
-0/8
+Bạn đến nhà ga đủ sớm để kịp tàu. Cụm nào phù hợp?
 
-Tôi phân biệt được walk, jog và run.
+A. We arrived in time to catch the train.  
+B. We arrived late to catch the train.  
+C. We missed the train in time.  
+D. We arrived to the train.
 
-Tôi biết cách sử dụng go by, take, ride, drive và fly.
+**Đáp án:** A. **Giải thích:** *In time to* nói đến việc có đủ thời gian để làm một việc. Câu B nói đến muộn.
 
-Tôi sử dụng đúng by car, by train và on foot.
+### Câu 8
 
-Tôi phân biệt được catch và miss.
+Chọn dạng đúng của *fall* trong câu “Jane ______ off her bike yesterday.”
 
-Tôi sử dụng đúng arrive in và arrive at.
+A. fall  
+B. fallen  
+C. fell  
+D. falls
 
-Tôi phân biệt được push, pull, pass và carry.
+**Đáp án:** C. **Giải thích:** *Yesterday* chỉ thời điểm quá khứ và dạng quá khứ đơn của *fall* là *fell*. *Fallen* là quá khứ phân từ.
 
-Tôi hoàn thành Exercises 14.1–14.5.
+### Câu 9
 
-Tôi đã làm xong 5 câu hỏi trắc nghiệm.
+Một người đang giữ cửa và kéo về phía mình để mở. Động từ nào phù hợp?
 
-### Bài thực hành cuối cùng — My Journey to School or Work
+A. push  
+B. pull  
+C. pass  
+D. swim
 
-Viết một đoạn văn tiếng Anh từ 6–8 câu mô tả việc bạn thường đi học hoặc đi làm như thế nào. Hãy sử dụng ít nhất năm từ hoặc cụm từ trong bài, bao gồm một phương tiện di chuyển, một câu về thời gian và một câu ở quá khứ đơn.
+**Đáp án:** B. **Giải thích:** *Pull* nghĩa là kéo. *Push* chỉ hành động đẩy.
 
-Đoạn văn mẫu:
+### Câu 10
 
-> I usually go to school by bus. I leave home at seven o'clock and walk to the bus stop. I catch the bus at seven-fifteen. The bus usually arrives on time. Yesterday, I missed my bus because I got up late. I had to take a taxi to school. At weekends, I sometimes ride my bike in the park.
+Chọn cách hoàn thành câu *I enjoy ______ in the park.*
 
-Bản dịch:
+A. jog  
+B. to jog  
+C. jogged  
+D. jogging
 
-Tôi thường đến trường bằng xe buýt. Tôi rời nhà lúc 7 giờ và đi bộ đến trạm xe buýt. Tôi bắt xe lúc 7 giờ 15. Xe buýt thường đến đúng giờ. Hôm qua, tôi lỡ xe buýt vì dậy muộn. Tôi phải đi taxi đến trường. Vào cuối tuần, thỉnh thoảng tôi đạp xe trong công viên.
+**Đáp án:** D. **Giải thích:** Sau *enjoy* dùng động từ dạng *-ing*, vì vậy chọn *jogging*.
 
-[← Unit 13: Say, tell, ask và speak](https://13-talking.md?utm_source=chatgpt.com) · Unit 15: Từ nối và liên từ →
+### Câu 11
 
-↑ Trở về mục lục khóa học
+Có thể dùng *I go by foot* để nói “Tôi đi bộ”.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Cụm đúng là *on foot*.
+
+### Câu 12
+
+*She drove to work yesterday* cho biết cô ấy trực tiếp lái xe đi làm hôm qua.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** *Drove* là quá khứ của *drive*, cho biết người nói đến là người lái.
+
+### Câu 13
+
+*On time* luôn có nghĩa là đến đủ sớm để kịp làm một việc khác.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** *On time* nói đến việc đúng giờ dự kiến. *In time* thường diễn tả việc đủ sớm để kịp làm gì đó.
+
+### Câu 14
+
+*Pass me the salt* và *Pass the salt to me* đều có thể dùng để nhờ đưa lọ muối.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** A. **Giải thích:** Cả hai cấu trúc đều nêu người nhận và đồ vật được đưa.
+
+### Câu 15
+
+Trong câu hỏi *Did you took a taxi?*, dạng *took* là đúng.
+
+A. Đúng  
+B. Sai
+
+**Đáp án:** B. **Giải thích:** Sau *did*, dùng *take*. Câu đúng là *Did you take a taxi?*
+
+## 14. Luyện thêm
+
+```quiz
+title: "Luyện thêm — Moving"
+questions:
+  - type: fill_blank
+    prompt: "Điền dạng quá khứ đơn của catch: I ___ the bus yesterday."
+    blanks: [["caught"]]
+    explanation: "Catch có dạng quá khứ là caught."
+    difficulty: easy
+  - type: matching
+    prompt: "Ghép động từ với nghĩa phù hợp trong bài."
+    pairs:
+      - { left: "push", right: "đẩy" }
+      - { left: "pull", right: "kéo" }
+      - { left: "pass", right: "đưa cho người khác" }
+      - { left: "carry", right: "mang, xách" }
+  - type: fill_blank
+    prompt: "Điền giới từ: We arrived ___ Hanoi at nine."
+    blanks: [["in"]]
+    explanation: "Dùng arrive in với tên thành phố."
+    difficulty: easy
+  - type: short_answer
+    prompt: "Giải thích sự khác nhau giữa go by car và drive to work."
+    modelAnswer: "Go by car cho biết phương tiện. Drive to work cho biết người nói trực tiếp lái xe đi làm."
+  - type: multiple
+    prompt: "Chọn các cụm phù hợp để nói về việc di chuyển."
+    options:
+      - { id: A, text: "by train" }
+      - { id: B, text: "by foot" }
+      - { id: C, text: "on foot" }
+      - { id: D, text: "by a car" }
+    answer: ["A", "C"]
+    scoring: partial
+    explanation: "Dùng by train và on foot. Trong cách nói phương tiện nói chung, bỏ mạo từ sau by."
+    difficulty: medium
+```
+
+## 15. Tóm tắt kiến thức
+
+| Ý muốn diễn đạt | Cụm cần nhớ |
+| --- | --- |
+| Đi bộ | *walk / on foot* |
+| Chạy, chạy bộ nhẹ | *run / jog* |
+| Đi bằng phương tiện | *go by bus / train / car* |
+| Đi xe buýt, taxi | *take a bus / taxi* |
+| Đi xe đạp, cưỡi ngựa | *ride a bike / horse* |
+| Lái xe, bay | *drive a car / fly to Hanoi* |
+| Kịp hoặc lỡ chuyến | *catch / miss the bus* |
+| Đến nơi | *arrive in Hanoi / at the station* |
+| Đúng giờ, đủ sớm | *on time / in time* |
+| Đẩy, kéo, đưa, mang | *push / pull / pass / carry* |
+
+- [ ] Tôi phân biệt được các động từ di chuyển và cụm chỉ phương tiện.
+- [ ] Tôi dùng đúng *by*, *on foot*, *arrive in* và *arrive at*.
+- [ ] Tôi kể được một hành trình đã xảy ra bằng quá khứ đơn.
+- [ ] Tôi đã làm bài đọc hiểu, bài thực hành và câu hỏi ôn tập.
+
+## 16. Tài liệu tham khảo và hình minh họa
+
+- [English Vocabulary in Use Elementary](https://shop.cambridge.org/english/product/2700185382), Unit 14 — Moving. Luyện thêm từ vựng theo chủ đề di chuyển. Số unit có thể khác giữa các ấn bản.
+- [Cambridge Grammar — At, in and to (movement)](https://dictionary.cambridge.org/grammar/british-grammar/at-in-and-to-movement) — cách dùng giới từ khi nói về chuyển động và điểm đến.
+- [Cambridge Grammar — Time](https://dictionary.cambridge.org/grammar/british-grammar/time) — phân biệt *on time* và *in time*.
+- [Cambridge Grammar — By](https://dictionary.cambridge.org/grammar/british-grammar/by) — cách dùng *by* với phương tiện và *on foot*.
+- Các biểu tượng đi bộ, chạy, bơi, xe buýt và xe đạp là hình **Pinhead**, được phát hành theo [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Trang nguồn của từng hình được liên kết ngay dưới hình. Hình được nhúng từ Wikimedia Commons và cần kết nối mạng để hiển thị.
+

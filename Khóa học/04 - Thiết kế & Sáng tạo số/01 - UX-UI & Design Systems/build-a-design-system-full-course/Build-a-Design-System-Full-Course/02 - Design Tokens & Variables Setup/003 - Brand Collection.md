@@ -1,943 +1,537 @@
-# 003 - Brand Collection
-
-## 1. Thông tin bài học
-
-| Thuộc tính            | Nội dung                                                   |
-| --------------------- | ---------------------------------------------------------- |
-| **Module**            | Design Tokens & Variables Setup                            |
-| **Thời điểm bắt đầu** | 4:17                                                       |
-| **Chủ đề**            | Xây dựng Brand Collection trong Figma                      |
-| **Loại kiến thức**    | Design Tokens, Figma Variables, Design System Architecture |
-
+---
+id: design-tokens-variables--003-brand-collection
+title: "003 — Brand Collection"
+description: "Xây dựng bộ token cơ sở trong Figma, tổ chức thang màu, số và typography để các tầng ngữ nghĩa tham chiếu."
+order: 3
+difficulty: beginner
+language: vi
+tags: [figma, design-tokens, variables, design-system, typography, accessibility]
+objectives:
+  - Phân biệt primitive token, semantic token và token dành cho component.
+  - Tạo collection Brand với biến màu, số và chuỗi trong Figma.
+  - Kiểm tra chuỗi alias và độ tương phản của các cặp màu ví dụ.
+prerequisites:
+  - Biết chọn layer và chỉnh Fill trong Figma.
+  - Nhận biết mã màu HEX và kích thước cơ bản.
+assessment: true
 ---
 
-## 2. Ý tưởng chính
+# 003 — Brand Collection
 
-**Brand Collection** là tầng nền tảng trong kiến trúc design token ba tầng.
+> [!SUMMARY] Tóm tắt
+> Brand Collection lưu các giá trị thiết kế cơ sở như màu, số và tên font. Các collection ngữ nghĩa tham chiếu những giá trị này để component dùng được cùng một hệ thống token.
 
-Collection này lưu trữ các giá trị thiết kế ở dạng nguyên thủy nhất, chẳng hạn như:
+## 1. Tổng quan
 
-* Mã màu HEX.
-* Thang màu.
-* Kích thước cơ sở.
-* Khoảng cách.
-* Font family.
-* Font weight.
-* Font style.
-* Các giá trị số dùng chung.
+Khi nhiều màn hình cùng dùng một màu xanh, việc nhập mã HEX vào từng nút khiến các màn hình dễ lệch màu khi thương hiệu thay đổi. Design token giúp đặt tên cho giá trị và tạo liên kết có thể cập nhật. Trong bài này, bạn sẽ xây dựng collection **Brand** làm tầng giá trị cơ sở, sau đó theo dõi cách một token đi qua tầng **Alias** và **Mapped** đến component.
 
-Ở tầng Brand, token chỉ thể hiện **giá trị thực tế**, chưa thể hiện mục đích sử dụng trong giao diện.
+| Thuộc tính | Nội dung |
+|---|---|
+| Module | Design Tokens & Variables Setup |
+| Thứ tự | 003 |
+| Thời điểm bắt đầu trong video | 04:17 |
+| Chủ đề | Brand Collection trong Figma |
+| Trọng tâm | Primitive token, Figma Variables, alias và khả năng bảo trì |
 
-Ví dụ:
+## 2. Mục tiêu học tập
 
-```text
-color/red/100 = #FEECEC
-color/red/500 = #D92D20
-color/red/700 = #912018
-```
+Sau bài học, bạn có thể tự kiểm tra các mục sau.
 
-Các token trên chỉ mô tả những sắc độ khác nhau của màu đỏ. Chúng chưa được gán các vai trò như:
+- [ ] Giải thích được vai trò của Brand trong kiến trúc token ba tầng.
+- [ ] Phân loại được tên token theo giá trị, ngữ nghĩa và component.
+- [ ] Tạo thang màu, thang số và biến chuỗi cho font trong Figma.
+- [ ] Tạo alias trỏ đến primitive và kiểm tra giá trị trong component.
+- [ ] Tính hoặc kiểm tra được độ tương phản của một cặp màu chữ và nền.
 
-```text
-error
-danger
-button-background
-text-critical
-```
+## 3. Kiến thức cần chuẩn bị
 
-Những vai trò mang ý nghĩa như trên sẽ được định nghĩa ở các tầng tiếp theo, đặc biệt là **Alias Collection** và **Mapped Collection**.
+Bạn cần biết thao tác cơ bản với layer, Fill và component trong Figma. Mã HEX như `#1570EF` biểu diễn ba kênh màu RGB trong không gian màu sRGB khi dùng theo quy ước CSS. Với token số, hãy xác định đơn vị ở nơi sử dụng. Chẳng hạn, `16` có thể được ánh xạ thành `16px` cho khoảng cách trên web.
 
----
+## 4. Thử đoán trước
 
-## 3. Kiến trúc design token ba tầng
+1. Một nút đang dùng trực tiếp `#1570EF`. Nếu đổi màu thương hiệu, điều gì xảy ra với những nút khác?
+2. Hai giá trị đều bằng `16` có thể dùng cho padding và cỡ chữ không? Nếu hai đại lượng cần thay đổi độc lập, nên sửa ở tầng nào?
 
-Hệ thống trong khóa học sử dụng kiến trúc ba tầng:
+Ghi lại dự đoán và đối chiếu sau khi xem chuỗi tham chiếu ở mục 5.
+
+## 5. Kiến thức cốt lõi
+
+### 5.1. Kiến trúc token ba tầng
+
+Trong cách tổ chức của bài học, **Brand** chứa primitive token, **Alias** đặt tên theo ý nghĩa, còn **Mapped** gắn vai trò với component hoặc trạng thái cụ thể. Component sử dụng token ở tầng Mapped. Đây là một cách tổ chức phổ biến để giảng dạy, tên collection và số tầng có thể khác giữa các design system.
 
 ```mermaid
 flowchart TD
-    A["Brand Collection<br/>Giá trị nguyên thủy"] --> B["Alias Collection<br/>Tên có ý nghĩa ngữ nghĩa"]
-    B --> C["Mapped Collection<br/>Vai trò cụ thể trong UI"]
-    C --> D["Components<br/>Button, Input, Card..."]
-
-    A1["#D92D20<br/>16px<br/>Inter<br/>600"] --> A
-    B1["color.feedback.error<br/>spacing.medium<br/>font.weight.semibold"] --> B
-    C1["button.danger.background<br/>input.error.border<br/>heading.font.weight"] --> C
+    B["Brand<br/>Giá trị cơ sở"] --> A["Alias<br/>Vai trò ngữ nghĩa"]
+    A --> M["Mapped<br/>Vai trò trong component"]
+    M --> C["Component<br/>Button, Input, Card"]
+    classDef brand fill:#E3F1FF,stroke:#2563EB,color:#153E75
+    classDef alias fill:#E6F5EE,stroke:#16805D,color:#14543F
+    classDef mapped fill:#FFF1D6,stroke:#B7791F,color:#70470D
+    classDef ui fill:#F0EBFF,stroke:#7654C4,color:#422585
+    class B brand
+    class A alias
+    class M mapped
+    class C ui
 ```
 
-### Ví dụ về luồng tham chiếu
+Mũi tên trên biểu diễn hướng giá trị được cung cấp đến giao diện. Khi tạo alias trong Figma, bạn chọn biến ở tầng trước làm giá trị tham chiếu cho biến đang tạo. Có thể lần ngược từ component về primitive để tìm mã màu cuối cùng.
 
-```text
-Brand
-color/red/500 = #D92D20
+| Tầng | Ví dụ | Câu hỏi trả lời |
+|---|---|---|
+| Brand | `color/red/500 = #D92D20` | Sắc đỏ này có giá trị gì? |
+| Alias | `color/feedback/error → color/red/500` | Màu phản hồi lỗi là màu nào? |
+| Mapped | `input/error/border → color/feedback/error` | Viền ô nhập khi lỗi dùng màu nào? |
+| Component | Viền của Input dùng `input/error/border` | Layer nào áp dụng token? |
 
-        ↓
+### 5.2. Primitive và semantic token
 
-Alias
-color/feedback/error = color/red/500
+Primitive token mô tả một giá trị trong thang cơ sở. Semantic token đặt tên theo chức năng và thường tham chiếu một primitive. Nhờ đó, hai vai trò có thể cùng dùng một màu hôm nay và được điều chỉnh độc lập khi cần.
 
-        ↓
+| Tiêu chí | Primitive | Semantic |
+|---|---|---|
+| Tên ví dụ | `color/blue/600` | `color/brand/default` |
+| Giá trị thường dùng | HEX hoặc số, chuỗi | Tham chiếu token khác |
+| Ý nghĩa | Nhóm và mức trong thang | Vai trò sử dụng |
+| Đổi theme | Có thể giữ ổn định | Có thể chọn tham chiếu theo mode |
+| Liên hệ UI | Thường độc lập với UI | Có thể thuộc tầng Alias hoặc Mapped |
 
-Mapped
-button/danger/background = color/feedback/error
+Trong Brand, tên `color/red/500` cho biết nhóm màu và mức sắc độ. Tên `color/feedback/error` cho biết vai trò. Tên `input/error/border` còn chỉ rõ component và trạng thái.
 
-        ↓
+### 5.3. Thang màu và quy tắc đặt tên
 
-Component
-Danger Button sử dụng button/danger/background
-```
+Tổ chức màu theo họ màu và các mức có thứ tự giúp tra cứu dễ hơn. Một quy ước thường dùng là số nhỏ cho sắc sáng, số lớn cho sắc tối. Các mức cách nhau 100 tạo chỗ để bổ sung `50`, `250` hoặc `750` nếu thật sự cần.
 
-Nhờ cách tổ chức này, component không cần tham chiếu trực tiếp đến mã màu HEX.
+| Token | Giá trị ví dụ |
+|---|---|
+| `color/red/50` | `#FFF5F5` |
+| `color/red/100` | `#FEECEC` |
+| `color/red/500` | `#D92D20` |
+| `color/red/700` | `#912018` |
+| `color/blue/50` | `#EFF8FF` |
+| `color/blue/100` | `#D1E9FF` |
+| `color/blue/500` | `#2E90FA` |
+| `color/blue/600` | `#1570EF` |
+| `color/blue/700` | `#175CD3` |
 
----
+Các con số là nhãn thứ tự theo quy ước của hệ thống. Chúng không biểu thị trực tiếp độ sáng theo phần trăm và không bảo đảm độ tương phản giữa hai màu. Bảng trên chỉ liệt kê một số mức để minh họa, nên các khoảng cách giữa mức có thể không đều.
 
-## 4. Brand Collection là gì?
+![Ví dụ bảng màu nhiều sắc độ được sắp xếp theo thang trong Figma](https://cdn.prod.website-files.com/6365d860c7b7a7191055eb8a/670c69793b3fee597bebe84e_670c68e57b2d0225cc260aa7_complete-color-palette.webp)
 
-Brand Collection là nơi lưu trữ các **primitive token**, còn gọi là token nguyên thủy hoặc token cơ sở.
-
-Các token ở tầng này trả lời những câu hỏi như:
-
-* Màu này có giá trị HEX là gì?
-* Kích thước này bằng bao nhiêu pixel?
-* Font weight này bằng bao nhiêu?
-* Font family của thương hiệu là gì?
-* Thang spacing hiện có những giá trị nào?
-
-Brand Collection không trả lời:
-
-* Màu này dùng cho lỗi hay thành công?
-* Màu này dùng cho chữ hay nền?
-* Khoảng cách này dùng cho card hay button?
-* Giá trị này dùng cho trạng thái hover hay disabled?
-
-### Nguyên tắc cốt lõi
-
-> Brand Collection lưu trữ giá trị, không lưu trữ vai trò.
-
----
-
-## 5. Primitive token và semantic token
-
-### 5.1. Primitive token
-
-Primitive token lưu giá trị trực tiếp.
-
-```text
-color/blue/500 = #2970FF
-spacing/16 = 16
-font/weight/600 = 600
-radius/8 = 8
-```
-
-Tên token thường mô tả:
-
-* Loại dữ liệu.
-* Nhóm giá trị.
-* Thang hoặc cấp độ.
-* Giá trị tương đối trong hệ thống.
-
-### 5.2. Semantic token
-
-Semantic token mô tả mục đích sử dụng.
-
-```text
-color/text/primary
-color/background/brand
-color/border/error
-spacing/component/card-padding
-```
-
-Semantic token thường tham chiếu đến primitive token thay vì chứa giá trị trực tiếp.
-
-### So sánh
-
-| Tiêu chí               | Primitive token | Semantic token         |
-| ---------------------- | --------------- | ---------------------- |
-| Mục đích               | Lưu giá trị gốc | Mô tả vai trò          |
-| Ví dụ                  | `color/red/500` | `color/feedback/error` |
-| Chứa giá trị trực tiếp | Có              | Thường không           |
-| Thay đổi theo theme    | Ít hơn          | Thường xuyên hơn       |
-| Gắn với UI cụ thể      | Không           | Có thể có              |
-| Collection phù hợp     | Brand           | Alias hoặc Mapped      |
-
----
-
-## 6. Những dữ liệu nên đặt trong Brand Collection
-
-## 6.1. Color primitives
-
-Màu sắc nên được tổ chức thành các thang màu.
-
-Ví dụ:
-
-```text
-color/red/50
-color/red/100
-color/red/200
-color/red/300
-color/red/400
-color/red/500
-color/red/600
-color/red/700
-```
-
-Mỗi token chứa một giá trị HEX cụ thể:
-
-```text
-color/red/50  = #FFF5F5
-color/red/100 = #FEECEC
-color/red/500 = #D92D20
-color/red/700 = #912018
-```
-
-Tại Brand Collection, không nên đặt tên như:
-
-```text
-color/error
-color/danger
-color/button-primary
-```
-
-Bởi vì các tên này đã gán cho màu một vai trò cụ thể.
-
----
-
-## 6.2. Typography primitives
-
-Brand Collection có thể lưu trữ các giá trị typography ít thay đổi như:
-
-```text
-font/family/primary
-font/family/secondary
-font/weight/light
-font/weight/regular
-font/weight/medium
-font/weight/semibold
-font/weight/bold
-```
-
-Ví dụ:
-
-```text
-font/family/primary = "Inter"
-font/weight/regular = "Regular"
-font/weight/medium = "Medium"
-font/weight/semibold = "Semi Bold"
-font/weight/bold = "Bold"
-```
-
-Trong Figma Variables, các giá trị như font family hoặc font style có thể được lưu bằng biến kiểu **String**.
-
-### Trường hợp đa thương hiệu
-
-Nếu hệ thống chỉ phục vụ một thương hiệu, font family có thể nằm trong Brand Collection.
-
-Nếu hệ thống hỗ trợ nhiều thương hiệu, font family có thể cần được chuyển lên tầng Alias hoặc một collection có nhiều mode để mỗi thương hiệu sử dụng một font khác nhau.
-
-Ví dụ:
-
-```text
-brand-mode-a → Inter
-brand-mode-b → Roboto
-brand-mode-c → Helvetica Neue
-```
-
----
-
-## 6.3. Number scale
-
-Brand Collection cũng nên chứa một thang số dùng chung.
-
-Ví dụ:
-
-```text
-number/0  = 0
-number/2  = 2
-number/4  = 4
-number/8  = 8
-number/12 = 12
-number/16 = 16
-number/24 = 24
-number/32 = 32
-number/40 = 40
-number/48 = 48
-```
-
-Thang số này có thể trở thành nền tảng cho:
-
-* Font size.
-* Line height.
-* Spacing.
-* Padding.
-* Gap.
-* Border radius.
-* Border width.
-* Icon size.
-* Component height.
-
-Ví dụ:
-
-```text
-Brand:
-number/16 = 16
-
-Alias:
-spacing/medium = number/16
-font/size/body = number/16
-
-Mapped:
-card/padding = spacing/medium
-body/text-size = font/size/body
-```
-
-Một giá trị cơ sở có thể được tái sử dụng trong nhiều ngữ cảnh khác nhau mà không cần lặp lại giá trị thủ công.
-
----
-
-## 7. Quy ước đặt tên theo thang 100
-
-Khóa học sử dụng cách đặt tên theo **thang 100** cho màu sắc.
-
-Ví dụ:
-
-```text
-red/100
-red/200
-red/300
-red/400
-red/500
-red/600
-red/700
-```
-
-Thông thường:
-
-* Số càng thấp, màu càng sáng.
-* Số càng cao, màu càng tối.
+*Hình tham khảo về cách trình bày thang màu từ [Untitled UI](https://www.untitledui.com/blog/figma-color-palettes). Các giá trị trong bảng của bài được liệt kê riêng ở trên.*
 
 ```mermaid
 flowchart LR
-    A["Red 50<br/>Rất sáng"] --> B["Red 100"]
-    B --> C["Red 200"]
-    C --> D["Red 300"]
-    D --> E["Red 400"]
-    E --> F["Red 500<br/>Màu cơ sở"]
-    F --> G["Red 600"]
-    G --> H["Red 700<br/>Rất tối"]
+    L["50<br/>Sáng"] --> M["100"] --> N["200"] --> O["300"]
+    O --> P["500"] --> Q["700<br/>Tối"]
+    classDef light fill:#EFF8FF,stroke:#507096,color:#17324F
+    classDef dark fill:#175CD3,stroke:#1748A0,color:#FFFFFF
+    class L,M light
+    class Q dark
 ```
 
-### Vì sao không nên đặt liên tục 1, 2, 3, 4?
+Nếu hệ thống đang có `red/200` và `red/300`, bạn có thể thêm `red/250` mà giữ nguyên các tên cũ. Hãy kiểm tra màu mới có thực sự nằm giữa hai mức về cảm nhận thị giác. Với bảng màu lớn, nên xem cả độ sáng và sắc độ để tránh những bước chuyển đột ngột.
 
-Cách đặt tên theo bước 100 tạo khoảng trống để chèn thêm giá trị sau này.
+### 5.4. Thang số dùng chung
 
-Ví dụ, hệ thống hiện có:
+Một thang số gồm `0, 2, 4, 8, 12, 16, 20, 24, 32, 40, 48` có thể làm nguồn cho khoảng cách, bán kính bo góc và cỡ chữ. Ví dụ, `number/16` có giá trị 16 và có thể được tham chiếu bởi cả `spacing/medium` lẫn `font/size/body`. Tách hai alias giúp đổi cỡ chữ mà vẫn giữ nguyên padding khi thiết kế thay đổi.
 
-```text
-red/100
-red/200
-red/300
+```mermaid
+flowchart LR
+    N["Brand<br/>number/16 = 16"] --> S["Alias<br/>spacing/medium"]
+    N --> F["Alias<br/>font/size/body"]
+    S --> C["Mapped<br/>card/padding"]
+    F --> T["Mapped<br/>body/text-size"]
 ```
 
-Nếu cần một màu nằm giữa `red/200` và `red/300`, ta có thể thêm:
+Trong Figma, biến Number lưu một giá trị số. Khi dùng cho padding hoặc cỡ chữ, thuộc tính đích quyết định cách diễn giải giá trị. Khi chuyển sang CSS, nhóm triển khai cần thống nhất đơn vị như `px` hoặc quy đổi sang `rem` theo quy ước dự án.
 
-```text
-red/250
+### 5.5. Typography cơ sở
+
+Có thể lưu tên font và tên kiểu font bằng biến String, chẳng hạn `Inter`, `Regular`, `Semi Bold` và `Bold`. Tên style cần khớp font thực tế đang dùng. Một số font dùng tên khác, ví dụ `SemiBold`.
+
+| Token | Kiểu trong ví dụ | Giá trị |
+|---|---|---|
+| `font/family/primary` | String | `Inter` |
+| `font/style/regular` | String | `Regular` |
+| `font/style/semibold` | String | `Semi Bold` |
+| `font/style/bold` | String | `Bold` |
+| `number/16` | Number | `16` |
+
+Tên `primary` trong ví dụ có tính quy ước thương hiệu. Nếu muốn Brand chỉ chứa tên giá trị, bạn có thể dùng `font/family/inter` và đặt vai trò `font/family/primary` ở Alias. Với nhiều thương hiệu, một collection có modes có thể ánh xạ cùng vai trò sang Inter, Roboto hoặc font khác. Kiểm tra font đã có trong môi trường thiết kế và tên style tương ứng.
+
+Figma hỗ trợ gắn biến String vào font family và font weight hoặc style ở các thuộc tính phù hợp. Text Styles vẫn hữu ích để áp dụng đồng thời nhiều thuộc tính như cỡ chữ, chiều cao dòng và khoảng cách chữ. Một giá trị String như `Semi Bold` khác với trọng số số học `600`; khi xuất sang code cần xác định quy tắc ánh xạ.
+
+## 6. Cách alias hoạt động trong Figma
+
+Alias cho phép giá trị của một biến tham chiếu biến khác có kiểu tương thích. Ví dụ, một biến Color ở Alias tham chiếu một biến Color ở Brand. Khi primitive thay đổi, những thuộc tính vẫn liên kết qua chuỗi alias sẽ nhận giá trị mới. Các file dùng thư viện đã xuất bản có thể cần nhận bản cập nhật thư viện.
+
+![Ví dụ alias màu trong Figma, từ brand-400 đến icon-default](https://help.figma.com/hc/article_attachments/32939552516375)
+
+*Ví dụ alias trong [hướng dẫn Variables và Styles của Figma](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles). Quan sát biến ở bên phải tham chiếu tên biến ở bên trái.*
+
+Ví dụ với nút chính, chuỗi tham chiếu được đọc từ component về giá trị cuối cùng như sau.
+
+```mermaid
+flowchart LR
+    C["Primary Button"] --> M["button/primary/background/default"]
+    M --> A["color/brand/default"]
+    A --> B["color/blue/600"]
+    B --> V["#1570EF"]
 ```
 
-Nếu cần một màu sáng hơn `red/100`, ta có thể thêm:
+Ở đây, nút dùng token Mapped. Token Mapped tham chiếu Alias, rồi Alias tham chiếu Brand. Nếu muốn đổi màu cho toàn bộ vai trò thương hiệu, bạn có thể đổi tham chiếu ở Alias. Nếu chỉ trạng thái hover cần đổi, hãy kiểm tra token hover và các nơi khác đang dùng nó trước khi chỉnh.
 
-```text
-red/50
-```
+### 6.1. Modes và nhiều thương hiệu
 
-Nhờ đó, hệ thống có thể mở rộng mà không cần đổi tên toàn bộ token hiện tại.
+Modes cho phép một biến có các giá trị hoặc tham chiếu khác nhau theo bối cảnh. Với theme sáng và tối, có thể giữ một thang Brand chung rồi đặt hai mode cho collection Alias.
 
----
+| Token Alias | Light | Dark |
+|---|---|---|
+| `color/text/primary` | `color/neutral/900` | `color/neutral/50` |
+| `color/surface/default` | `color/neutral/0` | `color/neutral/900` |
 
-## 8. Khả năng mở rộng của thang màu
+Bảng này là ví dụ ánh xạ. Màu thực tế của các token neutral cần được định nghĩa và kiểm tra tương phản. Với nhiều thương hiệu, bạn cũng có thể dùng modes cho vai trò thương hiệu hoặc tách collection khi cần quản lý độc lập. Khả năng tạo thêm modes phụ thuộc gói và quyền trong Figma.
 
-Giả sử một component sử dụng `red/100`, nhưng khi kiểm tra accessibility, màu này không tạo đủ độ tương phản.
+## 7. Thực hành tạo Brand Collection
 
-Thay vì sửa trực tiếp hàng loạt component, nhóm thiết kế có thể:
+### 7.1. Tạo collection và biến cơ sở
 
-1. Tạo thêm một sắc độ mới.
-2. Đặt tên phù hợp trong thang màu.
-3. Cập nhật Alias token tham chiếu đến sắc độ mới.
-4. Tất cả component sử dụng Alias token sẽ được cập nhật theo.
+1. Mở file Figma Design có quyền chỉnh sửa. Mở **Variables** hoặc **Local variables** từ giao diện file.
+2. Tạo collection tên `Brand`. Nếu file chưa có biến, Figma có thể yêu cầu tạo biến đầu tiên trước khi tạo collection mới.
+3. Tạo biến kiểu **Color** và nhập các giá trị HEX cho `color/blue/50`, `color/blue/100`, `color/blue/500`, `color/blue/600` và `color/blue/700`.
+4. Tạo một số màu neutral và red theo nhu cầu. Dùng dấu `/` trong tên để nhóm biến theo cấp.
+5. Tạo biến **Number** cho `number/0`, `number/4`, `number/8`, `number/12`, `number/16`, `number/24`, `number/32` và `number/48`.
+6. Tạo biến **String** cho tên font và style phù hợp. Kiểm tra font có sẵn trước khi áp dụng vào text.
 
-Ví dụ:
+Tên có dấu gạch chéo giúp tổ chức biến thành nhóm. Ví dụ, `color/blue/600` thuộc nhóm `color`, trong đó có nhóm `blue`. Tên `600` là một phần tên biến.
 
-```text
-Trước:
-color/feedback/error-subtle → color/red/100
+### 7.2. Tạo alias và kiểm tra trên component
 
-Sau kiểm tra accessibility:
-color/feedback/error-subtle → color/red/50
-```
+1. Tạo collection `Alias` và biến Color `color/brand/default`.
+2. Trong ô giá trị của biến, chọn tùy chọn tạo alias hoặc chọn biến `Brand / color/blue/600` trong bộ chọn biến.
+3. Tạo collection `Mapped` với biến Color `button/primary/background/default` tham chiếu `color/brand/default`.
+4. Chọn layer nền của component Button và áp dụng biến Mapped vào Fill.
+5. Trong một bản thử nghiệm, thay đổi giá trị `color/blue/600`. Kiểm tra nút cập nhật và hoàn tác nếu đây chỉ là phép thử.
 
-Component không cần thay đổi token đang sử dụng:
-
-```text
-alert/error/background → color/feedback/error-subtle
-```
-
-Đây là một lợi ích quan trọng của kiến trúc token nhiều tầng.
-
----
-
-## 9. Mối quan hệ với accessibility
-
-Brand Collection không tự đảm bảo khả năng truy cập. Nó chỉ cung cấp các giá trị để những tầng phía trên lựa chọn.
-
-Khi kiểm tra độ tương phản theo tiêu chuẩn WCAG, nhóm thiết kế có thể phát hiện:
-
-* Màu chữ quá nhạt.
-* Màu nền và chữ không đủ tương phản.
-* Border không đủ rõ.
-* Trạng thái disabled khó nhận biết.
-* Màu trạng thái chỉ khác nhau quá ít.
-
-Kiến trúc token cho phép điều chỉnh tập trung:
+Tên nút và vị trí lệnh có thể thay đổi theo giao diện Figma. Khi không thấy biến trong bộ chọn, kiểm tra kiểu dữ liệu, phạm vi áp dụng và quyền truy cập thư viện.
 
 ```mermaid
 flowchart TD
-    A["Kiểm tra accessibility"] --> B{"Độ tương phản đạt chuẩn?"}
-    B -- Có --> C["Giữ nguyên token"]
-    B -- Không --> D["Chọn hoặc thêm primitive phù hợp"]
-    D --> E["Cập nhật Alias token"]
-    E --> F["Components tự động nhận giá trị mới"]
+    A["Tạo biến Brand"] --> B["Tạo alias trong Alias"]
+    B --> C["Tham chiếu từ Mapped"]
+    C --> D["Áp dụng vào Fill"]
+    D --> E{"Nút cập nhật khi thử?"}
+    E -- Có --> F["Kiểm tra màu và lưu"]
+    E -- Không --> G["Kiểm tra liên kết và mode"]
+    G --> D
 ```
 
-Tuy nhiên, không nên tạo màu chỉ dựa trên cảm tính. Mỗi tổ hợp foreground và background vẫn cần được kiểm tra thực tế.
+Nếu nút không đổi, kiểm tra từng mắt xích. Một giá trị HEX nhập trực tiếp vào Fill sẽ không tự theo biến. Cũng cần xem component có đang dùng override hoặc mode khác với dự kiến hay không.
 
----
+![Ví dụ tổ chức token màu và mã CSS trong tài liệu bàn giao của Figma](https://cdn.sanity.io/images/599r6htc/localized/1bc685cfda98cac2a63cd6c7b2f5309830853da0-2788x1454.png?auto=format&fit=max&h=1454&q=75&w=2788)
 
-## 10. Cách tạo Brand Collection trong Figma
+*Tham khảo [hướng dẫn bàn giao cho lập trình viên của Figma](https://www.figma.com/best-practices/guide-to-developer-handoff/). Cách đặt tên trong hình có thể khác ví dụ của bài.*
 
-## Bước 1: Mở Variables
+## 8. Kiểm tra độ tương phản
 
-Trong Figma:
+Brand cung cấp các màu để lựa chọn. Khả năng đọc phụ thuộc vào cặp màu thực tế, cỡ chữ và ngữ cảnh. Theo WCAG 2.2, tiêu chí 1.4.3 mức AA yêu cầu tương phản tối thiểu 4.5:1 cho chữ thông thường và 3:1 cho chữ lớn, với các ngoại lệ được nêu trong tiêu chuẩn. Chữ lớn thường là từ 18 pt, hoặc từ 14 pt nếu in đậm. Tiêu chí 1.4.11 có yêu cầu riêng cho các thành phần giao diện và đồ họa cần thiết để nhận biết thông tin.
 
-1. Mở panel **Local Variables**.
-2. Chọn **Create collection**.
-3. Đặt tên collection là:
+Tỷ lệ tương phản được tính từ độ chói tương đối của hai màu.
 
-```text
-Brand
-```
+$$
+\text{Contrast} = \frac{L_{\text{sáng}} + 0.05}{L_{\text{tối}} + 0.05}
+$$
 
----
+$L$ là độ chói tương đối từ 0 đến 1 sau khi chuyển các kênh sRGB sang giá trị tuyến tính. Tỷ lệ nằm trong khoảng 1:1 đến 21:1. Khi đối chiếu ngưỡng, dùng kết quả chưa làm tròn.
 
-## Bước 2: Tạo nhóm màu
+| Màu chữ | Màu nền | Tương phản xấp xỉ | Chữ thường AA |
+|---|---|---:|---|
+| `#D92D20` | `#FFFFFF` | 4.83:1 | Đạt |
+| `#D92D20` | `#FEECEC` | 4.24:1 | Chưa đạt |
+| `#912018` | `#FEECEC` | 7.60:1 | Đạt |
+| `#1570EF` | `#FFFFFF` | 4.57:1 | Đạt |
+| `#FEECEC` | `#FFFFFF` | 1.14:1 | Chưa đạt |
 
-Có thể tổ chức token bằng dấu `/`:
-
-```text
-color/red/100
-color/red/200
-color/red/300
-color/red/400
-color/red/500
-color/red/600
-color/red/700
-```
-
-Figma sẽ tự động hiển thị chúng thành các nhóm phân cấp.
-
-Ví dụ cấu trúc:
-
-```text
-Brand
-└── color
-    ├── red
-    │   ├── 100
-    │   ├── 200
-    │   ├── 300
-    │   └── 500
-    ├── blue
-    ├── green
-    ├── gray
-    ├── black
-    └── white
-```
-
----
-
-## Bước 3: Nhập giá trị màu trực tiếp
-
-Mỗi biến màu trong Brand Collection nên chứa giá trị trực tiếp:
-
-```text
-color/black = #000000
-color/white = #FFFFFF
-color/red/500 = #D92D20
-```
-
-Không nên alias sang một token khác ở chính tầng primitive nếu việc đó không có mục đích rõ ràng.
-
----
-
-## Bước 4: Tạo thang số
-
-Tạo các biến kiểu **Number**:
-
-```text
-number/0
-number/2
-number/4
-number/8
-number/12
-number/16
-number/24
-number/32
-number/40
-number/48
-```
-
-Những giá trị này sẽ được Alias Collection tham chiếu để tạo ra:
-
-```text
-spacing/xs
-spacing/sm
-spacing/md
-spacing/lg
-radius/sm
-radius/md
-font/size/body
-font/size/heading
-```
-
----
-
-## Bước 5: Tạo giá trị typography cơ sở
-
-Tạo các biến kiểu **String** cho những thông tin phù hợp:
-
-```text
-font/family/primary = "Inter"
-font/style/regular = "Regular"
-font/style/medium = "Medium"
-font/style/semibold = "Semi Bold"
-font/style/bold = "Bold"
-```
-
-Cần lưu ý rằng khả năng áp dụng variable trực tiếp vào từng thuộc tính typography có thể phụ thuộc vào tính năng Figma đang hỗ trợ. Trong một số trường hợp, typography vẫn cần kết hợp với Text Styles.
-
----
-
-## Bước 6: Kiểm tra quy tắc đặt tên
-
-Đảm bảo token:
-
-* Không chứa tên component.
-* Không chứa tên trạng thái UI.
-* Không chứa vai trò ngữ nghĩa.
-* Có cấu trúc phân cấp rõ ràng.
-* Có thể mở rộng trong tương lai.
-* Không trùng giá trị hoặc trùng ý nghĩa một cách không cần thiết.
-
----
-
-## 11. Ví dụ Brand Collection hoàn chỉnh
-
-```text
-Brand
-├── color
-│   ├── neutral
-│   │   ├── 0
-│   │   ├── 50
-│   │   ├── 100
-│   │   ├── 200
-│   │   ├── 300
-│   │   ├── 400
-│   │   ├── 500
-│   │   ├── 600
-│   │   ├── 700
-│   │   ├── 800
-│   │   ├── 900
-│   │   └── 1000
-│   ├── red
-│   │   ├── 50
-│   │   ├── 100
-│   │   ├── 200
-│   │   ├── 300
-│   │   ├── 400
-│   │   ├── 500
-│   │   ├── 600
-│   │   └── 700
-│   ├── blue
-│   ├── green
-│   └── yellow
-│
-├── number
-│   ├── 0
-│   ├── 2
-│   ├── 4
-│   ├── 8
-│   ├── 12
-│   ├── 16
-│   ├── 20
-│   ├── 24
-│   ├── 32
-│   ├── 40
-│   └── 48
-│
-└── font
-    ├── family
-    │   ├── primary
-    │   └── secondary
-    └── style
-        ├── regular
-        ├── medium
-        ├── semibold
-        └── bold
-```
-
----
-
-## 12. Ví dụ áp dụng trong hệ thống thực tế
-
-Giả sử một ứng dụng có màu thương hiệu chính là xanh dương.
-
-### Brand Collection
-
-```text
-color/blue/50  = #EFF8FF
-color/blue/100 = #D1E9FF
-color/blue/500 = #2E90FA
-color/blue/600 = #1570EF
-color/blue/700 = #175CD3
-```
-
-### Alias Collection
-
-```text
-color/brand/subtle = color/blue/50
-color/brand/default = color/blue/600
-color/brand/strong = color/blue/700
-```
-
-### Mapped Collection
-
-```text
-button/primary/background/default = color/brand/default
-button/primary/background/hover = color/brand/strong
-badge/brand/background = color/brand/subtle
-```
-
-### Component
-
-```text
-Primary Button
-├── Default → button/primary/background/default
-└── Hover   → button/primary/background/hover
-```
-
-Nếu thương hiệu thay đổi màu xanh cơ sở, nhóm thiết kế chỉ cần cập nhật các giá trị hoặc liên kết token phù hợp, thay vì chỉnh sửa từng button riêng lẻ.
-
----
-
-## 13. Phép ẩn dụ “rễ cây”
-
-Brand Collection có thể được hình dung như rễ của một cái cây.
+Ví dụ, chữ đỏ `#D92D20` trên nền hồng nhạt `#FEECEC` chưa đạt 4.5:1 cho chữ thường. Chọn chữ `#912018` trên nền đó cho khoảng 7.60:1. Nếu nền là phần trang trí của một thông báo, hãy kiểm tra thêm chữ, biểu tượng và các dấu hiệu trạng thái cần thiết. Dùng nhãn hoặc biểu tượng cùng màu để truyền đạt lỗi.
 
 ```mermaid
-flowchart BT
-    A["Brand Collection<br/>Rễ cây"] --> B["Alias Collection<br/>Thân và cành"]
-    B --> C["Mapped Collection<br/>Lá và chức năng"]
-    C --> D["UI Components<br/>Thành quả nhìn thấy được"]
+flowchart TD
+    A["Chọn cặp chữ và nền"] --> B["Tính tương phản"]
+    B --> C{"Đạt ngưỡng áp dụng?"}
+    C -- Có --> D["Kiểm tra trong UI"]
+    C -- Không --> E["Chọn primitive khác"]
+    E --> F["Cập nhật alias phù hợp"]
+    F --> B
 ```
 
-* **Brand Collection** cung cấp nguồn giá trị cơ bản.
-* **Alias Collection** tổ chức các giá trị theo ý nghĩa.
-* **Mapped Collection** gắn các ý nghĩa vào từng mục đích giao diện.
-* **Components** là phần người dùng trực tiếp nhìn thấy và tương tác.
+Cập nhật alias có thể ảnh hưởng nhiều component. Kiểm tra các nơi sử dụng cùng token và các trạng thái như hover, focus, pressed, disabled. Một số thành phần bị vô hiệu hóa có ngoại lệ về tương phản theo WCAG, nhưng vẫn nên kiểm tra khả năng nhận biết trạng thái trong ngữ cảnh.
 
-Nếu lớp Brand thiếu nhất quán hoặc tổ chức kém, các lớp phía trên sẽ khó mở rộng và bảo trì.
+### 8.1. So sánh bằng biểu đồ
 
----
-
-## 14. Những điều không nên làm
-
-### Không gán vai trò vào primitive token
-
-Không nên:
-
-```text
-color/error = #D92D20
-color/button-primary = #1570EF
-```
-
-Nên:
-
-```text
-color/red/500 = #D92D20
-color/blue/600 = #1570EF
-```
-
-Sau đó đặt vai trò trong Alias Collection:
-
-```text
-color/feedback/error = color/red/500
-color/brand/default = color/blue/600
-```
-
----
-
-### Không sử dụng mã màu trực tiếp trong component
-
-Không nên:
-
-```text
-Button background = #1570EF
-```
-
-Nên:
-
-```text
-Button background
-→ button/primary/background
-→ color/brand/default
-→ color/blue/600
-→ #1570EF
-```
-
----
-
-### Không tạo thang giá trị thiếu quy luật
-
-Không nên:
-
-```text
-blue/light
-blue/lighter
-blue/a-bit-dark
-blue/normal
-blue/really-dark
-```
-
-Nên:
-
-```text
-blue/50
-blue/100
-blue/200
-blue/300
-blue/500
-blue/700
-```
-
-Thang số dễ sắp xếp, mở rộng và chuyển đổi sang code hơn.
-
----
-
-### Không tạo quá nhiều primitive không được sử dụng
-
-Một bảng màu có hàng trăm token nhưng chỉ một phần nhỏ được sử dụng sẽ:
-
-* Làm collection khó tìm kiếm.
-* Tăng chi phí quản lý.
-* Khiến designer lựa chọn thiếu nhất quán.
-* Làm token export sang code trở nên cồng kềnh.
-
-Chỉ nên tạo các thang giá trị có chủ đích và có khả năng được sử dụng thực tế.
-
----
-
-## 15. Rủi ro và giới hạn
-
-### 15.1. Brand token bị gắn với ngữ nghĩa
-
-Nếu đặt tên primitive theo mục đích như `error`, `success` hoặc `button`, hệ thống sẽ khó tái sử dụng và khó đổi theme.
-
-### 15.2. Thang màu không đủ linh hoạt
-
-Nếu chỉ có:
-
-```text
-red/1
-red/2
-red/3
-```
-
-việc chèn thêm sắc độ nằm giữa các giá trị cũ sẽ khó khăn.
-
-### 15.3. Dùng primitive trực tiếp trong component
-
-Điều này làm mất lợi ích của kiến trúc nhiều tầng. Khi đổi thương hiệu hoặc theme, nhóm thiết kế sẽ phải cập nhật nhiều component thủ công.
-
-### 15.4. Giá trị số không có quy luật
-
-Nếu spacing được tạo tùy ý như `13`, `19`, `27`, giao diện sẽ thiếu nhịp điệu và khó duy trì tính nhất quán.
-
-### 15.5. Một Brand Collection không đủ cho hệ thống đa thương hiệu
-
-Trong hệ thống multi-brand, các giá trị như font, màu thương hiệu hoặc radius có thể thay đổi theo từng thương hiệu. Khi đó cần:
-
-* Sử dụng modes.
-* Tách collection.
-* Hoặc đưa một số giá trị lên tầng Alias.
-
-### 15.6. Token không thay thế việc kiểm thử
-
-Có hệ thống token tốt không đồng nghĩa giao diện tự động đạt chuẩn accessibility. Vẫn cần kiểm tra:
-
-* Contrast.
-* Trạng thái focus.
-* Cỡ chữ.
-* Khoảng cách tương tác.
-* Dark mode.
-* High-contrast mode.
-* Các trạng thái hover, pressed và disabled.
-
----
-
-## 16. Checklist xây dựng Brand Collection
-
-### Cấu trúc
-
-* [ ] Đã tạo collection tên `Brand`.
-* [ ] Token được tổ chức theo nhóm rõ ràng.
-* [ ] Tên token sử dụng cùng một quy tắc.
-* [ ] Không chứa tên component.
-* [ ] Không chứa vai trò ngữ nghĩa.
-
-### Màu sắc
-
-* [ ] Mỗi màu có thang sáng đến tối.
-* [ ] Số lớn hơn tương ứng với màu tối hơn.
-* [ ] Có khoảng trống để chèn `50`, `250` hoặc `750`.
-* [ ] Có neutral scale.
-* [ ] Có giá trị trắng và đen khi cần.
-
-### Typography
-
-* [ ] Có font family cơ sở.
-* [ ] Có font style hoặc font weight cần thiết.
-* [ ] Đã cân nhắc trường hợp multi-brand.
-* [ ] Không tạo biến typography không thể áp dụng thực tế.
-
-### Number scale
-
-* [ ] Có một thang số thống nhất.
-* [ ] Các giá trị spacing tuân theo quy luật.
-* [ ] Có thể tái sử dụng cho font size, radius và component size.
-* [ ] Không có quá nhiều giá trị tùy ý.
-
-### Khả năng mở rộng
-
-* [ ] Component không sử dụng primitive trực tiếp.
-* [ ] Alias Collection sẽ tham chiếu đến Brand.
-* [ ] Có thể thay đổi theme hoặc thương hiệu trong tương lai.
-* [ ] Token có thể ánh xạ sang code dễ dàng.
-
----
-
-## 17. Trả lời câu hỏi ôn tập
-
-### Câu 1: Mục đích chính của Brand Collection là gì?
-
-Brand Collection tạo ra lớp nền tảng cho hệ thống design token. Nó lưu trữ các giá trị nguyên thủy như mã màu HEX, font family, font weight và thang số để các tầng Alias, Mapped và component tham chiếu.
-
-Brand Collection giúp loại bỏ việc sử dụng các giá trị hard-code rải rác trong file thiết kế.
-
----
-
-### Câu 2: Áp dụng Brand Collection vào một design system thực tế như thế nào?
-
-Trong một design system thực tế, trước tiên cần xác định các thang giá trị cơ sở:
-
-* Color scale.
-* Neutral scale.
-* Number scale.
-* Font family.
-* Font style.
-* Border width.
-* Radius scale nếu cần.
-
-Sau đó tạo chúng thành Figma Variables trong Brand Collection.
-
-Tiếp theo, Alias Collection sẽ tham chiếu đến Brand Collection để tạo các token mang ý nghĩa như:
-
-```text
-color/text/primary
-color/background/brand
-spacing/medium
-font/weight/heading
-```
-
-Cuối cùng, Mapped Collection sẽ gắn các token đó vào từng component và trạng thái cụ thể.
-
----
-
-### Câu 3: Các bước và ý tưởng chính trong bài học là gì?
-
-Các bước chính gồm:
-
-1. Hiểu Brand Collection là tầng primitive.
-2. Tạo một variable collection mới trong Figma.
-3. Xây dựng các thang màu.
-4. Sử dụng quy tắc đặt tên theo thang 100.
-5. Tạo thang số dùng chung.
-6. Lưu các giá trị typography cơ sở phù hợp.
-7. Không gán vai trò UI cho Brand token.
-8. Chuẩn bị Brand Collection làm nguồn tham chiếu cho Alias Collection.
-
----
-
-### Câu 4: Rủi ro hoặc giới hạn cần lưu ý là gì?
-
-Rủi ro lớn nhất là sử dụng Brand token như semantic token hoặc sử dụng trực tiếp trong component.
-
-Điều này tạo ra sự phụ thuộc giữa giá trị nguyên thủy và mục đích giao diện, khiến hệ thống:
-
-* Khó đổi theme.
-* Khó hỗ trợ nhiều thương hiệu.
-* Khó thay đổi màu theo accessibility.
-* Khó bảo trì.
-* Khó đồng bộ với code.
-
-Ngoài ra, việc tạo quá nhiều primitive token mà không có quy tắc cũng làm collection trở nên phức tạp và khó sử dụng.
-
----
-
-## 18. Tóm tắt bài học
-
-**Brand Collection** là lớp gốc của kiến trúc design token ba tầng.
-
-Collection này lưu trữ mọi giá trị ở dạng thuần túy nhất:
-
-```text
-#797929
-#000000
-16
-24
-Inter
-Semi Bold
-```
-
-Ở tầng Brand:
-
-* Màu chưa có vai trò.
-* Khoảng cách chưa gắn với component.
-* Font chưa gắn với heading hoặc body.
-* Giá trị số chưa gắn với một mục đích cụ thể.
-
-Brand Collection chỉ cung cấp nền tảng để các tầng phía trên xây dựng ý nghĩa và hành vi.
+Mỗi cột biểu diễn tỷ lệ của một cặp màu trong bảng. Đường ngang đánh dấu ngưỡng 4.5:1 cho chữ thông thường. Các nhãn được làm tròn để dễ đọc.
 
 ```mermaid
-flowchart LR
-    A["Brand<br/>Giá trị"] --> B["Alias<br/>Ý nghĩa"]
-    B --> C["Mapped<br/>Mục đích UI"]
-    C --> D["Components<br/>Ứng dụng thực tế"]
+xychart-beta
+    title "Tương phản của các cặp màu"
+    x-axis ["Đỏ / trắng", "Đỏ / hồng", "Đỏ đậm / hồng", "Xanh / trắng"]
+    y-axis "Tỷ lệ" 0 --> 8
+    bar [4.83, 4.24, 7.60, 4.57]
+    line [4.5, 4.5, 4.5, 4.5]
 ```
 
-Một Brand Collection được tổ chức tốt giúp design system:
+Cột thứ hai thấp hơn đường ngưỡng. Để kiểm tra một cặp màu mới, dùng tỷ lệ chưa làm tròn như trong mã Python bên dưới.
 
-* Nhất quán hơn.
-* Dễ mở rộng hơn.
-* Dễ hỗ trợ theme hơn.
-* Dễ hỗ trợ nhiều thương hiệu hơn.
-* Dễ kiểm tra accessibility hơn.
-* Dễ đồng bộ giữa thiết kế và code hơn.
+## 9. Dựng biểu đồ bằng Python
 
-> Brand Collection không mô tả giá trị được sử dụng ở đâu. Nó chỉ định nghĩa những giá trị mà toàn bộ hệ thống có thể sử dụng.
+Đoạn mã dưới đây tạo hai hình bằng Matplotlib. Hình thứ nhất hiển thị đúng các sắc xanh trong bảng ví dụ. Hình thứ hai so sánh tỷ lệ tương phản của các cặp màu với ngưỡng 4.5:1. Có thể chạy trong Jupyter hoặc lưu thành tệp Python.
+
+Cài thư viện nếu môi trường chưa có bằng lệnh sau.
+
+```bash
+python -m pip install matplotlib
+```
+
+```python
+import matplotlib.pyplot as plt
+from matplotlib.patches import Rectangle
+
+blues = [
+    ("50", "#EFF8FF"),
+    ("100", "#D1E9FF"),
+    ("500", "#2E90FA"),
+    ("600", "#1570EF"),
+    ("700", "#175CD3"),
+]
+
+def luminance(hex_color):
+    rgb = [int(hex_color[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    linear = [
+        c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+        for c in rgb
+    ]
+    return sum(c * w for c, w in zip(linear, (0.2126, 0.7152, 0.0722)))
+
+def contrast(a, b):
+    dark, light = sorted((luminance(a), luminance(b)))
+    return (light + 0.05) / (dark + 0.05)
+
+# Hình 1 dùng các ô có chiều rộng bằng nhau để dễ so sánh.
+fig, ax = plt.subplots(figsize=(9, 2.5), layout="constrained")
+for i, (level, color) in enumerate(blues):
+    ax.add_patch(Rectangle((i, 0.35), 0.96, 0.65,
+                           facecolor=color, edgecolor="#CBD5E1"))
+    ax.text(i + 0.48, 0.22, f"Blue {level}", ha="center", fontsize=10)
+    ax.text(i + 0.48, 0.07, color, ha="center", fontsize=9, color="#334155")
+ax.set(xlim=(0, len(blues)), ylim=(0, 1.25), title="Thang màu Blue")
+ax.axis("off")
+fig.savefig("blue-scale.svg", bbox_inches="tight")
+
+# Hình 2 so sánh độ tương phản theo đúng giá trị chưa làm tròn.
+pairs = [
+    ("Đỏ / trắng", "#D92D20", "#FFFFFF"),
+    ("Đỏ / hồng nhạt", "#D92D20", "#FEECEC"),
+    ("Đỏ đậm / hồng nhạt", "#912018", "#FEECEC"),
+    ("Xanh / trắng", "#1570EF", "#FFFFFF"),
+]
+ratios = [contrast(fg, bg) for _, fg, bg in pairs]
+fig, ax = plt.subplots(figsize=(8, 3.8), layout="constrained")
+colors = ["#16805D" if r >= 4.5 else "#B7791F" for r in ratios]
+bars = ax.barh([name for name, _, _ in pairs], ratios, color=colors)
+ax.invert_yaxis()
+ax.axvline(4.5, color="#334155", linestyle="--", label="Ngưỡng 4.5:1")
+ax.bar_label(bars, labels=[f"{r:.2f}:1" for r in ratios], padding=4)
+ax.set(xlim=(0, 9), xlabel="Tỷ lệ tương phản", title="Kiểm tra chữ thông thường")
+ax.grid(axis="x", alpha=0.18)
+ax.set_axisbelow(True)
+ax.legend(loc="lower right")
+fig.savefig("contrast-check.svg", bbox_inches="tight")
+plt.show()
+```
+
+Các tệp SVG được tạo trong thư mục đang chạy mã. Nếu cần đưa vào bài học, bạn có thể lưu chúng trong thư mục `assets/` cạnh bài và chèn bằng đường dẫn tương đối. Mã không cần tải ảnh từ Internet.
+
+## 10. Ví dụ có lời giải
+
+**Bài toán** — Một ứng dụng có nút chính và badge thương hiệu. Nút cần nền xanh đậm, badge cần nền xanh rất nhạt. Hãy xây chuỗi token và giải thích cách đổi màu nút.
+
+1. Tạo `color/blue/50 = #EFF8FF` và `color/blue/600 = #1570EF` trong Brand.
+2. Tạo `color/brand/subtle → color/blue/50` và `color/brand/default → color/blue/600` trong Alias.
+3. Tạo `badge/brand/background → color/brand/subtle` và `button/primary/background/default → color/brand/default` trong Mapped.
+4. Áp dụng hai token Mapped vào Fill tương ứng. Kiểm tra chữ trên nút và badge với màu nền thực tế.
+5. Nếu chỉ nút cần đổi sắc còn badge giữ nguyên, kiểm tra những nơi dùng `color/brand/default` trước. Nếu vai trò này còn được dùng ở nơi khác, tạo hoặc điều chỉnh một alias dành riêng cho mục đích của nút khi phù hợp.
+
+Kết quả là hai component có thể dùng hai sắc xanh khác nhau. Chuỗi tham chiếu cho biết thay đổi ở mỗi tầng sẽ lan đến những nơi nào.
+
+## 11. Bài tự thực hành
+
+**Đề bài** — Tạo một ô nhập có trạng thái lỗi. Dùng ba mức đỏ từ bảng ở mục 5.3 và thang số có `8`, `16`.
+
+- [ ] Tạo biến Color và Number cần thiết trong Brand.
+- [ ] Tạo alias cho màu phản hồi lỗi và khoảng cách trung bình.
+- [ ] Tạo token Mapped cho viền lỗi và padding của ô nhập.
+- [ ] Áp dụng token lên component, thêm thông báo lỗi bằng chữ.
+- [ ] Kiểm tra tương phản của chữ thông báo với nền thực tế.
+- [ ] Thử thay đổi alias màu lỗi và quan sát những nơi bị ảnh hưởng.
+
+<details>
+<summary>Xem gợi ý đối chiếu sau khi tự làm</summary>
+
+Một cách tổ chức phù hợp là `color/feedback/error → color/red/500` và `spacing/medium → number/16`. Ở Mapped, dùng `input/error/border → color/feedback/error` và `input/padding → spacing/medium`.
+
+Nếu dùng chữ đỏ trên nền hồng nhạt, cặp `#D92D20` và `#FEECEC` đạt khoảng 4.24:1. Có thể tạo alias riêng cho chữ lỗi trỏ đến `color/red/700`, sau đó kiểm tra cặp màu mới. Viền và chữ có yêu cầu kiểm tra riêng.
+
+</details>
+
+## 12. Lỗi thường gặp
+
+| Lỗi | Cách xử lý |
+|---|---|
+| Đặt `color/error` trong Brand | Dùng tên sắc độ như `color/red/500`, rồi định nghĩa vai trò lỗi ở Alias. |
+| Nhập HEX vào từng component | Liên kết Fill với token Mapped nếu hệ thống dùng ba tầng. |
+| Tạo nhiều mức gần như giống nhau | Kiểm tra nhu cầu sử dụng và gộp các mức dư thừa. |
+| Dùng cùng alias cho hai vai trò cần đổi độc lập | Tạo hai alias cùng tham chiếu một primitive khi cần. |
+| Xem `600` là tên style dùng được với mọi font | Kiểm tra tên style của font và ánh xạ sang trọng số khi viết code. |
+| Chỉ kiểm tra một theme | Kiểm tra các cặp màu và trạng thái trong từng mode. |
+| Đổi padding trực tiếp trên canvas rồi mất liên kết | Mở thuộc tính và gắn lại biến Number nếu thao tác đã tách biến. |
+
+Một Brand Collection lớn cần có quy ước quản lý và người chịu trách nhiệm cập nhật. Hãy tránh thêm primitive chỉ để dự phòng khi chưa có nhu cầu rõ ràng. Các nhóm có thể chọn cách chia collection khác khi hỗ trợ nhiều thương hiệu hoặc nhiều nền tảng.
+
+## 13. Checklist kiểm tra
+
+- [ ] Brand có nhóm màu, số và font với quy tắc đặt tên nhất quán.
+- [ ] Các mức màu có thứ tự rõ ràng và còn chỗ bổ sung khi cần.
+- [ ] Token cơ sở tránh tên trạng thái hoặc component trong kiến trúc đang dùng.
+- [ ] Alias và Mapped trỏ đúng kiểu dữ liệu, không tạo vòng tham chiếu.
+- [ ] Component thực sự liên kết với biến dự kiến.
+- [ ] Cặp màu chữ và nền được kiểm tra theo ngưỡng phù hợp.
+- [ ] Các mode và trạng thái quan trọng được kiểm tra.
+- [ ] Quy tắc tên và đơn vị đã được thống nhất với nhóm phát triển.
+
+## 14. Câu hỏi ôn tập
+
+Hãy tự chọn đáp án trước khi đọc phần giải thích.
+
+### Câu 1
+
+Trong kiến trúc ba tầng của bài, token nào phù hợp nhất với Brand?
+
+A. `color/blue/600 = #1570EF`  
+B. `color/feedback/error → color/red/500`  
+C. `button/primary/background → color/brand/default`  
+D. `input/error/border → color/feedback/error`  
+
+**Đáp án:** A. **Giải thích:** A lưu một giá trị màu theo thang. B thể hiện vai trò ngữ nghĩa, còn C và D chỉ mục đích cụ thể của component.
+
+### Câu 2
+
+Một thang đang có `red/200` và `red/300`. Bạn cần thêm một sắc ở giữa mà giữ tên cũ. Chọn tên nào theo quy ước của bài?
+
+A. `red/after-300`  
+B. `red/250`  
+C. `red/error`  
+D. `red/200-new`  
+
+**Đáp án:** B. **Giải thích:** 250 nằm giữa 200 và 300 theo thứ tự đặt tên. A và D làm mất tính nhất quán, C gán vai trò lỗi.
+
+### Câu 3
+
+Cả padding của card và cỡ chữ body đang tham chiếu `number/16`. Nhóm muốn đổi riêng padding. Cách nào phù hợp?
+
+A. Đổi `number/16` thành 20 ngay lập tức.  
+B. Xóa biến số và nhập giá trị thủ công vào mọi card.  
+C. Đổi alias spacing của card sang một mức số phù hợp.  
+D. Đổi tên font thành `20`.  
+
+**Đáp án:** C. **Giải thích:** Alias riêng cho phép thay đổi padding mà giữ cỡ chữ. A có thể làm đổi cả hai, B tăng công bảo trì, D sai loại dữ liệu.
+
+### Câu 4
+
+Chữ thường `#D92D20` trên nền `#FEECEC` có tương phản khoảng 4.24:1. Kết luận nào đúng với ngưỡng AA 4.5:1?
+
+A. Đạt vì tỷ lệ lớn hơn 3:1.  
+B. Đạt vì cả hai màu đều thuộc thang đỏ.  
+C. Đạt nếu tăng độ bão hòa mà không đo lại.  
+D. Chưa đạt, cần chọn cặp màu phù hợp và đo lại.  
+
+**Đáp án:** D. **Giải thích:** Chữ thường cần ít nhất 4.5:1 trong trường hợp áp dụng tiêu chí này. Ngưỡng 3:1 áp dụng cho chữ lớn theo định nghĩa WCAG, và tên thang không quyết định tương phản.
+
+### Câu 5
+
+Nút không đổi màu sau khi sửa primitive. Bước kiểm tra nào hữu ích nhất?
+
+A. Xem Fill có gắn đúng biến và lần theo chuỗi alias, mode.  
+B. Đổi tên nút thành `Primary`.  
+C. Tăng số lượng primitive trong Brand.  
+D. Chuyển tất cả biến Color thành String.  
+
+**Đáp án:** A. **Giải thích:** Liên kết, mode và override quyết định giá trị nút đang dùng. Các thao tác còn lại không xác minh chuỗi tham chiếu.
+
+### Câu 6
+
+Với theme sáng và tối, cách tổ chức nào cho phép cùng token chữ có hai tham chiếu?
+
+A. Tạo một mã HEX duy nhất rồi dùng cho mọi nền.  
+B. Tạo hai mode ở collection Alias và chọn tham chiếu phù hợp cho từng mode.  
+C. Đổi mọi component thành primitive.  
+D. Chỉ đổi tên collection thành `Dark`.  
+
+**Đáp án:** B. **Giải thích:** Modes cung cấp các giá trị theo bối cảnh cho cùng biến. Đổi tên collection không tạo giá trị mode mới.
+
+### Câu 7
+
+**Đúng hay sai** — Token `input/error/border` mô tả mục đích cụ thể của một component.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Tên chứa ô nhập, trạng thái lỗi và thuộc tính viền, phù hợp với tầng Mapped trong ví dụ.
+
+### Câu 8
+
+**Đúng hay sai** — Chỉ cần có thang màu Brand là mọi cặp chữ và nền tự đạt WCAG.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Cần kiểm tra tương phản của từng cặp thực tế theo cỡ chữ và tiêu chí áp dụng.
+
+### Câu 9
+
+**Đúng hay sai** — Hai alias khác vai trò có thể cùng tham chiếu một primitive.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** A. **Giải thích:** Ví dụ `spacing/medium` và `font/size/body` cùng có thể tham chiếu `number/16`, đồng thời vẫn cho phép đổi từng vai trò riêng.
+
+### Câu 10
+
+**Đúng hay sai** — Biến String `Semi Bold` luôn có thể thay trực tiếp cho số `600` trong mọi thuộc tính typography.
+
+A. Đúng  
+B. Sai  
+
+**Đáp án:** B. **Giải thích:** Tên style và trọng số số học là hai dạng dữ liệu khác nhau. Cần kiểm tra font và thuộc tính đích để ánh xạ phù hợp.
+
+### Câu 11
+
+Vì sao một design system có thể đặt `font/family/primary` ở Alias khi hỗ trợ nhiều thương hiệu?
+
+**Đáp án:** Mỗi thương hiệu có thể chọn font riêng qua mode hoặc tham chiếu phù hợp, trong khi component giữ cùng tên vai trò. Font thực tế và style vẫn cần được kiểm tra trong từng bối cảnh.
+
+## 15. Tóm tắt kiến thức
+
+- Brand lưu giá trị cơ sở, Alias đặt tên theo vai trò, Mapped liên kết vai trò với component trong kiến trúc của bài.
+- Thang màu dùng nhãn có thứ tự, thang số và font có thể được tái sử dụng qua các alias độc lập.
+- Khi đổi một token, cần xem phạm vi ảnh hưởng, kiểm tra mode và đo lại độ tương phản của giao diện.
+- Figma Variables hỗ trợ liên kết và modes. Text Styles có thể kết hợp nhiều thuộc tính typography.
+
+## 16. Tài liệu tham khảo
+
+1. [Figma — Create and manage variables and collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections) — tạo collection và quản lý biến.
+2. [Figma — Apply variables to designs](https://help.figma.com/hc/en-us/articles/15343107263511-Apply-variables-to-designs) — gắn biến vào thuộc tính thiết kế.
+3. [Figma — Modes for variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables) — thiết lập và chuyển mode.
+4. [Figma — The difference between variables and styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles) — kết hợp variables với styles.
+5. [W3C — Understanding Contrast (Minimum)](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum) — ngưỡng và ngoại lệ cho tương phản chữ.
+6. [W3C — WCAG 2.2, Non-text Contrast](https://www.w3.org/TR/WCAG22/#non-text-contrast) — yêu cầu cho thông tin hình ảnh và thành phần giao diện liên quan.

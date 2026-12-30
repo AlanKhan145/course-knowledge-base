@@ -1,645 +1,334 @@
-﻿# Unit 15 — Conjunctions and Connecting Words: Từ nối và liên từ
+---
+id: english-vocabulary-elementary--unit-15
+title: "Unit 15 — Conjunctions and Connecting Words"
+description: "Dùng liên từ và từ nối tiếng Anh để diễn đạt nguyên nhân, kết quả, tương phản, thời gian, điều kiện và so sánh."
+order: 15
+difficulty: beginner
+language: vi
+tags: [english, vocabulary, grammar, a1-a2, conjunctions]
+objectives:
+  - Phân biệt được because và so trong câu nguyên nhân và kết quả.
+  - Kết hợp được các mệnh đề bằng but, although, though, when và if.
+  - Chọn được vị trí phù hợp cho also, too và as well.
+  - Viết được đoạn văn ngắn sử dụng ít nhất năm từ nối.
+assessment: true
+---
 
-> Module 03: Từ vựng và ngữ pháp Giáo trình: English Vocabulary in Use — Elementary, Unit 15 Trang sách: 34–35 (PDF trang 37–38) Trình độ: A1–A2 Hình thức: Giải thích tiếng Việt · Ví dụ song ngữ · Luyện tập ứng dụng
+# Unit 15 — Conjunctions and Connecting Words
 
-## 1. Tổng quan và mục tiêu bài học
+> [!SUMMARY] Từ nối giúp diễn đạt quan hệ giữa các ý
+> Dùng **because** để nêu lý do, **so** để giới thiệu kết quả và **although** để nêu tình huống trái với điều thường được mong đợi. Chọn từ theo quan hệ giữa hai ý rồi kiểm tra cấu trúc câu.
 
-Hãy quan sát hai câu tiếng Anh:
+## 1. Tổng quan
 
-- I was tired. — Tôi đã mệt.
-- I went to bed. — Tôi đã đi ngủ.
+Hai câu *I was tired* (Tôi mệt) và *I went to bed* (Tôi đi ngủ) cho biết hai sự việc. Khi muốn nói rõ lý do đi ngủ, ta có thể viết *I went to bed because I was tired*. Khi muốn đưa kết quả ra sau, ta viết *I was tired, so I went to bed*. Cả hai câu đều diễn đạt mối quan hệ giữa sự mệt mỏi và việc đi ngủ.
 
-Hai câu này diễn đạt hai sự việc có liên quan, nhưng chưa nói rõ mối quan hệ giữa chúng.
+Bài học luyện các liên từ cơ bản cùng một số từ có chức năng bổ sung, giới hạn và so sánh. Trình độ phù hợp là A1–A2. Chủ đề tương ứng với Unit 15 của *English Vocabulary in Use — Elementary*.
 
-Khi sử dụng từ nối so, chúng ta có thể kết hợp thành:
+## 2. Mục tiêu học tập
 
-I was tired, so I went to bed.
+Sau bài học, bạn có thể
 
-→ Tôi đã mệt, vì vậy tôi đi ngủ.
+- [ ] Nêu chức năng của and, but, because, so, when, before, after, although, though và if.
+- [ ] Viết lại cùng một ý bằng because hoặc so.
+- [ ] Phân biệt thời điểm với điều kiện qua when và if.
+- [ ] Sử dụng only, even, like, than, also, too và as well trong câu đơn giản.
+- [ ] Viết đoạn văn 60–80 từ về gia đình và thói quen, có ít nhất năm từ nối.
 
-Nếu muốn giải thích nguyên nhân, chúng ta có thể đổi cách diễn đạt:
+## 3. Kiến thức cần chuẩn bị
 
-I went to bed because I was tired.
+Bạn nên nhận diện được chủ ngữ, động từ và các câu ở thì hiện tại đơn, quá khứ đơn. **Mệnh đề** là một đơn vị có chủ ngữ và động từ. Trong *I stayed home because it was raining*, hai mệnh đề là *I stayed home* và *it was raining*. Từ *because* cho biết mệnh đề thứ hai giải thích lý do.
 
-→ Tôi đi ngủ bởi vì tôi đã mệt.
+## 4. Thử đoán trước
 
-Như vậy, từ nối không chỉ giúp câu văn tự nhiên hơn mà còn thể hiện quan hệ giữa các ý.
+1. Trong *It was cold, so I closed the window*, việc nào là nguyên nhân?
+2. *I will call you when I arrive* và *I will call you if I arrive early* khác nhau thế nào?
 
-### Mục tiêu học tập
+Hãy thử trả lời trước khi đọc tiếp. Bạn có thể quay lại kiểm tra sau khi học mục 5.
 
-Sau khi hoàn thành bài học, bạn có thể:
+## 5. Kiến thức cốt lõi
 
-1. Nhận diện và giải thích chức năng của các liên từ cơ bản như and, but, because, so, when, although và if.
-2. Phân biệt cách diễn đạt nguyên nhân, kết quả, tương phản, thời gian và điều kiện.
-3. Sử dụng đúng những từ nối bổ sung như only, even, like, than, also, too và as well.
-4. Kết hợp hai câu đơn thành một câu có ý nghĩa rõ ràng.
-5. Viết đoạn văn ngắn về gia đình, thói quen và trải nghiệm cá nhân bằng các từ nối đã học.
+### 5.1. Chọn từ theo quan hệ giữa hai ý
 
-## 2. Basic Conjunctions — Các liên từ cơ bản
+**Liên từ** nối các từ, cụm từ hoặc mệnh đề. Một số từ khác như *only*, *even* và *also* có thể bổ sung hoặc nhấn mạnh thông tin mà không đóng vai trò liên từ trong các ví dụ dưới đây.
 
-Conjunction /kənˈdʒʌŋkʃən/ là liên từ, được dùng để kết nối từ, cụm từ hoặc các phần của câu.
+| Muốn diễn đạt | Từ thường dùng | Ví dụ |
+| --- | --- | --- |
+| Bổ sung | and | I read and write. |
+| Tương phản | but, although, though | It was cold, but we went out. |
+| Nguyên nhân | because | I stayed home because I was ill. |
+| Kết quả | so | I was ill, so I stayed home. |
+| Thời điểm | when | Call me when you arrive. |
+| Thứ tự | before, after | I read after dinner. |
+| Điều kiện | if | If it rains, we will stay home. |
+| Giới hạn, nhấn mạnh | only, even | Only Mai came. Even Tom came. |
+| So sánh | like, than | She looks like her sister. She is taller than me. |
+| Bổ sung thông tin | also, too, as well | I also study French. |
 
-Trong bài học này, chúng ta tập trung vào 10 liên từ thường gặp.
+Sơ đồ giúp chọn nhóm từ khi bạn đã biết mình muốn diễn đạt điều gì.
 
-| Liên từ  | Nghĩa tiếng Việt | Chức năng                       |
-| -------- | ---------------- | ------------------------------- |
-| and      | và               | Bổ sung thông tin               |
-| but      | nhưng            | Diễn đạt sự tương phản          |
-| because  | bởi vì           | Nêu nguyên nhân                 |
-| so       | vì vậy, nên      | Nêu kết quả                     |
-| when     | khi              | Xác định thời điểm              |
-| before   | trước khi        | Diễn đạt sự việc xảy ra trước   |
-| after    | sau khi          | Diễn đạt sự việc xảy ra sau     |
-| although | mặc dù           | Diễn đạt sự tương phản, bất ngờ |
-| though   | mặc dù           | Tương tự although               |
-| if       | nếu              | Đưa ra điều kiện                |
+```mermaid
+flowchart TD
+    A["Quan hệ giữa hai ý"] --> B["Nguyên nhân hoặc kết quả"]
+    A --> C["Tương phản"]
+    A --> D["Thời gian hoặc điều kiện"]
+    A --> E["Bổ sung"]
+    B --> F["because / so"]
+    C --> G["but / although / though"]
+    D --> H["when / before / after / if"]
+    E --> I["and / also / too / as well"]
+    classDef root fill:#164e63,color:#ffffff,stroke:#0e7490
+    classDef group fill:#e0f2fe,color:#0c4a6e,stroke:#0284c7
+    classDef words fill:#dcfce7,color:#14532d,stroke:#16a34a
+    class A root
+    class B,C,D,E group
+    class F,G,H,I words
+```
 
-### 2.1. And — Bổ sung thông tin
+Sơ đồ phân nhóm theo chức năng trong bài. Khi viết câu, hãy kiểm tra thêm vị trí và cấu trúc đi cùng từng từ.
 
-And được sử dụng để kết nối hai thông tin hoặc hai hành động.
+### 5.2. And và but
 
-Cấu trúc thường gặp:
+**And** nối những thông tin được bổ sung cho nhau.
 
-`Ý thứ nhất + and + ý thứ hai`
+- *I like English and Japanese.* — Tôi thích tiếng Anh và tiếng Nhật.
+- *She cooks dinner and washes the dishes.* — Cô ấy nấu bữa tối và rửa bát.
 
-Ví dụ 1:
+Khi hai hành động có cùng chủ ngữ, bạn thường có thể dùng một chủ ngữ cho cả hai, như trong ví dụ thứ hai.
 
-We went home and went straight to bed.
+**But** nối hai ý tương phản.
 
-→ Chúng tôi về nhà và đi ngủ ngay.
+- *He was tired, but he kept working.* — Anh ấy mệt nhưng vẫn tiếp tục làm việc.
+- *I like coffee, but my sister likes tea.* — Tôi thích cà phê, còn chị tôi thích trà.
 
-Ví dụ 2:
+So sánh *I like coffee and tea* với *I like coffee, but I don't like tea*. Câu đầu bổ sung một sở thích. Câu sau đối lập hai thái độ.
 
-I like English and Japanese.
+### 5.3. Because và so
 
-→ Tôi thích tiếng Anh và tiếng Nhật.
+**Because** giới thiệu lý do. Bạn có thể đặt mệnh đề lý do ở đầu hoặc cuối câu.
 
-Ví dụ 3:
+- *We stayed home because it was raining.* — Chúng tôi ở nhà vì trời đang mưa.
+- *Because it was raining, we stayed home.* — Vì trời đang mưa, chúng tôi ở nhà.
 
-She cooks dinner and washes the dishes.
+**So** giới thiệu kết quả trong cấu trúc đang học.
 
-→ Cô ấy nấu bữa tối và rửa bát.
+- *It was raining, so we stayed home.* — Trời đang mưa nên chúng tôi ở nhà.
 
-Lưu ý: Khi hai hành động có cùng chủ ngữ, chúng ta thường không cần lặp lại chủ ngữ.
+| Cấu trúc | Thứ tự trình bày | Câu hỏi để kiểm tra |
+| --- | --- | --- |
+| Kết quả + because + nguyên nhân | Kết quả rồi đến lý do | Vì sao ở nhà? |
+| Because + nguyên nhân, kết quả | Lý do rồi đến kết quả | Điều gì giải thích việc ở nhà? |
+| Nguyên nhân, so + kết quả | Lý do rồi đến kết quả | Điều gì xảy ra vì trời mưa? |
 
-- Tự nhiên: I study English and listen to music.
-- Có thể dùng nhưng dài hơn: I study English, and I listen to music.
+![Một người trú dưới ô giữa trời mưa ở Colombo](https://upload.wikimedia.org/wikipedia/commons/a/a5/Man_taking_shelter_from_rain_in_Colombo.jpg "Trú mưa ở Colombo")
+*Nguồn ảnh [Man taking shelter from rain in Colombo](https://commons.wikimedia.org/wiki/File:Man_taking_shelter_from_rain_in_Colombo.jpg), Chilawprawn, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Dùng ảnh để luyện đặt câu, chẳng hạn “It was raining, so he used an umbrella”.*
 
-### 2.2. But — Diễn đạt sự tương phản
+```mermaid
+flowchart LR
+    A["It was raining<br/>Trời đang mưa"] -->|"so"| B["We stayed home<br/>Chúng tôi ở nhà"]
+    B -.->|"because"| A
+    classDef cause fill:#dbeafe,color:#1e3a8a,stroke:#2563eb
+    classDef result fill:#dcfce7,color:#14532d,stroke:#16a34a
+    class A cause
+    class B result
+```
 
-But được sử dụng khi hai ý có sự khác biệt hoặc đối lập.
+Mũi tên liền thể hiện nguyên nhân dẫn đến kết quả. Mũi tên đứt thể hiện cách bắt đầu từ kết quả rồi nêu lý do bằng *because*.
 
-Cấu trúc:
+> [!WARNING] Tránh nối hai mệnh đề hai lần
+> Trong mẫu câu cơ bản này, tránh viết *Because I was tired, so I went to bed*. Hãy chọn *Because I was tired, I went to bed* hoặc *I was tired, so I went to bed*.
 
-`Ý thứ nhất + but + ý tương phản`
+### 5.4. When, before và after
 
-Ví dụ 1:
+**When** xác định thời điểm một sự việc xảy ra. *I was reading when she called* có nghĩa là tôi đang đọc sách khi cô ấy gọi điện.
 
-They are rich, but they aren't happy.
+**Before** và **after** giúp xác định thứ tự. Khi theo sau là một động từ chỉ hành động không có chủ ngữ riêng, hai từ này thường đi với dạng `-ing`, như *before eating* hoặc *after exercising*.
 
-→ Họ giàu nhưng không hạnh phúc.
+- *I brush my teeth before I go to bed.* — Tôi đánh răng trước khi đi ngủ.
+- *She takes a shower after exercising.* — Cô ấy tắm sau khi tập thể dục.
 
-Ví dụ 2:
+```mermaid
+flowchart LR
+    A["Finish homework<br/>Làm xong bài tập"] -->|"then"| B["Watch TV<br/>Xem TV"]
+    classDef step fill:#e0f2fe,color:#0c4a6e,stroke:#0284c7
+    class A,B step
+```
 
-She was tired, but she kept working.
+*I finish my homework before I watch TV* và *I watch TV after I finish my homework* có cùng thứ tự hành động. Mệnh đề đứng trước trong câu có thể thay đổi, trong khi thứ tự thực tế vẫn là làm bài rồi xem TV.
 
-→ Cô ấy mệt nhưng vẫn tiếp tục làm việc.
+Biểu đồ dưới đây thể hiện thứ tự, không đo thời lượng. Nếu đã cài `matplotlib`, bạn có thể chạy mã Python để tạo hình và thay tên hai hoạt động bằng ví dụ của mình.
 
-Ví dụ 3:
+```python
+import matplotlib.pyplot as plt
 
-I like coffee, but my brother likes tea.
+fig, ax = plt.subplots(figsize=(8, 2.8))
+ax.set_xlim(-0.35, 2.35)
+ax.set_ylim(-0.7, 0.8)
+ax.axis("off")
+ax.annotate(
+    "", xy=(2.25, 0), xytext=(-0.2, 0),
+    arrowprops=dict(arrowstyle="->", color="#475569", lw=2)
+)
+for x, label, color in [
+    (0.35, "Finish homework", "#0369a1"),
+    (1.65, "Watch TV", "#15803d"),
+]:
+    ax.scatter([x], [0], s=150, color=color, zorder=3)
+    ax.text(x, 0.22, label, ha="center", color=color, fontsize=12)
+ax.text(0.35, -0.3, "1. Earlier", ha="center")
+ax.text(1.65, -0.3, "2. Later", ha="center")
+ax.set_title("Order of events", pad=12)
+fig.tight_layout()
+plt.show()
+```
 
-→ Tôi thích cà phê nhưng anh trai tôi thích trà.
+### 5.5. Although, though và but
 
-Phân biệt and và but:
+**Although** và **though** đưa ra một sự việc tạo tương phản với kết quả được mong đợi. *Though* thường gặp trong giao tiếp và có thể thay *although* ở đầu mệnh đề trong các mẫu sau.
 
-- I like coffee and tea. — Tôi thích cả cà phê và trà.
-- I like coffee, but I don't like tea. — Tôi thích cà phê nhưng không thích trà.
+- *Although it was raining, we went outside.* — Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài.
+- *She passed the exam though it was difficult.* — Cô ấy đã vượt qua kỳ thi dù kỳ thi khó.
+- *It was raining, but we went outside.* — Trời đang mưa nhưng chúng tôi vẫn ra ngoài.
 
-And bổ sung thông tin, còn but nhấn mạnh sự đối lập.
+*But* nối hai ý tương phản. *Although* và *though* mở đầu mệnh đề nêu hoàn cảnh tương phản. Trong mẫu này, không thêm *but* để nối lại cùng hai mệnh đề.
 
-### 2.3. Because — Nêu nguyên nhân
+### 5.6. If và when
 
-Because trả lời câu hỏi Why? — Tại sao?
+**If** nêu điều kiện. **When** tập trung vào thời điểm. Khi nói về tương lai, *when* thường gợi ý người nói dự kiến sự việc sẽ xảy ra, còn *if* để ngỏ khả năng điều kiện có được đáp ứng hay không.
 
-Cấu trúc:
+- *I'll call you when I arrive.* — Tôi sẽ gọi khi tôi đến nơi.
+- *I'll call you if I arrive early.* — Tôi sẽ gọi nếu tôi đến sớm.
 
-`Kết quả + because + nguyên nhân`
+Trong điều kiện loại 1 thông dụng, mệnh đề *if* thường dùng hiện tại đơn và mệnh đề kết quả có thể dùng *will*.
 
-Ví dụ 1:
+```mermaid
+flowchart TD
+    A{"Do I have time?"} -->|"Yes"| B["I will study English"]
+    A -->|"No"| C["I may study later"]
+    classDef decision fill:#fef3c7,color:#78350f,stroke:#d97706
+    classDef action fill:#e0f2fe,color:#0c4a6e,stroke:#0284c7
+    class A decision
+    class B,C action
+```
 
-We went home because we were tired.
+*If I have time, I will study English* nêu hành động khi điều kiện được đáp ứng. Trong nhánh còn lại, người nói có thể chọn một phương án khác. Với mẫu điều kiện thông thường này, dùng *if I have time*, không dùng *if I will have time*.
 
-→ Chúng tôi về nhà bởi vì chúng tôi mệt.
+### 5.7. Only và even
 
-Ví dụ 2:
+**Only** giới hạn đối tượng hoặc số lượng. Vị trí của nó có thể ảnh hưởng đến điều được giới hạn.
 
-I study English because I want a better job.
+- *I have only five minutes.* — Tôi chỉ có năm phút.
+- *Only Anna likes tea.* — Chỉ Anna thích trà.
 
-→ Tôi học tiếng Anh bởi vì tôi muốn có một công việc tốt hơn.
+**Even** nhấn mạnh điều đáng ngạc nhiên trong ngữ cảnh.
 
-Ví dụ 3:
+- *Even my grandfather uses a smartphone.* — Thậm chí ông tôi cũng dùng điện thoại thông minh.
 
-She stayed home because it was raining.
+Trong *Only my father likes it*, người nói giới hạn đối tượng ở bố. Trong *Even my father likes it*, người nói nhấn mạnh rằng việc bố cũng thích là điều bất ngờ. Mức độ bất ngờ phụ thuộc vào điều người nói và người nghe đã biết.
 
-→ Cô ấy ở nhà vì trời đang mưa.
+### 5.8. Like và than
 
-Có thể đặt mệnh đề bắt đầu bằng because ở đầu câu:
+**Like** mang nghĩa “giống như” khi so sánh sự tương đồng. Trong *She looks like her sister*, hai chị em có nét giống nhau. Trong *I like cats*, *like* là động từ mang nghĩa “thích”.
 
-Because it was raining, she stayed home.
+**Than** thường theo sau dạng so sánh hơn.
 
-→ Vì trời đang mưa nên cô ấy ở nhà.
+| Từ gốc | Dạng so sánh | Ví dụ |
+| --- | --- | --- |
+| tall | taller than | My brother is taller than me. |
+| fast | faster than | She runs faster than I do. |
+| easy | easier than | This book is easier than that one. |
+| good | better than | This answer is better than mine. |
 
-Ở đây, nguyên nhân không thay đổi, chỉ thay đổi thứ tự trình bày.
+*She is taller like me* không diễn đạt đúng ý “Cô ấy cao hơn tôi”. Dùng *She is taller than me*.
 
-### 2.4. So — Nêu kết quả
+### 5.9. Also, too và as well
 
-So giới thiệu kết quả của một sự việc.
+Ba cách này thường bổ sung thông tin với nghĩa “cũng”. Vị trí phổ biến trong câu khẳng định như sau.
 
-Cấu trúc:
+| Từ | Vị trí thường gặp | Ví dụ |
+| --- | --- | --- |
+| also | Trước động từ chính, sau động từ be | She also reads. She is also a student. |
+| too | Cuối câu | She reads too. |
+| as well | Cuối câu | She reads as well. |
 
-`Nguyên nhân + so + kết quả`
+Với động từ khuyết thiếu, *also* thường đứng sau động từ đó, như *She can also swim*. Trong câu phủ định, *either* thường dùng để bổ sung một ý phủ định, như *I don't like coffee either*.
 
-Ví dụ 1:
+![Một người đang đọc sách](https://upload.wikimedia.org/wikipedia/commons/6/6b/Girl_reading_a_book_%2831986460391%29.jpg "Đọc sách")
+*Nguồn ảnh [Girl reading a book](https://commons.wikimedia.org/wiki/File:Girl_reading_a_book_(31986460391).jpg), freestocks.org, [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Có thể luyện câu “She reads books too” khi có một người khác đã được nhắc đến.*
 
-We went home early, so we missed the end of the concert.
+## 6. Giải thích chi tiết qua ví dụ
 
-→ Chúng tôi về sớm nên bỏ lỡ phần cuối của buổi hòa nhạc.
+**Bài toán 1** — Nối *I was hungry. I made a sandwich* để nhấn mạnh lý do làm bánh.
 
-Ví dụ 2:
+1. Xác định việc làm bánh là kết quả và cảm giác đói là nguyên nhân.
+2. Đặt kết quả trước rồi dùng *because* giới thiệu lý do.
+3. Kết quả là *I made a sandwich because I was hungry*.
 
-It was raining, so I took an umbrella.
+Nếu muốn kể nguyên nhân trước, dùng *I was hungry, so I made a sandwich*.
 
-→ Trời đang mưa, vì vậy tôi mang theo ô.
+**Bài toán 2** — Chọn *when* hay *if* cho ý “Nếu có thời gian, tôi sẽ đọc sách”.
 
-Ví dụ 3:
+1. Việc có thời gian còn chưa chắc chắn.
+2. Dùng *if* cho điều kiện và hiện tại đơn trong mệnh đề đó.
+3. Kết quả là *If I have time, I will read a book*.
 
-I was hungry, so I made a sandwich.
+## 7. Thực hành
 
-→ Tôi đói nên tôi làm một chiếc bánh sandwich.
+### 7.1. Điền từ
 
-### 2.5. Phân biệt Because và So
+Chọn từ thích hợp trong ngoặc.
 
-Đây là hai liên từ rất dễ nhầm lẫn.
+1. I stayed home ___ I was ill. (because / so)
+2. It was cold, ___ I put on a coat. (because / so)
+3. ___ it was raining, we went for a walk. (Although / But)
+4. My sister is taller ___ me. (like / than)
+5. ___ I have time tomorrow, I will call you. (If / Than)
+6. I wash my hands ___ I eat. (before / than)
+7. My sister likes reading, ___ I prefer watching films. (but / so)
+8. ___ we arrive at the station, we will call you. (When / Than)
 
-Mối quan hệ nguyên nhân – kết quả
+<details>
+<summary>Đối chiếu đáp án</summary>
 
-It was raining.
+1. **because** — Bị ốm là lý do ở nhà.
+2. **so** — Mặc áo khoác là kết quả của việc trời lạnh.
+3. **Although** — Việc đi dạo xảy ra dù trời mưa.
+4. **than** — Theo sau dạng so sánh hơn *taller*.
+5. **If** — Việc có thời gian là điều kiện.
+6. **before** — Rửa tay xảy ra trước khi ăn.
+7. **but** — Hai sở thích được đặt trong quan hệ tương phản.
+8. **When** — Mệnh đề cho biết thời điểm gọi điện khi đến ga.
 
-Nguyên nhân: Trời đang mưa
+</details>
 
-Dẫn đến
+### 7.2. Chọn từ bổ sung và so sánh
 
-We stayed home.
+Điền từ phù hợp với ý tiếng Việt trong ngoặc. Với ý “cũng”, đôi khi có nhiều cách điền.
 
-Kết quả: Chúng tôi ở nhà
+1. My brother is taller ___ me. (hơn)
+2. She sings ___ a professional singer. (giống như)
+3. I like English, and my sister likes it ___. (cũng)
+4. ___ my grandfather knows how to use a computer. (thậm chí)
+5. I have ___ five minutes. (chỉ)
+6. He ___ plays football on Sundays. (cũng)
+7. My mother loves gardening, and my father enjoys it ___. (cũng)
 
-Hai cách diễn đạt cùng một ý
+<details>
+<summary>Đối chiếu đáp án</summary>
 
-Because: We stayed home because it was raining.
+1. **than** — Đi với *taller* trong cấu trúc so sánh hơn.
+2. **like** — So sánh cách hát với một ca sĩ chuyên nghiệp.
+3. **too / as well** — Thường đặt ở cuối câu.
+4. **Even** — Nhấn mạnh việc ông biết dùng máy tính là điều bất ngờ trong ngữ cảnh.
+5. **only** — Giới hạn thời gian còn năm phút.
+6. **also** — Thường đứng trước động từ chính *plays*.
+7. **too / as well** — Bổ sung sở thích làm vườn của người bố.
 
-So: It was raining, so we stayed home.
+</details>
 
-| Tiêu chí  | Because               | So                         |
-| --------- | --------------------- | -------------------------- |
-| Nghĩa     | Bởi vì                | Vì vậy, nên                |
-| Nhấn mạnh | Nguyên nhân           | Kết quả                    |
-| Trả lời   | Why?                  | What happened as a result? |
-| Cách nối  | Kết quả → Nguyên nhân | Nguyên nhân → Kết quả      |
+### 7.3. Dịch và viết câu
 
-Lỗi thường gặp:
-
-Sai: Because I was tired, so I went to bed.
-
-Đúng:
-
-- Because I was tired, I went to bed.
-- I was tired, so I went to bed.
-
-Trong câu nguyên nhân–kết quả đơn giản, không sử dụng đồng thời because và so để nối cùng hai mệnh đề.
-
-## 3. Liên từ chỉ thời gian và điều kiện
-
-### 3.1. When — Khi
-
-When được sử dụng để diễn đạt thời điểm một sự việc xảy ra.
-
-Ví dụ 1:
-
-We went home when Jane wanted to.
-
-→ Chúng tôi về nhà khi Jane muốn về.
-
-Ví dụ 2:
-
-I was sleeping when she called me.
-
-→ Tôi đang ngủ khi cô ấy gọi điện.
-
-Ví dụ 3:
-
-I listen to music when I study.
-
-→ Tôi nghe nhạc khi học bài.
-
-When có thể dùng để nói về hiện tại, quá khứ hoặc tương lai, tùy ngữ cảnh.
-
-### 3.2. Before — Trước khi
-
-Before chỉ một hành động xảy ra trước một hành động khác.
-
-Ví dụ 1:
-
-We went home before the concert ended.
-
-→ Chúng tôi về nhà trước khi buổi hòa nhạc kết thúc.
-
-Ví dụ 2:
-
-I brush my teeth before I go to bed.
-
-→ Tôi đánh răng trước khi đi ngủ.
-
-Ví dụ 3:
-
-She eats breakfast before going to school.
-
-→ Cô ấy ăn sáng trước khi đến trường.
-
-### 3.3. After — Sau khi
-
-After được sử dụng để nói về hành động xảy ra sau một sự việc khác.
-
-Ví dụ 1:
-
-We went home after Max Jones had sung his first song.
-
-→ Chúng tôi về nhà sau khi Max Jones hát xong bài hát đầu tiên.
-
-Ví dụ 2:
-
-I do my homework after dinner.
-
-→ Tôi làm bài tập về nhà sau bữa tối.
-
-Ví dụ 3:
-
-She took a shower after exercising.
-
-→ Cô ấy tắm sau khi tập thể dục.
-
-### Sơ đồ phân biệt Before và After
-
-Trình tự hai hành động
-
-1\. Finish homework
-
-Làm xong bài tập
-
-2\. Watch TV
-
-Xem TV
-
-- I finish my homework before I watch TV.
-
-  Tôi làm xong bài tập trước khi xem TV.
-- I watch TV after I finish my homework.
-
-  Tôi xem TV sau khi làm xong bài tập.
-
-Cả hai câu diễn đạt cùng một trình tự sự việc nhưng khác điểm nhấn.
-
-### 3.4. Although và Though — Mặc dù
-
-Although và though được sử dụng khi một sự việc xảy ra trái với điều chúng ta thường mong đợi.
-
-Ví dụ 1:
-
-We went home although we did not really want to.
-
-→ Chúng tôi về nhà mặc dù thực sự không muốn.
-
-Ví dụ 2:
-
-Although it was raining, we went outside.
-
-→ Mặc dù trời đang mưa, chúng tôi vẫn ra ngoài.
-
-Ví dụ 3:
-
-She passed the exam though it was difficult.
-
-→ Cô ấy đã vượt qua kỳ thi mặc dù nó khó.
-
-Phân biệt Although và But:
-
-| Although / Though                      | But                          |
-| -------------------------------------- | ---------------------------- |
-| Mặc dù                                 | Nhưng                        |
-| Nhấn mạnh tình huống trái với mong đợi | Kết nối hai ý tương phản     |
-| Although he was tired, he worked.      | He was tired, but he worked. |
-
-Hai cách diễn đạt gần nghĩa nhau nhưng khác cấu trúc.
-
-Lỗi cần tránh:
-
-Sai: Although he was tired, but he worked.
-
-Đúng:
-
-- Although he was tired, he worked.
-- He was tired, but he worked.
-
-Không sử dụng đồng thời although và but để nối cùng hai mệnh đề theo cấu trúc trên.
-
-### 3.5. If — Nếu
-
-If được sử dụng để đưa ra một điều kiện.
-
-Cấu trúc thường gặp:
-
-`If + điều kiện, kết quả`
-
-Ví dụ 1:
-
-We will go home if we are tired.
-
-→ Chúng tôi sẽ về nhà nếu chúng tôi mệt.
-
-Ví dụ 2:
-
-If it rains, I will stay home.
-
-→ Nếu trời mưa, tôi sẽ ở nhà.
-
-Ví dụ 3:
-
-If I have time, I will study English.
-
-→ Nếu có thời gian, tôi sẽ học tiếng Anh.
-
-Một điểm quan trọng khi nói về tương lai:
-
-- Đúng: If I have time, I will call you.
-- Sai trong cách diễn đạt điều kiện thông thường: If I will have time, I will call you.
-
-Trong cấu trúc điều kiện loại 1, sau if thường sử dụng thì hiện tại đơn, còn mệnh đề kết quả có thể sử dụng will.
-
-### Phân biệt When và If
-
-| When                         | If                               |
-| ---------------------------- | -------------------------------- |
-| Khi                          | Nếu                              |
-| Tập trung vào thời điểm      | Tập trung vào điều kiện          |
-| I'll call you when I arrive. | I'll call you if I arrive early. |
-| Tôi sẽ gọi khi tôi đến nơi.  | Tôi sẽ gọi nếu tôi đến sớm.      |
-
-When thường được sử dụng khi người nói dự kiến sự việc sẽ xảy ra, còn if nhấn mạnh sự việc có thể xảy ra hoặc không.
-
-## 4. Other Connecting Words — Các từ nối bổ sung
-
-Bên cạnh liên từ, tiếng Anh còn có những từ và cụm từ giúp bổ sung, giới hạn hoặc so sánh thông tin.
-
-| Từ/cụm từ | Nghĩa     | Chức năng                       |
-| --------- | --------- | ------------------------------- |
-| only      | chỉ       | Giới hạn số lượng hoặc phạm vi  |
-| even      | thậm chí  | Nhấn mạnh điều bất ngờ          |
-| like      | giống như | So sánh sự tương đồng           |
-| than      | hơn       | Dùng trong cấu trúc so sánh hơn |
-| also      | cũng      | Bổ sung thông tin               |
-| too       | cũng      | Bổ sung thông tin               |
-| as well   | cũng      | Bổ sung thông tin               |
-
-### 4.1. Only — Chỉ
-
-Only được sử dụng để nhấn mạnh giới hạn về số lượng, thời gian hoặc đối tượng.
-
-Ví dụ 1:
-
-He sleeps only three hours every night.
-
-→ Anh ấy chỉ ngủ ba giờ mỗi đêm.
-
-Ví dụ 2:
-
-I have only ten dollars.
-
-→ Tôi chỉ có mười đô la.
-
-Ví dụ 3:
-
-Only my brother likes football.
-
-→ Chỉ có anh trai tôi thích bóng đá.
-
-Lưu ý: Vị trí của only có thể thay đổi ý nghĩa của câu.
-
-- Only Anna likes tea. — Chỉ Anna thích trà.
-- Anna only likes tea. — Anna chỉ thích trà (không thích những thứ khác, tùy ngữ cảnh).
-
-### 4.2. Even — Thậm chí
-
-Even được sử dụng để nhấn mạnh một điều bất ngờ hoặc khác thường.
-
-Ví dụ 1:
-
-Even their ten-year-old son works in the shop.
-
-→ Thậm chí cậu con trai mười tuổi của họ cũng làm việc trong cửa hàng.
-
-Ví dụ 2:
-
-Even my grandmother uses a smartphone.
-
-→ Thậm chí bà tôi cũng sử dụng điện thoại thông minh.
-
-Ví dụ 3:
-
-Everyone enjoyed the party, even my father.
-
-→ Mọi người đều thích bữa tiệc, ngay cả bố tôi cũng vậy.
-
-Phân biệt:
-
-- Only my father likes it. — Chỉ bố tôi thích nó.
-- Even my father likes it. — Ngay cả bố tôi cũng thích nó.
-
-Only giới hạn đối tượng, còn even nhấn mạnh sự bất ngờ.
-
-### 4.3. Like — Giống như
-
-Like được sử dụng để so sánh sự giống nhau.
-
-Ví dụ 1:
-
-She looks like her dad.
-
-→ Cô ấy trông giống bố mình.
-
-Ví dụ 2:
-
-He swims like a fish.
-
-→ Anh ấy bơi như cá.
-
-Ví dụ 3:
-
-She sings like a professional singer.
-
-→ Cô ấy hát giống một ca sĩ chuyên nghiệp.
-
-Ở đây, like mang nghĩa giống như, không phải động từ like mang nghĩa thích.
-
-So sánh:
-
-- I like cats. — Tôi thích mèo.
-- She looks like a cat. — Cô ấy trông giống một con mèo.
-
-### 4.4. Than — Hơn
-
-Than được sử dụng sau tính từ hoặc trạng từ ở dạng so sánh hơn.
-
-Cấu trúc:
-
-`Tính từ/trạng từ so sánh hơn + than + đối tượng so sánh`
-
-Ví dụ 1:
-
-She works harder than he does.
-
-→ Cô ấy làm việc chăm chỉ hơn anh ấy.
-
-Ví dụ 2:
-
-My brother is taller than me.
-
-→ Anh trai tôi cao hơn tôi.
-
-Ví dụ 3:
-
-English is easier than Japanese for me.
-
-→ Đối với tôi, tiếng Anh dễ hơn tiếng Nhật.
-
-Một số dạng so sánh thường gặp:
-
-| Từ gốc | So sánh hơn | Nghĩa                  |
-| ------ | ----------- | ---------------------- |
-| tall   | taller than | cao hơn                |
-| fast   | faster than | nhanh hơn              |
-| hard   | harder than | chăm chỉ hơn / khó hơn |
-| easy   | easier than | dễ hơn                 |
-| good   | better than | tốt hơn                |
-
-### 4.5. Also, Too và As Well — Cũng
-
-Cả ba từ đều có thể dùng để bổ sung thông tin.
-
-Ví dụ 1:
-
-He works in the shop, and she also works there.
-
-→ Anh ấy làm việc ở cửa hàng và cô ấy cũng làm việc ở đó.
-
-Ví dụ 2:
-
-I like swimming too.
-
-→ Tôi cũng thích bơi lội.
-
-Ví dụ 3:
-
-My sister speaks English as well.
-
-→ Chị gái tôi cũng nói tiếng Anh.
-
-Điểm khác biệt quan trọng là vị trí trong câu.
-
-| Từ      | Vị trí thông dụng    | Ví dụ                    |
-| ------- | -------------------- | ------------------------ |
-| also    | Trước động từ thường | I also study English.    |
-| too     | Cuối câu             | I study English too.     |
-| as well | Cuối câu             | I study English as well. |
-
-Với động từ be, also thường đứng sau be:
-
-She is also a student.
-
-→ Cô ấy cũng là sinh viên.
-
-Ba câu sau có nghĩa gần như nhau:
-
-- I also like music.
-- I like music too.
-- I like music as well.
-
-→ Tôi cũng thích âm nhạc.
-
-## 5. Tổng hợp và phân biệt các nhóm từ nối
-
-### 5.1. Bảng lựa chọn nhanh
-
-| Muốn diễn đạt         | Từ nên dùng          | Ví dụ                            |
-| --------------------- | -------------------- | -------------------------------- |
-| Thêm một ý            | and                  | I read and write.                |
-| Đối lập hai ý         | but                  | It's small but beautiful.        |
-| Giải thích lý do      | because              | I'm happy because I passed.      |
-| Nói kết quả           | so                   | I'm tired, so I'll rest.         |
-| Chỉ thời điểm         | when                 | Call me when you arrive.         |
-| Nói việc xảy ra trước | before               | Wash your hands before eating.   |
-| Nói việc xảy ra sau   | after                | Sleep after you finish studying. |
-| Tình huống bất ngờ    | although / though    | Although it's cold, I'll go out. |
-| Đưa ra điều kiện      | if                   | If it rains, I'll stay home.     |
-| Giới hạn số lượng     | only                 | I have only two books.           |
-| Nhấn mạnh sự bất ngờ  | even                 | Even my dad likes it.            |
-| So sánh tương đồng    | like                 | She looks like her mum.          |
-| So sánh hơn           | than                 | She is taller than me.           |
-| Bổ sung điều tương tự | also / too / as well | I like tea too.                  |
-
-### 5.2. Những lỗi thường gặp
-
-| Câu chưa đúng                           | Câu đúng                           | Giải thích                                                  |
-| --------------------------------------- | ---------------------------------- | ----------------------------------------------------------- |
-| Because I was tired, so I slept.        | Because I was tired, I slept.      | Không ghép because và so theo cách này                      |
-| Although it rained, but we went out.    | Although it rained, we went out.   | Không ghép although và but theo cách này                    |
-| She is taller like me.                  | She is taller than me.             | So sánh hơn sử dụng than                                    |
-| I too like English.                     | I like English too.                | Too thường đứng cuối câu trong cách dùng này                |
-| I will call you if I will arrive early. | I will call you if I arrive early. | Trong điều kiện loại 1, mệnh đề if thường dùng hiện tại đơn |
-
-## 6. Luyện tập ứng dụng
-
-### Bài A — Chọn liên từ thích hợp
-
-Điền một từ phù hợp vào mỗi chỗ trống.
-
-1. I was hungry, \_\_\_\_\_\_ I cooked dinner.
-2. She is friendly, \_\_\_\_\_\_ she is very shy.
-3. I stayed home \_\_\_\_\_\_ I was sick.
-4. \_\_\_\_\_\_ it rains tomorrow, we will stay inside.
-5. I always brush my teeth \_\_\_\_\_\_ I go to bed.
-6. \_\_\_\_\_\_ he was tired, he finished his homework.
-7. My sister likes reading, \_\_\_\_\_\_ I prefer watching films.
-8. I will call you \_\_\_\_\_\_ I get home.
-
-Sử dụng những từ sau, mỗi từ một lần:
-
-`and` không bắt buộc trong bài này; chọn từ phù hợp trong nhóm: so, but, because, if, before, although, when. Một từ có thể dùng nhiều hơn một lần.
-
-### Bài B — Phân biệt các từ nối bổ sung
-
-Điền từ phù hợp vào chỗ trống.
-
-Từ gợi ý: only, even, like, than, also, too, as well.
-
-1. My brother is taller \_\_\_\_\_\_ me.
-2. She sings \_\_\_\_\_\_ a professional singer.
-3. I like English, and my sister likes it \_\_\_\_\_\_.
-4. \_\_\_\_\_\_ my grandfather knows how to use a computer.
-5. I have \_\_\_\_\_\_ five minutes.
-6. He \_\_\_\_\_\_ plays football on Sundays.
-7. My mother loves gardening, and my father enjoys it \_\_\_\_\_\_.
-
-### Bài C — Dịch câu tiếng Việt sang tiếng Anh
+Dịch sang tiếng Anh. Có thể có nhiều cách diễn đạt đúng.
 
 1. Tôi học tiếng Anh vì tôi muốn làm việc ở nước ngoài.
 2. Trời mưa nên chúng tôi ở nhà.
@@ -650,182 +339,221 @@ Từ gợi ý: only, even, like, than, also, too, as well.
 7. Tôi cũng thích đọc sách.
 8. Thậm chí em trai tôi cũng biết nấu ăn.
 
-### Bài D — Viết đoạn văn ngắn
+<details>
+<summary>Xem câu tham khảo</summary>
 
-Viết một đoạn văn từ 60–80 từ về chủ đề My Family and My Daily Habits (Gia đình và thói quen hằng ngày của tôi).
+1. *I study English because I want to work abroad.*
+2. *It was raining, so we stayed home.*
+3. *Although she was tired, she kept studying.*
+4. *My brother is taller than me.*
+5. *I often listen to music after I finish my homework.*
+6. *If I have time, I will call you.*
+7. *I also like reading books.*
+8. *Even my younger brother can cook.*
 
-Sử dụng ít nhất năm từ nối khác nhau.
+Ở câu 5, bạn cũng có thể dùng *after finishing my homework* vì chủ thể thực hiện hai hành động đều là *I*. Ở câu 7, có thể đặt *too* ở cuối câu.
 
-Đoạn văn mẫu:
+</details>
 
-> My family is small, but we are very close. I like learning English because I want to travel abroad. My sister also studies English. She speaks English better than I do. After school, I usually do my homework and listen to music. Although I am sometimes tired, I always try to study. If I have free time, I play games with my brother.
+### 7.4. Viết đoạn văn ngắn
 
-Dịch nghĩa:
+Viết 60–80 từ về **My Family and My Daily Habits**. Dùng ít nhất năm từ nối khác nhau và gạch dưới chúng khi đọc lại.
 
-Gia đình tôi nhỏ nhưng chúng tôi rất gắn bó. Tôi thích học tiếng Anh vì tôi muốn đi du lịch nước ngoài. Chị gái tôi cũng học tiếng Anh. Chị ấy nói tiếng Anh tốt hơn tôi. Sau giờ học, tôi thường làm bài tập và nghe nhạc. Mặc dù đôi khi mệt, tôi luôn cố gắng học. Nếu có thời gian rảnh, tôi chơi trò chơi cùng em trai.
+Một đoạn tham khảo gồm 60 từ.
 
-## 7. Hướng dẫn luyện tập theo giáo trình
+> My family is small, but we are close. I study English because I want to travel. My sister also studies English. She speaks it better than I do. After dinner, I do my homework and listen to music. Although I am sometimes tired, I try to study every day. If I have free time, I play games with my brother.
 
-Hoàn thành các bài Exercises 15.1–15.6 ở trang 35.
+<details>
+<summary>Kiểm tra đoạn của bạn</summary>
 
-| Bài tập | Nội dung                                              | Kỹ năng                        |
-| ------- | ----------------------------------------------------- | ------------------------------ |
-| 15.1    | Chọn một từ được gạch chân để hoàn thành câu          | Phân biệt liên từ qua ngữ cảnh |
-| 15.2    | Viết 10 câu từ bảng cho sẵn, mỗi liên từ dùng một lần | Kết hợp các mệnh đề            |
-| 15.3    | Viết nghĩa các liên từ bằng tiếng Việt                | Ghi nhớ từ vựng                |
-| 15.4    | Điền các từ nối ở phần B                              | Sử dụng từ nối bổ sung         |
-| 15.5    | Viết câu về gia đình và thói quen                     | Vận dụng thực tế               |
-| 15.6    | Hoàn thành các câu nói về bản thân                    | Luyện viết cá nhân             |
+- [ ] Đoạn có 60–80 từ.
+- [ ] Có ít nhất năm từ nối khác nhau và mỗi từ phù hợp với quan hệ giữa các ý.
+- [ ] Mệnh đề sau *because* giải thích lý do.
+- [ ] Mệnh đề sau *if* nêu điều kiện.
+- [ ] Có dấu câu phù hợp khi nối hai mệnh đề độc lập.
 
-Gợi ý làm bài 15.1: Xác định quan hệ giữa hai phần câu trước khi chọn từ. Ví dụ, nếu phần sau giải thích lý do cho phần trước, hãy nghĩ đến because. Nếu phần sau đối lập với điều được mong đợi, hãy cân nhắc although.
+</details>
 
-Gợi ý làm bài 15.2: Chú ý sự khác nhau giữa Mary agreed to marry Paul (Mary đã đồng ý kết hôn với Paul) và Mary will marry Paul (Mary sẽ kết hôn với Paul). Chọn cách nối và thời gian động từ sao cho câu có ý nghĩa.
+### 7.5. Luyện thêm theo Unit 15
 
-Gợi ý làm bài 15.4: Phân biệt rõ like (giống như), than (hơn), only (chỉ), even (thậm chí) và các cách diễn đạt “cũng”.
+Nếu có sách, bạn có thể làm Exercises 15.1–15.6 ở phần bài tập của Unit 15. Số trang có thể thay đổi theo ấn bản.
 
-Gợi ý làm bài 15.5–15.6: Đây là dạng bài viết theo trải nghiệm cá nhân nên có thể có nhiều đáp án đúng.
+| Bài | Cách luyện |
+| --- | --- |
+| 15.1 | Xác định quan hệ giữa hai ý trước khi chọn từ. |
+| 15.2 | Ghép các phần câu và kiểm tra thì của động từ. |
+| 15.3 | Tự nói nghĩa và đặt một ví dụ cho mỗi liên từ. |
+| 15.4 | Phân biệt like, than, only, even và các cách nói “cũng”. |
+| 15.5–15.6 | Viết câu về gia đình và bản thân rồi kiểm tra vị trí từ nối. |
 
-## 8. Câu hỏi ôn tập trắc nghiệm
+## 8. Những lỗi thường gặp
 
-Mỗi câu có một đáp án phù hợp nhất. Hãy chọn đáp án trước khi xem giải thích.
+| Câu cần sửa | Cách viết phù hợp | Lý do |
+| --- | --- | --- |
+| Because I was tired, so I slept. | Because I was tired, I slept. | Chọn một cách nối nguyên nhân và kết quả. |
+| Although it rained, but we went out. | Although it rained, we went out. | Không thêm *but* trong mẫu này. |
+| She is taller like me. | She is taller than me. | Dùng *than* với dạng so sánh hơn. |
+| If I will have time, I will call. | If I have time, I will call. | Dùng hiện tại đơn trong mệnh đề *if* của mẫu điều kiện loại 1 này. |
+
+> [!TIP] Kiểm tra ý nghĩa trước vị trí
+> Hãy hỏi “Vì sao?”, “Kết quả gì?”, “Khi nào?” hoặc “Với điều kiện nào?”. Sau khi chọn từ, hãy đọc lại cả câu và kiểm tra cấu trúc.
+
+## 9. Giải thích bằng lời của bạn
+
+Không nhìn bảng ở mục 5, hãy viết ba câu trả lời ngắn.
+
+- Vì sao cùng một tình huống có thể dùng *because* hoặc *so*?
+- Khi nào bạn chọn *if* thay cho *when*?
+- Bạn có thể viết hai câu cùng nghĩa với *also* và *too* không?
+
+## 10. Câu hỏi ôn tập
+
+Chọn một đáp án cho mỗi câu. Với câu đúng hoặc sai, chọn A hoặc B. Hãy tự trả lời trước khi xem phần giải thích.
 
 ### Câu 1
 
-Chọn từ phù hợp để hoàn thành câu:
+Điền từ thể hiện kết quả trong *It was cold, ___ I closed the window*.
 
-\*It was very cold, \_\_\_\_\_\_ I closed the window.\*
+A. because  
+B. so  
+C. if  
+D. although  
 
-A. so B. because C. although D. if
-
-Đáp án: A. so
-
-Giải thích: Trời lạnh là nguyên nhân, còn đóng cửa sổ là kết quả. Vì vậy sử dụng so.
+**Đáp án:** B. **Giải thích:** Việc đóng cửa sổ là kết quả của việc trời lạnh. *So* giới thiệu kết quả.
 
 ### Câu 2
 
-Chọn câu diễn đạt đúng ý: “Mặc dù trời mưa, chúng tôi vẫn đi dạo.”
+Câu nào diễn đạt “Mặc dù trời mưa, chúng tôi vẫn đi dạo”?
 
-A. Because it rained, we went for a walk. B. Although it rained, we went for a walk. C. So it rained, we went for a walk. D. If it rained, we went for a walk.
+A. Because it rained, we went for a walk.  
+B. If it rained, we went for a walk.  
+C. Although it rained, we went for a walk.  
+D. It rained, so we went for a walk.  
 
-Đáp án: B.
-
-Giải thích: Although thể hiện sự tương phản giữa việc trời mưa và việc vẫn đi dạo.
+**Đáp án:** C. **Giải thích:** *Although* thể hiện sự tương phản giữa trời mưa và việc vẫn đi dạo.
 
 ### Câu 3
 
-Điền từ còn thiếu:
+Điền từ phù hợp vào *My brother runs faster ___ me*.
 
-\*My brother runs faster \_\_\_\_\_\_ me.\*
+A. than  
+B. like  
+C. even  
+D. because  
 
-A. like B. only C. than D. also
-
-Đáp án: C. than
-
-Giải thích: Faster là trạng từ ở dạng so sánh hơn, vì vậy cần sử dụng than để nối với đối tượng so sánh.
+**Đáp án:** A. **Giải thích:** *Faster* là dạng so sánh hơn nên dùng *than* để giới thiệu đối tượng so sánh.
 
 ### Câu 4
 
-Câu nào sử dụng also đúng vị trí thông dụng?
+Câu nào dùng vị trí thông dụng của *also*?
 
-A. She plays also tennis. B. She plays tennis also every day. C. Also she tennis plays. D. She also plays tennis.
+A. She plays also tennis.  
+B. She tennis also plays.  
+C. She is a also student.  
+D. She also plays tennis.  
 
-Đáp án: D.
-
-Giải thích: Trong câu khẳng định thông thường, also đứng trước động từ chính plays.
+**Đáp án:** D. **Giải thích:** Trong câu này, *also* đứng trước động từ chính *plays*. Với *be*, vị trí phổ biến là *She is also a student*.
 
 ### Câu 5
 
-Chọn từ phù hợp:
+Điền từ để diễn đạt điều kiện trong *___ I have time tomorrow, I will call you*.
 
-\*\_\_\_\_\_\_ you finish your homework, you can watch TV.\*
+A. Than  
+B. So  
+C. If  
+D. Like  
 
-A. If B. Than C. So D. Even
-
-Đáp án: A. If
-
-Giải thích: If đưa ra điều kiện: nếu hoàn thành bài tập, bạn có thể xem TV.
+**Đáp án:** C. **Giải thích:** *If* nêu điều kiện có thời gian để gọi điện.
 
 ### Câu 6
 
-Chọn từ diễn đạt chính xác nghĩa “thậm chí”:
+Chọn từ diễn đạt “thậm chí” trong *___ my grandmother can use this app*.
 
-\*\_\_\_\_\_\_ my grandmother can play video games.\*
+A. Before  
+B. Even  
+C. Only  
+D. Than  
 
-A. Only B. Even C. Than D. Before
-
-Đáp án: B. Even
-
-Giải thích: Even nhấn mạnh một điều khiến người nói cảm thấy bất ngờ hoặc khác thường.
+**Đáp án:** B. **Giải thích:** *Even* nhấn mạnh việc bà có thể dùng ứng dụng là điều bất ngờ trong ngữ cảnh.
 
 ### Câu 7
 
-Câu nào đúng về mặt ngữ pháp?
+Câu nào nối hai mệnh đề tương phản theo mẫu đã học?
 
-A. Although I was tired, but I studied. B. Because I was sick, so I stayed home. C. Although I was tired, I studied. D. If I will have time, I will call you.
+A. Although I was tired, but I studied.  
+B. Because I was tired, so I studied.  
+C. If I will have time, I will call you.  
+D. Although I was tired, I studied.  
 
-Đáp án: C.
-
-Giải thích: Câu C sử dụng although đúng để nối hai ý tương phản mà không thêm but. Các câu còn lại mắc những lỗi thường gặp trong cách kết hợp liên từ hoặc chia động từ.
+**Đáp án:** D. **Giải thích:** *Although* đã giới thiệu mệnh đề tương phản. Câu A và B dùng hai từ nối cho cùng quan hệ, còn C dùng *will* không phù hợp trong mẫu điều kiện thông thường này.
 
 ### Câu 8
 
-Chọn từ nối phù hợp:
+Điền từ chỉ thứ tự vào *I wash my hands ___ eating*.
 
-\*I always wash my hands \_\_\_\_\_\_ eating.\*
+A. before  
+B. than  
+C. because  
+D. so  
 
-A. so B. than C. although D. before
+**Đáp án:** A. **Giải thích:** *Before eating* cho biết việc rửa tay xảy ra trước khi ăn.
 
-Đáp án: D. before
+### Câu 9
 
-Giải thích: Hành động rửa tay xảy ra trước hành động ăn, vì vậy before là lựa chọn phù hợp.
+Phát biểu “*Because* luôn phải đứng đầu câu” đúng hay sai?
 
-## 9. Tổng kết và kiểm tra hoàn thành
+A. Đúng  
+B. Sai  
 
-### 9.1. Những kiến thức cần nhớ
+**Đáp án:** B. **Giải thích:** Mệnh đề *because* có thể đứng sau mệnh đề chính, như trong *I stayed home because I was ill*.
 
-Các từ nối được chia thành những nhóm chức năng chính:
+### Câu 10
 
-| Nhóm chức năng      | Từ nối                  | Câu ví dụ                         |
-| ------------------- | ----------------------- | --------------------------------- |
-| Bổ sung             | and, also, too, as well | I like tea too.                   |
-| Tương phản          | but, although, though   | It's cold, but I'm happy.         |
-| Nguyên nhân         | because                 | I stayed home because I was sick. |
-| Kết quả             | so                      | I was sick, so I stayed home.     |
-| Thời gian           | when, before, after     | Call me when you arrive.          |
-| Điều kiện           | if                      | If I have time, I'll come.        |
-| Giới hạn, nhấn mạnh | only, even              | Even my dad likes it.             |
-| So sánh             | like, than              | She is taller than me.            |
+Phát biểu “Trong câu *Only my brother likes tea*, từ *only* giới hạn người thích trà” đúng hay sai?
 
-Ba nguyên tắc quan trọng nhất:
+A. Đúng  
+B. Sai  
 
-1. Because diễn đạt nguyên nhân, còn so diễn đạt kết quả.
-2. Although/though diễn đạt sự tương phản, nhưng không cần thêm but khi nối cùng hai mệnh đề.
-3. Like diễn đạt sự giống nhau, còn than được sử dụng trong cấu trúc so sánh hơn.
+**Đáp án:** A. **Giải thích:** *Only my brother* cho biết anh hoặc em trai là người duy nhất thích trà trong nhóm đang nói tới.
 
-### 9.2. Checklist tự đánh giá
+### Câu 11
 
-Tiến độ hoàn thành
+Phát biểu “*I watch TV after I finish my homework* nói rằng xem TV trước khi làm xong bài tập” đúng hay sai?
 
-0/8
+A. Đúng  
+B. Sai  
 
-Tôi có thể giải thích chức năng của 10 liên từ cơ bản.
+**Đáp án:** B. **Giải thích:** *After* cho biết xem TV xảy ra sau khi hoàn thành bài tập.
 
-Tôi phân biệt được because và so.
+### Câu 12
 
-Tôi sử dụng đúng although, though và but.
+Phát biểu “*I like music too* có thể dùng để bổ sung một sở thích đã được người khác nhắc đến” đúng hay sai?
 
-Tôi phân biệt được when, before, after và if.
+A. Đúng  
+B. Sai  
 
-Tôi sử dụng đúng only, even, like và than.
+**Đáp án:** A. **Giải thích:** *Too* ở cuối câu bổ sung thông tin rằng người nói cũng thích âm nhạc.
 
-Tôi phân biệt được vị trí của also, too và as well.
+## 11. Tổng kết
 
-Tôi đã hoàn thành Exercises 15.1–15.6.
+- Dùng *because* để nêu lý do và *so* để giới thiệu kết quả.
+- Dùng *but*, *although* hoặc *though* để diễn đạt tương phản, chú ý cấu trúc mệnh đề.
+- Dùng *before* và *after* để xác định thứ tự. *When* tập trung vào thời điểm, còn *if* giới thiệu điều kiện.
+- Dùng *only* để giới hạn, *even* để nhấn mạnh điều bất ngờ, *like* để nói sự giống nhau và *than* trong so sánh hơn.
+- *Also*, *too* và *as well* thường bổ sung thông tin ở các vị trí khác nhau.
 
-Tôi có thể viết một đoạn văn ngắn sử dụng ít nhất 5 từ nối.
+- [ ] Tôi có thể viết lại một câu dùng *because* thành câu dùng *so*.
+- [ ] Tôi có thể chọn *when* hoặc *if* theo ý muốn diễn đạt.
+- [ ] Tôi có thể viết câu dùng *before* và *after* để kể cùng một trình tự.
+- [ ] Tôi có thể phân biệt *only* và *even* trong ngữ cảnh.
+- [ ] Tôi có thể viết một đoạn dùng ít nhất năm từ nối.
 
-Gợi ý ôn tập: Sau 1–3 ngày, hãy tự viết lại năm câu về một ngày của bản thân mà không nhìn bảng từ vựng. Ưu tiên sử dụng because, so, although, before và if để luyện cách kết nối các ý.
+Sau 1–3 ngày, hãy viết năm câu về một ngày của bạn mà không nhìn bảng. Sau đó kiểm tra quan hệ giữa các ý và vị trí của từng từ nối.
 
-← Unit 14: Động từ di chuyển và phương tiện · [Unit 16: Ngày, tháng và mùa →](https://16-time-words-1-days-months-and-seasons.md?utm_source=chatgpt.com)
+## 12. Tài liệu tham khảo
 
-↑ Trở về mục lục khóa học
+1. *English Vocabulary in Use — Elementary*, Unit 15, Conjunctions and Connecting Words. Dùng bản sách bạn đang học để làm bài tập theo ấn bản.
+2. [British Council — Conjunctions](https://learnenglishteens.britishcouncil.org/grammar/a1-a2-grammar/conjunctions-or-so-because-although) — Giải thích và luyện and, but, so, because, although.
+3. [Cambridge Grammar — Also, as well or too?](https://dictionary.cambridge.org/us/grammar/british-grammar/also) — Vị trí của các từ bổ sung trong câu.
+4. [Cambridge Grammar — First conditional](https://dictionary.cambridge.org/grammar/british-grammar/first-conditional) — Cấu trúc điều kiện loại 1.
+5. [Wikimedia Commons — Ảnh trú mưa](https://commons.wikimedia.org/wiki/File:Man_taking_shelter_from_rain_in_Colombo.jpg) và [ảnh đọc sách](https://commons.wikimedia.org/wiki/File:Girl_reading_a_book_(31986460391).jpg) — Thông tin tác giả và giấy phép CC0.

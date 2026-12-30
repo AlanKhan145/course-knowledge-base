@@ -1,904 +1,479 @@
-# 004 - Xây dựng thang màu cho Design System
-
-## 1. Thông tin bài học
-
-| Thuộc tính            | Nội dung                                         |
-| --------------------- | ------------------------------------------------ |
-| **Module**            | Design Tokens & Variables Setup                  |
-| **Tên bài học**       | Color Scales for our Design System               |
-| **Thời điểm bắt đầu** | 7:41 trong video đầy đủ                          |
-| **Chủ đề chính**      | Xây dựng thang màu có hệ thống cho Design System |
-| **Lớp token**         | Brand / Primitive Tokens                         |
-
+---
+id: design-tokens--bai-004
+title: "Xây dựng thang màu cho Design System"
+description: "Thiết kế thang màu primitive, ánh xạ sang token ngữ nghĩa và kiểm tra độ tương phản trong Figma."
+order: 4
+difficulty: beginner
+language: vi
+tags: [figma, design-system, design-tokens, color, accessibility]
+objectives:
+  - Giải thích vai trò của thang màu và token primitive.
+  - Xây dựng một thang màu từ sáng đến tối với mã HEX nhất quán.
+  - Ánh xạ màu sang token ngữ nghĩa và token thành phần.
+  - Tính và kiểm tra độ tương phản cho văn bản trên nền.
+assessment: true
 ---
 
-## 2. Tổng quan
+# 004 — Xây dựng thang màu cho Design System
 
-Bài học giải thích cách xây dựng các **thang màu có hệ thống** như `50–900` hoặc `100–900`, thay vì lựa chọn từng mã màu HEX riêng lẻ cho từng màn hình.
+> [!SUMMARY]
+> Thang màu cung cấp các sắc độ có tổ chức để thiết kế giao diện nhất quán. Hãy bắt đầu từ nhu cầu của sản phẩm, ánh xạ màu qua token ngữ nghĩa và đo tương phản trên các cặp màu thực tế.
 
-Một thang màu tốt thường bắt đầu từ một màu cốt lõi, sau đó được mở rộng thành nhiều mức độ sáng và tối khác nhau. Các mức màu này trở thành **primitive color tokens** trong Brand Collection và được sử dụng làm nền tảng cho các semantic token ở những lớp sau.
+## 1. Tổng quan
 
-Ví dụ:
+| Thuộc tính | Nội dung |
+| --- | --- |
+| Module | Design Tokens & Variables Setup |
+| Tên bài học | Color Scales for our Design System |
+| Thời điểm bắt đầu | 7:41 trong video đầy đủ |
+| Lớp token trọng tâm | Brand / Primitive |
+| Công cụ thực hành | Figma Variables |
 
-```text
-Purple 50   → rất sáng
-Purple 100
-Purple 200
-Purple 300
-Purple 400
-Purple 500  → màu thương hiệu cơ sở
-Purple 600
-Purple 700
-Purple 800
-Purple 900  → rất tối
-```
+Khi mỗi màn hình tự chọn mã HEX, hai nút cùng chức năng có thể mang hai màu gần giống nhau. Việc đổi màu thương hiệu hoặc sửa lỗi tương phản khi đó đòi hỏi tìm và cập nhật nhiều nơi. Một thang màu có tên gọi nhất quán giúp nhóm thiết kế và phát triển cùng tham chiếu một bộ giá trị.
 
-Việc sử dụng một color ramp nhất quán giúp giao diện:
+## 2. Mục tiêu học tập
 
-* Dễ mở rộng.
-* Dễ quản lý.
-* Có độ tương phản tốt hơn.
-* Giảm tình trạng sử dụng màu tùy ý.
-* Dễ hỗ trợ Light Mode và Dark Mode.
-* Dễ kiểm tra accessibility.
+Sau bài học, bạn có thể
 
----
+- [ ] Giải thích ý nghĩa của các mức như 50, 500 và 900.
+- [ ] Chọn họ màu theo nhu cầu thương hiệu, trung tính và phản hồi.
+- [ ] Tạo biến màu trong Figma và liên kết các biến bằng alias.
+- [ ] Tính tỷ lệ tương phản của hai màu sRGB và đối chiếu ngưỡng WCAG.
+- [ ] Kiểm tra một nút hoặc thông báo trong cả chế độ sáng và tối nếu sản phẩm hỗ trợ.
 
-## 3. Mục tiêu học tập
+## 3. Kiến thức cần chuẩn bị
 
-Sau bài học, bạn có thể:
+Bạn nên biết cách chọn một layer, chỉnh Fill và đọc mã HEX trong Figma. Mã như `#7C3AED` biểu diễn ba kênh đỏ, lục và lam ở dạng thập lục phân. Nếu chưa dùng Variables, hãy xem [tổng quan về biến, collection và mode của Figma](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes).
 
-1. Giải thích được color scale là gì.
-2. Hiểu ý nghĩa của các mức màu như `50`, `100`, `500`, `900`.
-3. Xác định những nhóm màu thực sự cần thiết cho Design System.
-4. Tránh tạo quá nhiều màu không có trường hợp sử dụng.
-5. Xây dựng color ramp để sử dụng trong Figma Variables.
-6. Hiểu mối liên hệ giữa color scale, contrast và accessibility.
+## 4. Thử đoán trước
 
----
+1. Nếu hai màu cùng mang số 500, chúng có chắc chắn tạo độ tương phản giống nhau với chữ trắng không?
+2. Nếu đổi màu thương hiệu, điều gì xảy ra với nút đang tham chiếu một token ngữ nghĩa?
 
-## 4. Color Scale là gì?
+Giữ lại câu trả lời để đối chiếu với ví dụ đo màu và sơ đồ ánh xạ ở dưới.
 
-**Color Scale** là một tập hợp nhiều sắc độ của cùng một họ màu, được sắp xếp từ sáng đến tối.
+## 5. Color scale và các nhóm màu
 
-Ví dụ, với màu tím thương hiệu:
+### 5.1. Thang màu và mức màu
 
-| Token        | Vai trò trực quan        |
-| ------------ | ------------------------ |
-| `purple-50`  | Nền rất nhạt             |
-| `purple-100` | Nền nhạt                 |
-| `purple-200` | Viền hoặc trạng thái nhẹ |
-| `purple-300` | Thành phần trang trí     |
-| `purple-400` | Trạng thái hover nhẹ     |
-| `purple-500` | Màu thương hiệu cơ sở    |
-| `purple-600` | Hover hoặc pressed       |
-| `purple-700` | Thành phần nhấn mạnh     |
-| `purple-800` | Nền tối                  |
-| `purple-900` | Màu tối nhất trong thang |
+**Color scale** hay **color ramp** là tập hợp các màu thuộc một họ, thường được sắp xếp từ sáng đến tối. Số trong tên biểu thị vị trí tương đối theo quy ước của hệ thống. Mức 500 thường được chọn làm màu cơ sở, nhưng không có nghĩa độ sáng bằng 50%.
 
-Các con số không phải là giá trị độ sáng tuyệt đối. Chúng chủ yếu là **quy ước đặt tên**, giúp đội ngũ hiểu được vị trí tương đối của từng màu trong thang.
+Bảng dưới đây là một thang tím minh họa dùng xuyên suốt bài. Mã HEX là giá trị ví dụ, không phải bộ màu bắt buộc cho mọi sản phẩm.
 
----
+| Token | HEX | Vai trò có thể xem xét |
+| --- | --- | --- |
+| `purple/50` | `#F5F3FF` | Nền tím rất nhạt |
+| `purple/100` | `#EDE9FE` | Nền nhạt |
+| `purple/200` | `#DDD6FE` | Viền nhẹ khi phù hợp |
+| `purple/300` | `#C4B5FD` | Trang trí hoặc nhấn nhẹ |
+| `purple/400` | `#A78BFA` | Điểm nhấn sáng |
+| `purple/500` | `#7C3AED` | Màu thương hiệu cơ sở |
+| `purple/600` | `#6D28D9` | Nút khi hover |
+| `purple/700` | `#5B21B6` | Nút khi pressed |
+| `purple/800` | `#4C1D95` | Màu tím tối |
+| `purple/900` | `#2E1065` | Sắc tối nhất trong thang này |
 
-## 5. Kiến trúc màu trong Design System
+Các vai trò ở cột cuối là gợi ý. Khi dùng cho chữ, viền chức năng hoặc nút, hãy kiểm tra màu với nền thực tế.
 
-Color scale thường nằm ở lớp thấp nhất của hệ thống token.
+![Dải sắc tím chuyển giữa đen, tím và trắng](https://upload.wikimedia.org/wikipedia/commons/7/78/Purple_tints_and_shades.svg "Minh họa sắc tím sáng và tối")
+
+*Hình 1. Dải sắc tím giúp hình dung sự thay đổi sáng tối. Hình này chuyển màu liên tục và có chiều từ tối sang sáng, còn bảng token ở trên dùng các bước rời rạc theo chiều ngược lại. Hình của Justin Anthony Knapp, [Wikimedia Commons, CC0](https://commons.wikimedia.org/wiki/File:Purple_tints_and_shades.svg).*
+
+### 5.2. Chọn nhóm màu theo nhu cầu
+
+Màu primitive mô tả giá trị màu. Ý nghĩa như lỗi hay thành công được đặt ở lớp ngữ nghĩa, vì cùng một màu có thể phục vụ nhiều vai trò.
+
+| Nhóm | Họ màu ví dụ | Nhu cầu thường gặp |
+| --- | --- | --- |
+| Brand | Tím | Hành động chính, nhận diện thương hiệu |
+| Neutral | Xám | Văn bản, nền, đường phân cách |
+| Error | Đỏ | Thông báo lỗi, trường nhập không hợp lệ |
+| Success | Xanh lá | Xác nhận hoàn tất |
+| Warning | Cam hoặc vàng | Cảnh báo cần chú ý |
+| Information | Xanh dương | Thông báo và hướng dẫn |
+
+Một sản phẩm chưa có thông báo cảnh báo có thể chưa cần thang cam đầy đủ. Khi bổ sung, hãy ghi rõ trường hợp sử dụng và kiểm tra các cặp màu liên quan. Các màu trạng thái cần đi kèm nhãn hoặc dấu hiệu trực quan khác để người dùng nhận biết được ý nghĩa.
+
+### 5.3. Số bước và cách đặt tên
+
+Có thể dùng dãy `50, 100, 200, …, 900` hoặc dãy `100, 200, …, 900`. Với sản phẩm nhỏ, các mức `100, 300, 500, 700, 900` có thể đủ nếu chúng đáp ứng những cặp màu cần dùng. Sản phẩm có nhiều trạng thái có thể cần thêm mức trung gian.
+
+Giữ cùng quy tắc đặt tên giữa các họ màu. Hai mức 500 ở hai họ có thể khác nhau đáng kể về độ chói tương đối và cảm nhận sáng. Chọn theo kết quả đo và ngữ cảnh sử dụng, đặc biệt khi đặt chữ trắng lên nền vàng hoặc xanh.
+
+## 6. Kiến trúc token màu
 
 ```mermaid
 flowchart TD
-    A["Màu HEX thực tế<br/>#7C3AED"] --> B["Brand / Primitive Token<br/>purple/500"]
-    B --> C["Alias / Semantic Token<br/>color/brand/default"]
-    B --> D["Alias / Semantic Token<br/>color/status/info"]
-    C --> E["Mapped Token<br/>button/primary/background"]
-    C --> F["Mapped Token<br/>link/default"]
-    D --> G["Mapped Token<br/>alert/info/background"]
-    E --> H["Figma Components"]
-    F --> H
-    G --> H
+    P["Primitive<br/>color/purple/500"] --> S["Semantic<br/>action/primary/default"]
+    S --> C["Component token<br/>button/primary/background"]
+    C --> U["Nút chính"]
+    P --> I["Semantic<br/>brand/accent"]
 ```
 
-Ví dụ:
+Primitive lưu giá trị cụ thể như `#7C3AED`. Semantic mô tả mục đích sử dụng, còn token thành phần có thể ánh xạ tiếp sang thuộc tính của một component. Trong hệ thống nhỏ, component cũng có thể dùng trực tiếp token semantic nếu lớp token thành phần chưa mang lại lợi ích.
 
-```text
-#7C3AED
-   ↓
-brand/purple/500
-   ↓
-color/action/primary
-   ↓
-button/primary/background
-```
+Ví dụ ánh xạ trong một thiết kế cụ thể
 
-Thành phần Button không nên sử dụng trực tiếp `#7C3AED`. Nó nên sử dụng token theo mục đích như `button/primary/background`.
+| Collection | Biến | Giá trị hoặc tham chiếu |
+| --- | --- | --- |
+| Brand | `color/purple/500` | `#7C3AED` |
+| Semantic | `action/primary/default` | Alias đến `Brand / color/purple/500` |
+| Components | `button/primary/background` | Alias đến `Semantic / action/primary/default` |
 
----
+Dấu `/` trong tên giúp tổ chức nhóm biến trong Figma. Tên collection ở cột tham chiếu chỉ rõ biến thuộc bộ nào. Khi đổi giá trị primitive, các alias tham chiếu đến nó nhận giá trị mới trong ngữ cảnh mode tương ứng. Sau mỗi thay đổi, cần kiểm tra lại những thành phần bị ảnh hưởng.
 
-## 6. Các nhóm màu cốt lõi
+## 7. Xây dựng thang màu
 
-Một Design System mới không cần hàng trăm họ màu. Hãy bắt đầu từ những nhóm màu có trường hợp sử dụng rõ ràng.
+### 7.1. Chọn màu cơ sở và các mức
 
-### 6.1. Brand Color
+Bắt đầu từ màu nhận diện đã được phê duyệt hoặc một màu thử nghiệm. Xác định những nơi cần nền, chữ, viền và trạng thái tương tác. Tạo các mức sáng hơn và tối hơn, sau đó đặt chúng cạnh nhau để phát hiện bước quá sát hoặc thay đổi sắc bất thường.
 
-Đây là màu đại diện cho thương hiệu.
+Trộn trắng hoặc đen là cách thử nhanh. Khi tinh chỉnh, có thể điều chỉnh cả sắc màu, độ bão hòa và độ sáng. Nếu dùng không gian màu khác như OKLCH, hãy kiểm tra màu sau khi chuyển sang sRGB cho những nền tảng cần HEX. Độ chói tương đối WCAG và độ sáng cảm nhận của các mô hình màu là những đại lượng khác nhau.
 
-Ví dụ với UI Collective:
+### 7.2. Đọc đồ thị độ chói
 
-```text
-Brand → Purple
-```
-
-Brand color có thể được sử dụng cho:
-
-* Nút chính.
-* Liên kết.
-* Trạng thái được chọn.
-* Tab đang hoạt động.
-* Focus ring.
-* Thành phần nhận diện thương hiệu.
-
-Một thương hiệu có thể có nhiều màu nhận diện, nhưng không nên tạo thêm nếu chưa có trường hợp sử dụng cụ thể.
-
----
-
-### 6.2. Neutral Color
-
-Neutral color thường là các màu xám hoặc gần xám.
-
-Chúng được sử dụng cho:
-
-* Văn bản.
-* Viền.
-* Background.
-* Surface.
-* Divider.
-* Disabled state.
-* Icon không nhấn mạnh.
-
-Ví dụ:
-
-```text
-Gray 50  → nền trang rất sáng
-Gray 100 → nền section
-Gray 300 → border
-Gray 500 → văn bản phụ
-Gray 700 → văn bản chính
-Gray 900 → heading hoặc nền tối
-```
-
-Neutral scale thường là một trong những thang màu được sử dụng nhiều nhất trong toàn bộ hệ thống.
-
----
-
-### 6.3. Error Color
-
-Thông thường sử dụng màu đỏ.
-
-Dùng cho:
-
-* Trường nhập liệu không hợp lệ.
-* Thông báo lỗi.
-* Hành động nguy hiểm.
-* Xóa dữ liệu.
-* Trạng thái thất bại.
-
-```text
-Red → Error / Danger
-```
-
----
-
-### 6.4. Success Color
-
-Thông thường sử dụng màu xanh lá.
-
-Dùng cho:
-
-* Thao tác thành công.
-* Dữ liệu hợp lệ.
-* Hoàn thành quy trình.
-* Trạng thái hoạt động tốt.
-* Kết quả tích cực.
-
-```text
-Green → Success
-```
-
----
-
-### 6.5. Warning Color
-
-Thường sử dụng màu cam hoặc vàng.
-
-Dùng cho:
-
-* Cảnh báo.
-* Rủi ro.
-* Thông tin cần chú ý.
-* Trạng thái chưa hoàn tất.
-* Hành động có thể gây ảnh hưởng.
-
-```text
-Orange hoặc Yellow → Warning
-```
-
-Tuy nhiên, nếu sản phẩm chưa có trường hợp sử dụng màu vàng, bạn không cần bắt buộc phải thêm cả thang màu vàng.
-
----
-
-### 6.6. Information Color
-
-Thông thường sử dụng màu xanh dương.
-
-Dùng cho:
-
-* Thông báo thông tin.
-* Hướng dẫn.
-* Trạng thái trung lập.
-* Banner giải thích.
-* Tooltip hoặc callout.
-
-```text
-Blue → Information
-```
-
----
-
-## 7. Bộ màu khởi đầu được đề xuất
-
-Đối với một Design System mới, có thể bắt đầu với:
-
-```text
-Brand
-├── Purple
-
-Neutral
-├── Gray
-
-Feedback
-├── Red      → Error
-├── Green    → Success
-├── Orange   → Warning
-└── Blue     → Information
-```
-
-Sơ đồ tổng quát:
+Đồ thị thể hiện độ chói tương đối sRGB của các mã HEX trong bảng tím. Trục ngang là mức token theo thứ tự, các vị trí cách đều nhau trên hình. Trục dọc là độ chói tương đối từ 0 đến 1.
 
 ```mermaid
-flowchart LR
-    A["Color Scales"] --> B["Brand"]
-    A --> C["Neutral"]
-    A --> D["Feedback"]
-
-    B --> B1["Purple"]
-    C --> C1["Gray"]
-
-    D --> D1["Red<br/>Error"]
-    D --> D2["Green<br/>Success"]
-    D --> D3["Orange<br/>Warning"]
-    D --> D4["Blue<br/>Information"]
+xychart-beta
+    title "Độ chói tương đối của thang tím"
+    x-axis ["50", "100", "200", "300", "400", "500", "600", "700", "800", "900"]
+    y-axis "Độ chói" 0 --> 1
+    line [0.9073, 0.8344, 0.7062, 0.5188, 0.3358, 0.1343, 0.0978, 0.0669, 0.0459, 0.0189]
 ```
 
-Đây chỉ là bộ khởi đầu. Các màu mới chỉ nên được thêm khi có nhu cầu thực tế từ sản phẩm.
+Độ chói giảm dần trong ví dụ này. Đường cong giúp phát hiện một bước tăng ngược hoặc một đoạn thay đổi nhỏ. Khoảng cách độ chói giữa các điểm không phải thước đo đầy đủ cho khoảng cách màu mà mắt cảm nhận.
 
----
+## 8. Tương phản và khả năng tiếp cận
 
-## 8. Lightness-based Color Ramp
+### 8.1. Ngưỡng cần biết
 
-Một color ramp thường thay đổi chủ yếu theo độ sáng.
+Theo WCAG 2.2, tiêu chí 1.4.3 mức AA yêu cầu tỷ lệ ít nhất 4,5:1 cho văn bản thông thường và 3:1 cho văn bản cỡ lớn. Văn bản cỡ lớn thường là ít nhất 18 pt thường hoặc 14 pt đậm. Tiêu chí 1.4.11 mức AA yêu cầu ít nhất 3:1 với thông tin thị giác cần thiết để nhận biết thành phần giao diện hoặc đối tượng đồ họa, so với màu liền kề theo điều kiện của tiêu chí.
 
-```mermaid
-flowchart LR
-    A["50<br/>Rất sáng"] --> B["100"]
-    B --> C["200"]
-    C --> D["300"]
-    D --> E["400"]
-    E --> F["500<br/>Màu cơ sở"]
-    F --> G["600"]
-    G --> H["700"]
-    H --> I["800"]
-    I --> J["900<br/>Rất tối"]
+| Trường hợp | Ngưỡng liên quan |
+| --- | --- |
+| Chữ thông thường, AA | 4,5:1 |
+| Chữ cỡ lớn, AA | 3:1 |
+| Chữ thông thường, AAA | 7:1 |
+| Chữ cỡ lớn, AAA | 4,5:1 |
+| Thông tin phi văn bản cần thiết, AA | 3:1 với màu liền kề |
+
+WCAG có ngoại lệ, chẳng hạn chữ trong logo và chữ thuộc thành phần không hoạt động theo tiêu chí 1.4.3. Với focus, hãy kiểm tra cả khả năng nhìn thấy chỉ báo và các tiêu chí liên quan đến focus trong giao diện thực tế.
+
+![Biểu đồ các ngưỡng tương phản với màu đen và trắng trong không gian RGB](https://upload.wikimedia.org/wikipedia/commons/4/4c/WCAG_contrast_ratio_thresholds.svg "Các đường ngưỡng tương phản WCAG")
+
+*Hình 2. Các đường biểu thị ngưỡng 3:1, 4,5:1 và 7:1 khi so màu sRGB với đen hoặc trắng. Hình của CMG Lee, [Wikimedia Commons, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:WCAG_contrast_ratio_thresholds.svg), dùng nguyên bản. Xem [giấy phép](https://creativecommons.org/licenses/by-sa/4.0/).*
+
+### 8.2. Tính tỷ lệ tương phản
+
+Với hai màu có độ chói tương đối `L_{light}` và `L_{dark}`, tỷ lệ là
+
+$$
+\mathrm{Contrast} = \frac{L_{light}+0.05}{L_{dark}+0.05}.
+$$
+
+Giá trị nằm trong khoảng 1:1 đến 21:1. Để tính độ chói sRGB, chuẩn hóa mỗi kênh về khoảng 0–1, chuyển sang giá trị tuyến tính theo công thức WCAG rồi tính `L = 0.2126R + 0.7152G + 0.0722B`. Các kênh trong biểu thức cuối là giá trị đã tuyến tính hóa.
+
+Ví dụ đo chữ trắng trên nền tím
+
+| Nền | Tương phản với chữ trắng | Chữ thường AA |
+| --- | ---: | --- |
+| `#A78BFA` (400) | 2,72:1 | Không đạt |
+| `#7C3AED` (500) | 5,70:1 | Đạt |
+| `#6D28D9` (600) | 7,10:1 | Đạt |
+
+Các tỷ lệ được làm tròn để hiển thị. Khi quyết định đạt ngưỡng, dùng giá trị chưa làm tròn. Kết quả chỉ áp dụng cho các cặp màu này, với màu đặc và không trong suốt.
+
+### 8.3. Trạng thái cần có dấu hiệu ngoài màu
+
+Một trường email bị lỗi nên có thông báo rõ như “Email không hợp lệ. Hãy nhập theo dạng name@example.com.” Có thể bổ sung biểu tượng cảnh báo và liên kết thông báo với trường nhập bằng ngữ nghĩa phù hợp. Viền đỏ đơn lẻ có thể khiến người dùng khó xác định lỗi. WCAG 1.4.1 yêu cầu màu sắc không là phương tiện trực quan duy nhất để truyền đạt thông tin.
+
+## 9. Thực hành trong Figma
+
+### 9.1. Tạo primitive và alias
+
+1. Tạo các color variable, rồi tạo hoặc chọn collection tên **Brand** trong Variables.
+2. Đặt tên theo nhóm như `color/purple/50` đến `color/purple/900` và nhập các mã trong bảng ở mục 5.1. Thêm gray và các họ feedback khi có nhu cầu.
+3. Tạo collection **Semantic** và biến `action/primary/default`. Dùng **Create alias** trên giá trị để chọn `Brand / color/purple/500`.
+4. Tạo thêm `action/primary/hover` và `action/primary/pressed`, lần lượt tham chiếu mức 600 và 700 trong ví dụ.
+5. Gắn Fill của các variant nút vào biến tương ứng. Gắn chữ trắng và kiểm tra độ tương phản của từng trạng thái.
+
+Tên menu có thể thay đổi theo giao diện Figma. Tài liệu [Create and manage variables and collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections) hướng dẫn tạo collection và alias.
+
+### 9.2. Kiểm tra Light Mode và Dark Mode
+
+Nếu hỗ trợ hai chế độ, có thể tạo mode Light và Dark trong collection Semantic, rồi ánh xạ mỗi biến sang primitive phù hợp. Khả năng tạo thêm mode phụ thuộc gói Figma. Ví dụ dưới đây minh họa cách thử ánh xạ, cần kiểm tra lại với các màu nền và chữ thực tế.
+
+| Biến semantic | Light | Dark |
+| --- | --- | --- |
+| `surface/page` | `gray/50` | `gray/900` |
+| `text/primary` | `gray/900` | `gray/50` |
+| `action/primary/default` | `purple/500` | `purple/300` |
+
+Trong ví dụ Dark, nền nút sáng hơn nên có thể cần đổi màu chữ nút sang màu tối. Kiểm tra riêng từng cặp màu và cả hover, pressed, focus. Xem [Modes for variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables/) để biết cách áp dụng mode cho layer.
+
+## 10. Ví dụ có lời giải
+
+**Bài toán** Một nút dùng chữ trắng. Nhà thiết kế đang cân nhắc `purple/400` và `purple/500` cho nền ở trạng thái mặc định. Chọn màu đạt WCAG AA cho chữ thường trong hai lựa chọn.
+
+1. Tra bảng token để lấy `#A78BFA` và `#7C3AED`.
+2. Tính tương phản với `#FFFFFF`. Kết quả lần lượt khoảng 2,72:1 và 5,70:1.
+3. Chọn mức 500 vì vượt ngưỡng 4,5:1. Gán qua `action/primary/default` rồi kiểm tra lại khi màu thương hiệu thay đổi.
+
+Kết quả này xác nhận tiêu chí tương phản chữ cho cặp màu đã xét. Việc đánh giá toàn bộ nút còn cần kiểm tra nhãn, focus và các trạng thái khác.
+
+## 11. Mã Python đo màu và vẽ đồ thị
+
+Đoạn mã sau chạy bằng Python 3 với thư viện chuẩn. Chương trình in tỷ lệ tương phản với màu trắng và tạo tệp SVG gồm các ô màu cùng đồ thị độ chói. Chạy trong thư mục bạn muốn lưu hình, sau đó mở `purple-scale.svg` bằng trình duyệt.
+
+```python
+from pathlib import Path
+
+SCALE = {
+    50: "#F5F3FF", 100: "#EDE9FE", 200: "#DDD6FE",
+    300: "#C4B5FD", 400: "#A78BFA", 500: "#7C3AED",
+    600: "#6D28D9", 700: "#5B21B6", 800: "#4C1D95",
+    900: "#2E1065",
+}
+
+
+def luminance(hex_color):
+    h = hex_color.lstrip("#")
+    if len(h) != 6:
+        raise ValueError("Cần mã HEX gồm 6 chữ số")
+    rgb = [int(h[i:i + 2], 16) / 255 for i in (0, 2, 4)]
+    linear = [
+        c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+        for c in rgb
+    ]
+    return sum(c * w for c, w in zip(linear, (0.2126, 0.7152, 0.0722)))
+
+
+def contrast(a, b):
+    x, y = sorted((luminance(a), luminance(b)))
+    return (y + 0.05) / (x + 0.05)
+
+
+def draw_scale(path):
+    width, height = 860, 390
+    left, right, top, bottom = 70, 810, 155, 335
+    entries = list(SCALE.items())
+    parts = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" '
+        f'viewBox="0 0 {width} {height}" role="img">',
+        '<title>Thang tím và độ chói tương đối</title>',
+        '<rect width="100%" height="100%" fill="#FFFFFF"/>',
+        '<g font-family="Arial, sans-serif" fill="#242039">',
+        '<text x="24" y="30" font-size="21" font-weight="bold">'
+        'Thang màu tím</text>',
+    ]
+    for i, (step, color) in enumerate(entries):
+        x = 24 + i * 81
+        parts.append(
+            f'<rect x="{x}" y="48" width="78" height="45" rx="5" '
+            f'fill="{color}" stroke="#D0CDD8"/>'
+            f'<text x="{x + 39}" y="111" font-size="13" '
+            f'text-anchor="middle">{step}</text>'
+            f'<text x="{x + 39}" y="129" font-size="10" '
+            f'text-anchor="middle">{color}</text>'
+        )
+    for tick in (0, 0.25, 0.5, 0.75, 1):
+        y = bottom - tick * (bottom - top)
+        parts.append(
+            f'<path d="M {left} {y} H {right}" stroke="#E1DDE8"/>'
+            f'<text x="{left - 9}" y="{y + 4}" font-size="12" '
+            f'text-anchor="end">{tick:g}</text>'
+        )
+    points = []
+    for i, (step, color) in enumerate(entries):
+        x = left + i * (right - left) / (len(entries) - 1)
+        y = bottom - luminance(color) * (bottom - top)
+        points.append((x, y))
+        parts.append(
+            f'<text x="{x}" y="355" font-size="12" '
+            f'text-anchor="middle">{step}</text>'
+        )
+    coords = " ".join(f"{x:.2f},{y:.2f}" for x, y in points)
+    parts.append(
+        f'<polyline points="{coords}" fill="none" '
+        'stroke="#5B21B6" stroke-width="3" stroke-linejoin="round"/>'
+    )
+    for x, y in points:
+        parts.append(
+            f'<circle cx="{x:.2f}" cy="{y:.2f}" r="4" '
+            'fill="#7C3AED" stroke="#FFFFFF" stroke-width="1.5"/>'
+        )
+    parts.extend([
+        '<text x="70" y="380" font-size="12">Mức token</text>',
+        '<text x="80" y="151" font-size="12">Độ chói tương đối</text>',
+        '</g></svg>',
+    ])
+    Path(path).write_text("".join(parts), encoding="utf-8")
+
+
+for step, color in SCALE.items():
+    ratio = contrast(color, "#FFFFFF")
+    print(f"Purple {step}: {ratio:.2f}:1 với chữ trắng")
+
+draw_scale("purple-scale.svg")
 ```
 
-Tuy nhiên, tạo color ramp không đơn giản là:
+Hàm `luminance` chuyển sRGB sang giá trị tuyến tính trước khi tính độ chói. Hàm `contrast` sắp xếp hai giá trị để màu sáng luôn nằm ở tử số. Đồ thị dùng đúng các giá trị đó, vì vậy thay mã trong `SCALE` sẽ cập nhật cả hình và kết quả đo.
 
-* Thêm màu trắng để tạo màu sáng.
-* Thêm màu đen để tạo màu tối.
+> [!TIP]
+> Để dùng hình trong một bài Markdown khác, đặt tệp SVG cạnh bài rồi chèn bằng cú pháp `![Thang tím và đồ thị độ chói](./purple-scale.svg)`. Tệp SVG do đoạn mã tạo khi bạn chạy chương trình.
 
-Cách này có thể tạo ra những màu:
+## 12. Lỗi thường gặp và cách xử lý
 
-* Bị xỉn.
-* Thiếu tự nhiên.
-* Không đồng đều.
-* Thay đổi hue ngoài ý muốn.
-* Không đạt contrast cần thiết.
+| Lỗi | Cách xử lý |
+| --- | --- |
+| Chọn nhiều HEX gần giống nhau cho từng màn hình | Kiểm kê và quy về mức có sẵn nếu phù hợp |
+| Tạo quá nhiều họ màu chưa có nhu cầu | Ghi trường hợp sử dụng trước khi thêm |
+| Dùng một mức primitive cho mọi trạng thái | Tạo token theo vai trò và kiểm tra từng trạng thái |
+| Chọn chữ chỉ bằng mắt | Đo tỷ lệ trên nền thực tế |
+| Dùng màu đỏ làm dấu hiệu lỗi duy nhất | Thêm nội dung lỗi và dấu hiệu dễ nhận biết |
+| Cho rằng cùng mức 500 có cùng độ chói | Tính lại cho từng mã màu |
 
-Một color ramp tốt có thể cần điều chỉnh đồng thời:
+## 13. Bài thực hành
 
-* Lightness.
-* Saturation.
-* Hue.
-* Chroma.
-* Contrast với nền.
-* Cảm nhận thị giác.
+**Đề bài** Thiết kế một nút chính và một thông báo lỗi cho ứng dụng đăng ký.
 
----
+- [ ] Tạo thang tím và tối thiểu hai màu đỏ phục vụ nền và chữ lỗi.
+- [ ] Tạo alias cho nền nút mặc định, hover, pressed và nội dung thông báo lỗi.
+- [ ] Gắn biến vào các component và ghi lại mã HEX đã phân giải.
+- [ ] Đo tương phản của chữ trên nền nút và chữ lỗi trên nền thông báo.
+- [ ] Nếu có Dark Mode, chuyển mode và đo lại các cặp màu.
 
-## 9. Quy ước đặt tên
+<details>
+<summary>Đối chiếu sau khi tự làm</summary>
 
-Hai hệ thống phổ biến là:
+Một phương án dùng `purple/500` cho nút mặc định, `purple/600` cho hover và `purple/700` cho pressed, với chữ trắng. Ba cặp đều đạt 4,5:1 theo các giá trị trong bài. Với thông báo lỗi, chọn một đỏ rất nhạt làm nền và đỏ tối làm chữ, đo tỷ lệ thực tế rồi thêm tiêu đề và nội dung hướng dẫn sửa lỗi. Ghi lại kết quả cho từng mode.
 
-### Cách 1: `50–900`
+</details>
 
-```text
-purple-50
-purple-100
-purple-200
-purple-300
-purple-400
-purple-500
-purple-600
-purple-700
-purple-800
-purple-900
-```
+## 14. Câu hỏi ôn tập
 
-Đây là cách đặt tên phổ biến trong các hệ thống như Tailwind CSS và nhiều thư viện Design System hiện đại.
+### Câu 1
 
-### Cách 2: `100–900`
+Vì sao nên dùng tên `purple/500` trong lớp primitive?
 
-```text
-purple-100
-purple-200
-purple-300
-purple-400
-purple-500
-purple-600
-purple-700
-purple-800
-purple-900
-```
+A. Để thể hiện họ màu và vị trí theo quy ước của thang.  
+B. Để đảm bảo màu có độ chói bằng 0,5.  
+C. Để tự động đạt WCAG AA.  
+D. Để mô tả chính xác nút đang hover.
 
-Không có quy ước nào bắt buộc. Điều quan trọng là:
+**Đáp án:** A. **Giải thích:** Tên thể hiện họ và mức màu. Độ chói, tương phản và trạng thái sử dụng cần được xác định riêng.
 
-* Nhất quán trong toàn bộ hệ thống.
-* Có tài liệu giải thích.
-* Không thay đổi quy tắc giữa các họ màu.
-* Các mức tương ứng nên có cảm nhận độ sáng tương đối gần nhau.
+### Câu 2
 
----
+Khi màu thương hiệu thay đổi, lớp nào thường giữ nguyên tên để component tiếp tục tham chiếu?
 
-## 10. Nên tạo bao nhiêu bước màu?
+A. Tên tệp ảnh chứa màu cũ.  
+B. Mã HEX cũ.  
+C. Token semantic như `action/primary/default`.  
+D. Giá trị độ chói cũ.
 
-Không phải dự án nào cũng cần đủ 10 bước.
+**Đáp án:** C. **Giải thích:** Tên ngữ nghĩa giữ vai trò ổn định. Có thể cập nhật alias hoặc giá trị primitive rồi kiểm tra các nơi bị ảnh hưởng.
 
-### Hệ thống đơn giản
+### Câu 3
 
-```text
-100 → rất sáng
-300 → sáng
-500 → cơ sở
-700 → tối
-900 → rất tối
-```
+Nút có chữ trắng, nền `#A78BFA` đạt khoảng 2,72:1. Cần làm gì để đạt AA cho chữ thường?
 
-Phù hợp với:
+A. Giữ nguyên vì nền thuộc mức 400.  
+B. Chọn nền có tương phản ít nhất 4,5:1 với chữ, chẳng hạn `#7C3AED`.  
+C. Chỉ tăng khoảng cách giữa chữ và viền.  
+D. Đổi tên token thành `purple/700`.
 
-* MVP.
-* Website nhỏ.
-* Prototype.
-* Sản phẩm có ít trạng thái.
-* Đội ngũ mới bắt đầu xây dựng Design System.
+**Đáp án:** B. **Giải thích:** Mã `#7C3AED` cho khoảng 5,70:1 với chữ trắng. Tên token và khoảng cách không làm thay đổi tỷ lệ màu.
 
-### Hệ thống đầy đủ
+### Câu 4
 
-```text
-50, 100, 200, 300, 400,
-500, 600, 700, 800, 900
-```
+Sản phẩm chưa có chức năng cảnh báo. Cách khởi đầu phù hợp là gì?
 
-Phù hợp với:
+A. Tạo toàn bộ họ vàng với 20 mức.  
+B. Dùng màu lỗi cho mọi cảnh báo tương lai.  
+C. Tạo tất cả các màu của bánh xe màu.  
+D. Ưu tiên các họ đang dùng và bổ sung màu cảnh báo khi có nhu cầu rõ ràng.
 
-* Sản phẩm lớn.
-* Nhiều component.
-* Nhiều trạng thái tương tác.
-* Light Mode và Dark Mode.
-* Hệ thống cần nhiều mức background, border và text.
+**Đáp án:** D. **Giải thích:** Bộ màu nhỏ dễ quản trị hơn khi chưa có trường hợp sử dụng. Có thể mở rộng khi yêu cầu sản phẩm xuất hiện.
 
-Nguyên tắc quan trọng:
+### Câu 5
 
-> Chỉ tạo số lượng màu đủ để đáp ứng nhu cầu hiện tại, sau đó mở rộng khi xuất hiện trường hợp sử dụng mới.
+Trong Figma, alias của một biến màu dùng để làm gì?
 
----
+A. Tham chiếu giá trị của một biến màu khác.  
+B. Tự tạo toàn bộ thang màu từ một mã HEX.  
+C. Tự xác nhận mọi cặp màu đạt WCAG.  
+D. Tạo một hình ảnh cố định của màu.
 
-## 11. Không nên tạo quá nhiều màu
+**Đáp án:** A. **Giải thích:** Alias liên kết với biến cùng kiểu. Việc chọn sắc độ và đo tương phản vẫn cần thực hiện riêng.
 
-Một lỗi phổ biến của người mới xây dựng Design System là tạo:
-
-* Quá nhiều họ màu.
-* Quá nhiều mức màu trong mỗi họ.
-* Nhiều màu gần giống nhau.
-* Các màu không có trường hợp sử dụng.
-* Token chỉ được dùng một lần.
+### Câu 6
 
-Ví dụ không nên:
+Khi chuyển sang Dark Mode, nền nút đổi từ tím tối sang tím sáng. Việc nào cần kiểm tra ngay?
 
-```text
-20 họ màu
-×
-10 mức mỗi họ
-=
-200 primitive color tokens
-```
+A. Chỉ thứ tự số của token.  
+B. Chỉ tên collection.  
+C. Tương phản giữa chữ nút và nền mới.  
+D. Số lượng layer trong trang.
 
-Một hệ thống như vậy có thể tạo cảm giác đầy đủ, nhưng thực tế lại gây ra:
+**Đáp án:** C. **Giải thích:** Chữ trắng có thể khó đọc trên nền sáng. Hãy đo cặp mới và điều chỉnh màu chữ hoặc nền khi cần.
 
-* Khó lựa chọn.
-* Khó bảo trì.
-* Tăng khả năng sử dụng sai.
-* Không thống nhất giữa các designer.
-* Khó kiểm tra accessibility.
-* Khó đổi thương hiệu.
-* Tăng chi phí quản trị Design System.
+### Câu 7 — Đúng hay sai
 
-### Nguyên tắc YAGNI
+Hai màu có cùng mức 500 ở hai họ khác nhau luôn có cùng độ chói.
 
-**YAGNI — You Aren't Gonna Need It**
+A. Đúng  
+B. Sai
 
-Không tạo token chỉ vì “có thể sau này sẽ cần”. Hãy tạo khi đã có ít nhất một trường hợp sử dụng rõ ràng.
+**Đáp án:** B. **Giải thích:** Số là quy ước vị trí. Độ chói phụ thuộc các kênh sRGB của từng màu.
 
----
+### Câu 8 — Đúng hay sai
 
-## 12. Áp dụng trong Figma
+Một thông báo lỗi chỉ đổi viền sang đỏ đã đủ để truyền đạt trạng thái lỗi cho mọi người dùng.
 
-### Bước 1: Xác định các họ màu cần thiết
+A. Đúng  
+B. Sai
 
-Ví dụ:
+**Đáp án:** B. **Giải thích:** Cần thêm dấu hiệu như thông báo lỗi rõ ràng và liên kết thông báo với trường nhập.
 
-```text
-Purple
-Gray
-Red
-Green
-Orange
-Blue
-```
+### Câu 9 — Đúng hay sai
 
-### Bước 2: Xác định màu cơ sở
+Để kết luận một cặp chữ và nền đạt ngưỡng 4,5:1, nên dùng kết quả tính chưa làm tròn.
 
-Ví dụ:
+A. Đúng  
+B. Sai
 
-```text
-Purple 500 = #7C3AED
-```
+**Đáp án:** A. **Giải thích:** Giá trị thấp hơn ngưỡng không đạt, kể cả khi làm tròn để hiển thị thành 4,5.
 
-Đây có thể là màu nhận diện thương hiệu đang được sử dụng trong sản phẩm.
+### Câu 10 — Đúng hay sai
 
-### Bước 3: Tạo các sắc độ sáng và tối
+Một component luôn cần thêm lớp token riêng dù hệ thống nhỏ và token semantic đã đủ dùng.
 
-Ví dụ minh họa:
+A. Đúng  
+B. Sai
 
-```text
-Purple 50
-Purple 100
-Purple 200
-Purple 300
-Purple 400
-Purple 500
-Purple 600
-Purple 700
-Purple 800
-Purple 900
-```
+**Đáp án:** B. **Giải thích:** Có thể gắn trực tiếp token semantic vào component. Thêm lớp ánh xạ khi nó giúp quản lý nhu cầu cụ thể.
 
-### Bước 4: Tạo Brand Collection trong Figma Variables
+## 15. Giải thích bằng lời của bạn
 
-Cấu trúc đề xuất:
+1. Hãy mô tả đường đi từ mã HEX đến nền nút bằng một ví dụ.
+2. Vì sao màu cùng số 500 vẫn cần được đo tương phản riêng?
+3. Hãy nêu một trường hợp bạn sẽ thêm mức màu mới và một trường hợp nên dùng mức có sẵn.
 
-```text
-Brand
-├── color
-│   ├── purple
-│   │   ├── 50
-│   │   ├── 100
-│   │   ├── 200
-│   │   ├── 300
-│   │   ├── 400
-│   │   ├── 500
-│   │   ├── 600
-│   │   ├── 700
-│   │   ├── 800
-│   │   └── 900
-│   ├── gray
-│   ├── red
-│   ├── green
-│   ├── orange
-│   └── blue
-```
+## 16. Tóm tắt kiến thức
 
-### Bước 5: Nhập literal color values
+- Thang màu tổ chức các sắc độ bằng tên nhất quán từ sáng đến tối.
+- Primitive lưu giá trị màu, semantic mô tả mục đích và component có thể dùng thêm lớp ánh xạ.
+- Chọn số họ màu và mức màu theo nhu cầu sản phẩm.
+- Đo tương phản trên từng cặp màu và từng mode, đồng thời cung cấp dấu hiệu ngoài màu cho các trạng thái.
 
-Ví dụ:
+## 17. Tài liệu tham khảo
 
-```text
-color/purple/500 = #7C3AED
-color/red/500    = #EF4444
-color/green/500  = #22C55E
-```
+1. [Figma — Create and manage variables and collections](https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections) — tạo collection, nhóm biến và alias.
+2. [Figma — Modes for variables](https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables/) — sử dụng mode trong thiết kế.
+3. [W3C — WCAG 2.2](https://www.w3.org/TR/WCAG22/) — tiêu chí 1.4.1, 1.4.3 và 1.4.11 cùng định nghĩa độ chói tương đối.
+4. [W3C — Understanding Non-text Contrast](https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast) — ví dụ về tương phản cho thành phần giao diện.
+5. [Tailwind CSS — Colors](https://tailwindcss.com/docs/colors) — tham khảo cách tổ chức nhiều họ và mức màu.
+6. [Wikimedia Commons — Purple tints and shades](https://commons.wikimedia.org/wiki/File:Purple_tints_and_shades.svg) và [WCAG contrast ratio thresholds](https://commons.wikimedia.org/wiki/File:WCAG_contrast_ratio_thresholds.svg) — trang nguồn và thông tin giấy phép hình minh họa.
 
-### Bước 6: Không dùng Brand Token trực tiếp trong component
-
-Thay vì:
-
-```text
-Button background
-→ color/purple/500
-```
-
-Nên xây dựng:
-
-```text
-color/purple/500
-→ color/action/primary/default
-→ button/primary/background
-```
-
----
-
-## 13. Ví dụ luồng sử dụng màu
-
-### Trường hợp Button chính
-
-```mermaid
-flowchart LR
-    A["brand/purple/500"] --> B["action/primary/default"]
-    C["brand/purple/600"] --> D["action/primary/hover"]
-    E["brand/purple/700"] --> F["action/primary/pressed"]
-
-    B --> G["Primary Button"]
-    D --> G
-    F --> G
-```
-
-### Trường hợp thông báo lỗi
-
-```mermaid
-flowchart LR
-    A["brand/red/50"] --> B["status/error/background"]
-    C["brand/red/500"] --> D["status/error/border"]
-    E["brand/red/700"] --> F["status/error/text"]
-
-    B --> G["Error Alert"]
-    D --> G
-    F --> G
-```
-
-Nhờ kiến trúc này, component sử dụng màu theo **vai trò**, không phụ thuộc trực tiếp vào một mã màu cụ thể.
-
----
-
-## 14. Contrast và Accessibility
-
-Color scale không chỉ phục vụ thẩm mỹ. Nó ảnh hưởng trực tiếp đến khả năng đọc và sử dụng giao diện.
-
-Các cặp màu cần được kiểm tra bao gồm:
-
-* Text trên background.
-* Icon trên background.
-* Button label trên button background.
-* Border với surface xung quanh.
-* Focus indicator với nền.
-* Link với nội dung thông thường.
-* Trạng thái disabled.
-* Error message và input background.
-
-Ví dụ:
-
-```text
-Text trắng + Purple 300
-→ Có thể không đủ tương phản
-
-Text trắng + Purple 700
-→ Thường có khả năng đạt tương phản tốt hơn
-```
-
-Tuy nhiên, không nên kết luận chỉ bằng mắt. Cần sử dụng công cụ đo contrast.
-
-### Những điểm cần lưu ý
-
-1. Màu đẹp chưa chắc dễ đọc.
-2. Màu cùng số `500` ở hai họ màu chưa chắc có cùng độ sáng cảm nhận.
-3. Màu trạng thái không nên chỉ truyền đạt ý nghĩa bằng màu.
-4. Error nên có thêm icon hoặc nội dung văn bản.
-5. Focus state phải đủ rõ với nhiều loại background.
-6. Dark Mode có thể cần cách ánh xạ token khác Light Mode.
-
----
-
-## 15. Màu trạng thái không nên phụ thuộc hoàn toàn vào màu sắc
-
-Không nên chỉ dùng:
-
-```text
-Đỏ = lỗi
-Xanh = thành công
-```
-
-Người dùng có hạn chế về nhận biết màu có thể không phân biệt được trạng thái.
-
-Nên kết hợp:
-
-```text
-Màu sắc
-+
-Icon
-+
-Tiêu đề
-+
-Nội dung mô tả
-```
-
-Ví dụ:
-
-```text
-❌ Email không hợp lệ
-Vui lòng nhập địa chỉ email theo định dạng name@example.com.
-```
-
-Thay vì chỉ đổi border của input thành màu đỏ.
-
----
-
-## 16. Checklist xây dựng Color Scale
-
-### Xác định nhu cầu
-
-* [ ] Đã xác định màu thương hiệu chính.
-* [ ] Đã xác định neutral color.
-* [ ] Đã xác định các màu feedback cần thiết.
-* [ ] Mỗi họ màu đều có trường hợp sử dụng.
-* [ ] Không thêm màu chỉ để làm hệ thống trông đầy đủ.
-
-### Xây dựng thang màu
-
-* [ ] Các mức màu đi từ sáng đến tối rõ ràng.
-* [ ] Màu cơ sở được xác định.
-* [ ] Hue không thay đổi bất thường.
-* [ ] Saturation được điều chỉnh hợp lý.
-* [ ] Khoảng cách giữa các bước đủ rõ.
-* [ ] Không có hai mức màu gần như giống nhau.
-
-### Accessibility
-
-* [ ] Đã kiểm tra text trên background.
-* [ ] Đã kiểm tra button label.
-* [ ] Đã kiểm tra trạng thái hover và pressed.
-* [ ] Đã kiểm tra focus indicator.
-* [ ] Không truyền đạt trạng thái chỉ bằng màu.
-* [ ] Đã kiểm tra trên Light Mode và Dark Mode nếu có.
-
-### Quản trị token
-
-* [ ] Tên token nhất quán.
-* [ ] Literal HEX chỉ nằm trong Brand Collection.
-* [ ] Component không sử dụng mã HEX trực tiếp.
-* [ ] Semantic token tham chiếu primitive token.
-* [ ] Có tài liệu mô tả mục đích của từng thang màu.
-
----
-
-## 17. Những sai lầm phổ biến
-
-### 17.1. Chọn từng mã HEX riêng lẻ
-
-```text
-Card A → #F4F0FF
-Card B → #EEE8FF
-Banner → #F1ECFF
-```
-
-Các màu gần giống nhau nhưng không thuộc cùng một hệ thống.
-
-**Cách khắc phục:** sử dụng một màu đã có trong color scale.
-
----
-
-### 17.2. Tạo quá nhiều họ màu
-
-Một Design System mới không cần mọi màu trong bánh xe màu.
-
-**Cách khắc phục:** chỉ giữ các màu thương hiệu, neutral và feedback thực sự cần thiết.
-
----
-
-### 17.3. Dùng trực tiếp màu primitive trong component
-
-```text
-button/background = purple/500
-```
-
-Điều này khiến component phụ thuộc trực tiếp vào thương hiệu.
-
-**Cách khắc phục:**
-
-```text
-purple/500
-→ action/primary/default
-→ button/primary/background
-```
-
----
-
-### 17.4. Chỉ kiểm tra màu bằng mắt
-
-Màu nhìn rõ trên màn hình của designer có thể không đạt contrast trên thiết bị khác.
-
-**Cách khắc phục:** sử dụng công cụ đo contrast và kiểm thử trong hiệu, neutral và feedback thực sự cần thiết.
-
----
-
-### 17.3. Dùng trực tiếp màu primitive trong component
-
-```text
-button/background = purple/500
-```
-
-Điều này khiến component phụ thuộc trực tiếp vào thương hiệu.
-
-**Cách khắc phục:**
-
-```text
-purple/500
-→ action/primary/default
-→ button/primary/background
-```
-
----
-
-### 17.4. Chỉ kiểm tra màu bằng mắt
-
-Màu nhìn rõ trên màn hình của designer có thể không đạt contrast trên thiết bị khác.
-
-**Cách khắc bối cảnh giao diện thật.
-
----
-
-### 17.5. Cho rằng cùng một mức số có cùng độ sáng
-
-`yellow-500` thường sáng hơn nhiều so với `blue-500`.
-
-Do đó:
-
-```text
-White text + Blue 500
-```
-
-có thể đọc được, nhưng:
-
-```text
-White text + Yellow 500
-```
-
-có thể không đủ tương phản.
-
-Số token chỉ thể hiện vị trí trong thang màu, không đảm bảo độ tương phản giống nhau giữa các hue.
-
----
-
-## 18. Trả lời câu hỏi ôn tập
-
-### Câu 1: Mục đích chính của bài “Color Scales for our Design System” là gì?
-
-Mục đích chính là hướng dẫn cách xây dựng các thang màu có hệ thống cho lớp Brand hoặc Primitive Tokens.
-
-Thay vì chọn các mã HEX riêng lẻ, Design System sử dụng các họ màu được chia thành nhiều mức sáng–tối như `50–900`. Điều này tạo ra một nền tảng màu sắc nhất quán, có thể tái sử dụng và dễ mở rộng.
-
----
-
-### Câu 2: Áp dụng nội dung này vào một Design System thực tế trong Figma như thế nào?
-
-Quy trình áp dụng gồm:
-
-1. Xác định màu thương hiệu.
-2. Xác định neutral color.
-3. Xác định màu feedback như error, success, warning và information.
-4. Tạo color ramp cho từng họ màu.
-5. Đưa các giá trị literal vào Brand Collection.
-6. Tạo semantic token tham chiếu Brand Token.
-7. Sử dụng semantic token trong component.
-8. Kiểm tra contrast và accessibility.
-9. Chỉ mở rộng thang màu khi xuất hiện nhu cầu thực tế.
-
-Ví dụ:
-
-```text
-Brand/color/purple/500
-→ Alias/color/action/primary
-→ Mapped/button/primary/background
-```
-
----
-
-### Câu 3: Những bước hoặc ý tưởng quan trọng trong bài học là gì?
-
-Các ý tưởng quan trọng gồm:
-
-* Color scale là một dải màu từ sáng đến tối.
-* Các mức `50–900` là quy ước đặt tên.
-* Màu thương hiệu, neutral và feedback là những nhóm màu cốt lõi.
-* Không cần tạo mọi màu có thể tưởng tượng.
-* Một Design System mới nên bắt đầu nhỏ.
-* Color ramp giúp giảm hard-coded values.
-* Color scale là nền tảng cho semantic token.
-* Mỗi màu nên có trường hợp sử dụng rõ ràng.
-* Contrast phải được kiểm tra thay vì chỉ đánh giá bằng mắt.
-* Hệ thống có thể được mở rộng dần theo nhu cầu sản phẩm.
-
----
-
-### Câu 4: Rủi ro hoặc hạn chế cần lưu ý là gì?
-
-Các rủi ro chính gồm:
-
-#### Quá nhiều màu
-
-Tạo quá nhiều họ màu và quá nhiều bước khiến hệ thống khó sử dụng và khó duy trì.
-
-#### Color ramp không đồng đều
-
-Các bước màu có thể quá gần nhau hoặc thay đổi hue không tự nhiên.
-
-#### Không đạt accessibility
-
-Một màu phù hợp về thương hiệu có thể không đủ tương phản khi sử dụng cho text hoặc button.
-
-#### Sử dụng màu không theo ngữ nghĩa
-
-Nếu component tham chiếu trực tiếp primitive color, việc đổi theme hoặc rebrand sẽ khó khăn hơn.
-
-#### Phụ thuộc vào màu sắc
-
-Trạng thái error, success hoặc warning không nên được truyền đạt chỉ bằng màu.
-
-#### Thiết kế quá sớm cho nhu cầu tương lai
-
-Tạo token chưa có use case sẽ làm tăng độ phức tạp mà chưa tạo ra giá trị thực tế.
-
----
-
-## 19. Tóm tắt bài học
-
-Color scale là nền tảng quan trọng của một Design System có khả năng mở rộng.
-
-Thay vì chọn từng mã màu riêng lẻ, hệ thống nên xây dựng các thang màu nhất quán như:
-
-```text
-50 → 100 → 200 → 300 → 400
-→ 500
-→ 600 → 700 → 800 → 900
-```
-
-Khi mới bắt đầu, chỉ cần tập trung vào:
-
-```text
-Brand
-Neutral
-Error
-Success
-Warning
-Information
-```
-
-Không cần tạo hàng trăm màu nếu sản phẩm chưa có nhu cầu. Mỗi họ màu và mỗi mức màu nên phục vụ một mục đích rõ ràng.
-
-Luồng kiến trúc màu được khuyến nghị:
-
-```mermaid
-flowchart LR
-    A["Color Ramp<br/>Primitive"] --> B["Semantic Color<br/>Alias"]
-    B --> C["Component Token<br/>Mapped"]
-    C --> D["UI Component"]
-```
-
-Nguyên tắc cốt lõi:
-
-> Bắt đầu với một hệ thống màu nhỏ, có mục đích và nhất quán; kiểm tra accessibility; sau đó mở rộng dựa trên nhu cầu thực tế của sản phẩm.
